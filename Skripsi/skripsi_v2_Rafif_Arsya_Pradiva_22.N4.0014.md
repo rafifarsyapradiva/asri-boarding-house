@@ -204,23 +204,23 @@ Yang menyatakan,
 
 <br>
 
-Berkat rahmat dan tuntunan Tuhan Yang Maha Esa, laporan skripsi berjudul "Sistem Informasi Manajemen Kost Terintegrasi Payment Gateway Pada Asri Boarding House" akhirnya selesai disusun. Penyusunan naskah ini ditempuh sebagai syarat akhir guna memperoleh gelar Sarjana Komputer pada Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Katolik Soegijapranata.
+Puji dan syukur penulis panjatkan ke hadirat Tuhan Yang Maha Esa atas rahmat-Nya sehingga skripsi berjudul "Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House" dapat diselesaikan. Naskah skripsi ini disusun untuk memenuhi salah satu syarat akademik dalam memperoleh gelar Sarjana Komputer pada Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Katolik Soegijapranata.
 
-Pengerjaan aplikasi hingga penulisan laporan ini melewati berbagai kendala di lapangan. Seluruh hambatan tersebut dapat teratasi berkat bantuan tulus dari banyak pihak; oleh sebab itu, penulis menghaturkan terima kasih kepada:
+Pengembangan sistem hingga penulisan laporan skripsi ini melalui berbagai tantangan teknis maupun operasional di lapangan. Seluruh kendala tersebut dapat teratasi berkat bimbingan, arahan, serta dukungan dari berbagai pihak. Oleh karena itu, penulis menyampaikan rasa terima kasih yang tulus kepada:
 
-1. Bapak Prof. Dr. Ridwan Sanjaya S.E., S.Kom., MS.IEC selaku Dekan Fakultas Ilmu Komputer, atas penyediaan sarana akademik yang menunjang kelancaran perkuliahan penulis.
-2. Bapak Dr. Albertus Dwiyoga Widiantoro S.Kom., M.Kom selaku Ketua Program Studi Sistem Informasi, yang telah memfasilitasi jalannya administrasi akademik hingga tahap tugas akhir.
-3. Bapak Ir. Andre Kurniawan Pamudji, S.Kom., M.Ling. selaku Dosen Pembimbing 1, yang dengan sabar memeriksa rancangan sistem, mengoreksi alur pembahasan teknis, serta mengarahkan ketajaman penulisan skripsi ini sejak awal bimbingan hingga tuntas.
-4. Bapak Erdhi Widyarto Nugroho S.T., M.T. selaku Dosen Pembimbing 2, atas ketelitian evaluasi dan diskusi perbaikan naskah.
-5. Bapak/Ibu dosen serta staf kependidikan Fakultas Ilmu Komputer, khususnya pada Program Studi Sistem Informasi, atas bekal keilmuan sepanjang masa studi penulis.
-6. Kedua orang tua beserta keluarga tercinta yang senantiasa mendoakan penulis.
+1. Bapak Prof. Dr. Ridwan Sanjaya, S.E., S.Kom., MS.IEC. selaku Dekan Fakultas Ilmu Komputer, atas penyediaan fasilitas akademik yang menunjang kelancaran perkuliahan penulis.
+2. Bapak Dr. Albertus Dwiyoga Widiantoro, S.Kom., M.Kom. selaku Ketua Program Studi Sistem Informasi, atas dukungan sarana serta kelancaran administrasi akademik hingga tahap tugas akhir.
+3. Bapak Ir. Andre Kurniawan Pamudji, S.Kom., M.Ling. selaku Dosen Pembimbing 1, atas kesabaran dalam membimbing perancangan sistem, mengarahkan pembahasan teknis, dan menyempurnakan penulisan skripsi ini.
+4. Bapak Erdhi Widyarto Nugroho, S.T., M.T. selaku Dosen Pembimbing 2, atas ketelitian evaluasi, masukan konstruktif, serta pendampingan selama proses penyusunan laporan skripsi ini.
+5. Bapak/Ibu dosen serta staf kependidikan Fakultas Ilmu Komputer, khususnya pada Program Studi Sistem Informasi, atas bekal keilmuan dan pelayanan akademik sepanjang masa studi penulis.
+6. Kedua orang tua beserta keluarga tercinta, atas doa yang tiada putus, dukungan moral, serta dorongan semangat kepada penulis hingga penyelesaian studi ini.
 
 <div style="page-break-after: always;"></div>
 
-7. Rekan-rekan seperjuangan di kampus yang turut bertukar pikiran selama pengembangan aplikasi.
-8. Segenap pihak, termasuk penjaga serta penghuni Asri Boarding House, yang bersedia meluangkan waktunya selama pengumpulan data dan pengujian sistem di lokasi penelitian.
+7. Rekan-rekan mahasiswa di Universitas Katolik Soegijapranata, atas kebersamaan serta diskusi yang membantu penulis selama pengembangan aplikasi dan penyusunan skripsi.
+8. Segenap pihak, termasuk penjaga kost serta penghuni Asri Boarding House, atas kesediaan meluangkan waktu selama proses pengumpulan data dan pengujian sistem di lokasi penelitian.
 
-Isi laporan ini tentu masih menyisakan celah kekurangan. Penulis sangat menghargai setiap kritik maupun masukan konstruktif demi penyempurnaan sistem pada pengembangan mendatang, seraya berharap karya sederhana ini memberi manfaat nyata bagi pengelolaan Asri Boarding House dan pembaca sekalian.
+Penulis menyadari bahwa penyusunan laporan skripsi ini masih memiliki ruang penyempurnaan seiring perkembangan teknologi perangkat lunak. Oleh sebab itu, penulis mengharapkan kritik dan saran yang membangun demi pengembangan sistem pada masa mendatang. Semoga karya ilmiah ini memberikan manfaat nyata bagi pengelolaan operasional Asri Boarding House serta menjadi rujukan yang berguna bagi pembaca.
 
 <br><br><br>
 
@@ -248,9 +248,9 @@ Semarang, 10 April 2026
 
 <br>
 
-Administrasi 32 unit kamar di Asri Boarding House selama ini dicatat manual pada buku besar fisik dan obrolan singkat. Ketiadaan basis data terpusat menghambat operasional. Jadwal pesan kamar rawan bertabrakan dan pengingat sewa bulanan kerap terlewat, sementara pencocokan bukti transfer bank memakan waktu berhari-hari hingga memicu selisih kas. Penelitian ini menyelesaikan masalah tersebut melalui pembangunan sistem informasi manajemen kost berbasis web dengan metode *Waterfall* menggunakan kerangka kerja Laravel dan basis data MySQL yang terhubung ke gerbang pembayaran Midtrans Snap serta pengingat otomatis WhatsApp dan surel. Mekanisme penguncian baris pesimis turut diterapkan demi mencegah alokasi kamar ganda secara *real-time*.
+Pengelolaan operasional 32 unit kamar di Asri Boarding House selama ini masih bertumpu pada buku besar fisik dan pesan singkat. Ketiadaan basis data terpusat memicu benturan reservasi kamar, keterlambatan penagihan sewa bulanan, serta selisih kas akibat pencocokan bukti transfer bank yang memakan waktu berhari-hari. Untuk mengatasi kendala tersebut, penelitian ini membangun sistem informasi manajemen kost berbasis web dengan metode pengembangan *Waterfall*. Aplikasi dirancang menggunakan kerangka kerja Laravel dan basis data MySQL berfitur penguncian baris pesimis untuk menjaga ketersediaan kamar secara *real-time*, disertai integrasi Midtrans Snap, WhatsApp, dan *email*.
 
-Pengujian 60 skenario *black box* membuktikan seluruh modul transaksi dan validasi berjalan stabil. Dampak perbaikannya langsung terlihat saat evaluasi lapangan. Bagi pengelola indekos, penutupan buku bulanan yang semula menguras waktu berhari-hari kini tuntas seketika tanpa selisih uang fisik maupun benturan jadwal sewa. Pada sisi mahasiswa penghuni, hasil wawancara mengonfirmasi kemudahan memesan unit dari luar kota serta kepraktisan melunasi tagihan lewat *virtual account* yang langsung menerbitkan kuitansi digital resmi.
+Hasil pengujian fungsionalitas melalui 60 skenario *black box* menunjukkan bahwa seluruh modul transaksi dan validasi data berjalan stabil. Evaluasi lapangan bersama penjaga kost membuktikan bahwa sistem memangkas proses penutupan buku bulanan dari beberapa hari menjadi hitungan detik tanpa selisih kas maupun benturan reservasi. Selain itu, wawancara dengan mahasiswa penghuni mengonfirmasi kemudahan pemesanan kamar jarak jauh serta kepraktisan pelunasan tagihan melalui *Virtual Account* yang menerbitkan kuitansi digital resmi.
 
 <br>
 
@@ -266,9 +266,9 @@ Pengujian 60 skenario *black box* membuktikan seluruh modul transaksi dan valida
 
 <br>
 
-Daily administration for the 32 rental rooms at Asri Boarding House previously depended on handwritten ledgers and scattered chat messages. Operating without a central database created recurring friction. Room reservations often collided and monthly rent reminders slipped past due dates, while manual bank-receipt checks delayed book-closing for several days and caused cash discrepancies. This study resolves those bottlenecks by building a web-based boarding house management information system under the Waterfall model using the Laravel framework and MySQL database, connected to the Midtrans Snap payment gateway alongside automated WhatsApp and email reminders. Pessimistic row-level locking guards real-time room availability against duplicate allocations.
+Operational administration across the 32 rental units at Asri Boarding House previously used paper ledgers and manual messaging. Without a centralized database, daily operations experienced room reservation conflicts, overlooked monthly rent collections, and multi-day cash reconciliation delays due to manual bank transfer checks. This study develops a web-based boarding house management information system under the Waterfall model. Built on the Laravel framework and MySQL database, the application applies pessimistic row-level locking to maintain real-time room availability while integrating Midtrans Snap alongside automated WhatsApp and email notifications.
 
-Testing across 60 black-box scenarios confirmed stable execution across all transaction and validation modules. Field evaluations reflected those technical gains. For the property manager, monthly book-closing shrank from several days to seconds without cash mismatches or booking conflicts. Evaluative interviews with resident students also confirmed convenient remote room reservations and practical monthly rent payments through virtual accounts that immediately generate official digital receipts.
+Testing across 60 black-box scenarios verified reliable transaction and validation workflows. Field evaluation with the boarding house keeper demonstrated that the platform reduced monthly book-closing time from several working days to seconds without cash discrepancies or booking conflicts. Evaluative interviews with resident students also confirmed high system usability. Students reported convenient remote room booking alongside practical monthly bill settlement through virtual accounts that immediately generate official digital receipts.
 
 <br>
 
@@ -452,31 +452,31 @@ Tabel 4.7 Wawancara dengan Sindhu &emsp; 93
 <br>
 
 ## 1.1 Latar Belakang
-Kawasan pendidikan Tembalang di Kota Semarang terus menerima gelombang mahasiswa perantau setiap tahunnya. Sayangnya, promosi kost konvensional masih memaksa calon penyewa datang langsung ke lokasi hanya untuk memastikan ketersediaan kamar dan kejelasan tarif sewa. Jarak geografis jelas menghambat pencarian hunian. Portal reservasi berbasis web mampu mengatasi kendala jarak tersebut sekaligus menertibkan pendataan pesanan kamar sejak awal [1].
+Kawasan pendidikan Tembalang di Kota Semarang terus menerima kedatangan mahasiswa perantau. Peningkatan jumlah pendatang tahunan tersebut belum diimbangi oleh media promosi indekos konvensional yang masih mengharuskan calon penyewa datang langsung ke lokasi guna memastikan ketersediaan kamar dan kejelasan tarif sewa. Penerapan sistem reservasi berbasis web mampu mengatasi keterbatasan jarak geografis tersebut sekaligus menertibkan pencatatan pesanan hunian sejak tahap awal [1].
 
-Situasi serupa dialami Asri Boarding House Tembalang. Usaha indekos ini mengelola 32 unit kamar sewa yang terbagi dalam kategori VIP, Deluxe, dan Standar, namun seluruh pencatatan huniannya masih mengandalkan buku besar tulis tangan. Penjaga kost pun kerepotan memperbarui status unit kosong secara cepat sehingga benturan pesanan ganda (*double booking*) kerap terjadi saat lebih dari satu calon penyewa mengincar kamar yang sama dalam waktu berdekatan [2].
+Kendala serupa terjadi pada Asri Boarding House Tembalang yang mengelola 32 unit kamar sewa dalam kategori VIP, Deluxe, dan Standar. Selama ini, seluruh pencatatan ketersediaan kamar dan data penghuni masih bergantung pada pembukuan buku besar tulis tangan. Keterbatasan pembaruan status kamar secara manual menyebabkan benturan pemesanan ganda (*double booking*) kerap terjadi apabila beberapa calon penyewa memilih unit yang sama dalam waktu berdekatan [2].
 
-Penagihan sewa bulanan setiap tanggal 10 juga masih dikerjakan secara manual. Penjaga kost harus mengirim pesan pengingat satu per satu beserta hitungan dendanya kepada penghuni kost; akibatnya, jadwal tagih sering terlewat dan piutang sewa menumpuk. Otomasi pengawasan jatuh tempo pada sistem informasi mampu mendisiplinkan siklus tagihan bulanan tersebut [3].
+Hambatan operasional turut muncul pada alur penagihan sewa setiap tanggal 10. Penjaga kost masih mengirimkan pesan pengingat jatuh tempo beserta rincian denda keterlambatan satu per satu kepada penghuni kost sehingga jadwal penagihan bulanan sering terlewat dan piutang menumpuk. Dukungan penjadwalan otomatis pada sistem informasi diperlukan untuk mendisiplinkan siklus penerbitan tagihan bulanan serta menekan keterlambatan pembayaran sewa [3].
 
-Beban administrasi kian berat pada tahap pembukuan kas. Setiap akhir bulan, penjaga kost menghabiskan waktu berhari-hari demi mencocokkan kuitansi belanja operasional dengan setoran tunai maupun tangkapan layar bukti transfer bank dari penghuni kost. Integrasi gerbang pembayaran digital (*payment gateway*) memangkas proses rekonsiliasi manual tersebut karena setiap pelunasan non-tunai langsung terverifikasi otomatis tanpa menyisakan selisih uang fisik [4].
+Proses pembukuan keuangan bulanan juga berjalan lambat karena pemeriksaan pelunasan sewa masih mengandalkan setoran tunai dan tangkapan layar bukti transfer bank. Pada setiap akhir bulan, penjaga kost membutuhkan waktu berhari-hari untuk mencocokkan nota belanja operasional terhadap bukti penerimaan kas masuk. Integrasi gerbang pembayaran digital (*payment gateway*) mampu memangkas rekonsiliasi manual tersebut karena setiap transaksi nontunai terverifikasi otomatis tanpa menimbulkan selisih kas fisik [4].
 
-Rangkaian kendala operasional itu menuntut penyediaan platform terpusat bagi Asri Boarding House. Aplikasi web yang memadukan reservasi daring, penjadwalan tagihan berkala, serta gerbang pembayaran Midtrans perlu dilengkapi pengingat otomatis via WhatsApp dan *email* supaya rincian tagihan diterima penghuni kost secara *real-time* dengan catatan kas yang terbuka [5]. Atas dasar kebutuhan tersebut, penelitian ini membangun Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House guna menata administrasi hunian dan meniadakan selisih pembukuan.
+Rangkaian kendala operasional tersebut menuntut penyediaan sistem manajemen terpusat yang memadukan reservasi daring, penjadwalan tagihan, dan pembayaran Midtrans. Pengiriman notifikasi otomatis melalui WhatsApp dan *email* turut dibutuhkan agar rincian tagihan diterima penghuni kost secara *real-time* dengan pencatatan keuangan yang transparan [5]. Berdasarkan kebutuhan tersebut, penelitian ini merancang dan membangun Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House guna menertibkan administrasi hunian secara terukur.
 
 <br>
 
 ## 1.2 Rumusan Masalah
-Bertolak dari uraian kendala operasional di atas, pokok permasalahan yang dikaji dalam penelitian ini mencakup tiga pertanyaan utama:
-1. Bagaimana merancang arsitektur Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House guna mengatasi benturan reservasi kamar, kerumitan pembukuan buku besar fisik, serta keterlambatan penagihan sewa?
-2. Bagaimana membangun aplikasi web tersebut menggunakan kerangka kerja Laravel yang terhubung dengan gerbang pembayaran Midtrans, penjadwal tagihan otomatis berkala, serta layanan notifikasi WhatsApp dan *email*?
-3. Sejauh mana efektivitas penerapan sistem dalam menunjang operasional harian Asri Boarding House berdasarkan evaluasi wawancara bersama penjaga kost dan penghuni kost?
+Berdasarkan uraian latar belakang permasalahan tersebut, pokok permasalahan yang dikaji dalam penelitian ini dirumuskan sebagai berikut:
+1. Bagaimana merancang arsitektur Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House untuk mengatasi kendala benturan reservasi kamar, pencatatan buku besar manual, dan keterlambatan penagihan sewa?
+2. Bagaimana mengimplementasikan aplikasi web tersebut menggunakan kerangka kerja Laravel yang terintegrasi dengan gerbang pembayaran Midtrans, penjadwal tagihan otomatis berkala, serta layanan notifikasi WhatsApp dan *email*?
+3. Bagaimana mengevaluasi efektivitas penerapan sistem dalam menunjang operasional harian Asri Boarding House melalui wawancara bersama penjaga kost dan penghuni kost?
 
 <br>
 
 ## 1.3 Tujuan Penelitian
-Sejalan dengan ketiga rumusan masalah tersebut, penelitian ini dilaksanakan untuk mencapai sasaran berikut:
-1. Menghasilkan rancangan arsitektur Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House guna mengatasi benturan reservasi kamar, kerumitan pembukuan buku besar fisik, serta keterlambatan penagihan sewa.
-2. Membangun aplikasi web tersebut di atas kerangka kerja Laravel dengan mengintegrasikan gerbang pembayaran Midtrans, penjadwal tagihan otomatis berkala, serta pengiriman notifikasi WhatsApp dan *email*.
-3. Mengukur efektivitas operasional sistem pada keseharian kerja Asri Boarding House melalui evaluasi wawancara bersama penjaga kost dan penghuni kost.
+Sejalan dengan rumusan masalah di atas, penelitian ini dilaksanakan untuk mencapai tujuan sebagai berikut:
+1. Merancang arsitektur Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House untuk mengatasi kendala benturan reservasi kamar, pencatatan buku besar manual, dan keterlambatan penagihan sewa.
+2. Mengimplementasikan aplikasi web tersebut menggunakan kerangka kerja Laravel yang terintegrasi dengan gerbang pembayaran Midtrans, penjadwal tagihan otomatis berkala, serta layanan notifikasi WhatsApp dan *email*.
+3. Mengevaluasi efektivitas penerapan sistem dalam menunjang operasional harian Asri Boarding House melalui wawancara bersama penjaga kost dan penghuni kost.
 
 <br>
 
@@ -491,90 +491,90 @@ Sejalan dengan ketiga rumusan masalah tersebut, penelitian ini dilaksanakan untu
 <br>
 
 ## 2.1 Sistem Informasi Manajemen
-Pengolahan data transaksi mentah menjadi laporan siap pakai di dalam organisasi membutuhkan kerja terpadu antara perangkat keras, perangkat lunak, prosedur kerja, dan personel pengelola yang terhimpun dalam Sistem Informasi Manajemen (SIM). Pencatatan operasional tidak lagi tersebar di banyak berkas terpisah. Pengelola dapat langsung meninjau kinerja unit usaha berdasarkan sajian data yang terukur saat menyusun keputusan manajerial [6].
+Sistem Informasi Manajemen (SIM) memadukan perangkat keras, perangkat lunak, prosedur operasional, dan personel pengelola untuk mengolah data transaksi mentah menjadi laporan siap pakai. Pengolahan data secara terpusat menghindarkan organisasi dari pencatatan yang tersebar di banyak berkas terpisah sekaligus mendukung penyusunan keputusan manajerial secara terukur [6].
 
-Pada operasional indekos, SIM menyatukan daftar inventaris kamar, biodata penghuni kost, rekam bayar sewa, dan catatan kas harian ke dalam satu pusat data. Risiko salah catat maupun pesanan kamar ganda (*double booking*) pun dapat ditekan. Melalui antarmuka web, pengelola dapat memeriksa sisa masa sewa tiap kamar sekaligus menarik laporan keuangan bulanan tanpa perlu membongkar tumpukan kuitansi kertas [7].
+Pada operasional indekos, SIM menyatukan daftar inventaris kamar, biodata penghuni kost, riwayat pelunasan sewa, dan catatan kas harian dalam satu basis data. Penyatuan penyimpanan tersebut menekan risiko salah catat maupun benturan reservasi kamar. Melalui antarmuka berbasis web, pengelola dapat memantau masa berlaku kontrak tiap kamar serta menyusun rekapitulasi keuangan bulanan tanpa memeriksa arsip kuitansi kertas satu per satu [7].
 
 <br>
 
 ## 2.2 E-Commerce B2C
-Skema niaga elektronik *Business-to-Consumer* (B2C) menghubungkan pemilik layanan langsung dengan pelanggan akhir lewat jaringan internet tanpa perantara distribusi berlapis. Konsumen leluasa menelusuri katalog produk setiap saat. Kejelasan rincian tarif dan ringkasnya alur pemesanan mandiri mendorong calon pembeli menuntaskan transaksi pembayaran digital dengan cepat, sehingga model B2C banyak diadopsi pelaku usaha lokal untuk memperluas jangkauan pemasaran mereka [8].
+Model perdagangan elektronik *Business-to-Consumer* (B2C) menghubungkan penyedia layanan langsung dengan pelanggan akhir melalui jaringan internet tanpa perantara distribusi berlapis. Skema ini memudahkan konsumen menelusuri katalog layanan secara mandiri setiap saat. Kejelasan rincian tarif serta ringkasnya alur pemesanan mandiri mendorong percepatan transaksi digital sehingga model B2C banyak diterapkan pelaku usaha lokal guna memperluas pemasaran [8].
 
-Situs web indekos bermodel B2C mempertemukan pengelola langsung dengan calon penyewa. Tanpa perantara agen luar, pemasukan sewa diterima utuh oleh pemilik properti dan tarif kamar bebas diatur sesuai kebijakan internal. Calon penyewa pun dapat memeriksa ketersediaan unit dari luar kota, mengajukan reservasi daring, serta menerima tagihan sewa rutin yang merapikan pencatatan hunian [9].
+Penerapan model B2C mempertemukan pengelola indekos langsung dengan calon penyewa kamar. Ketiadaan perantara agen membuat pemasukan diterima utuh oleh pemilik usaha, sedangkan calon penyewa dapat memeriksa sisa unit dari luar kota, mengajukan reservasi daring, dan menerima tagihan rutin [9].
 
 <br>
 
 ## 2.3 Web Application
-Aplikasi web berjalan di atas arsitektur *client-server* dengan protokol HTTP atau HTTPS sebagai jalur pertukaran datanya. Peramban pada laptop maupun ponsel bertindak sebagai *thin client* penampil antarmuka, sedangkan *web server* mengeksekusi logika bisnis sekaligus melayani permintaan kueri basis data. Instalasi program tambahan di perangkat pengguna tidak lagi diperlukan [10].
+Aplikasi berbasis web beroperasi di atas arsitektur *client-server* yang memanfaatkan protokol HTTP atau HTTPS sebagai jalur komunikasi data. Peramban pada komputer maupun ponsel pintar berperan sebagai *thin client* penampil antarmuka, sedangkan *web server* mengeksekusi logika bisnis beserta kueri basis data. Pola komputasi terpusat ini meniadakan pemasangan program tambahan pada perangkat pengguna [10].
 
-Pembaruan data yang tayang seketika (*real-time*) memperlancar koordinasi operasional harian. Pemeliharaan sistem pun cukup dikerjakan terpusat di *server* utama setiap kali ada perbaikan celah atau penambahan modul baru, tanpa perlu memperbarui perangkat pengguna satu per satu. Selain itu, pemisahan kode tampilan dari pengolah logika bisnis menjaga kecepatan respons saat beban transaksi meningkat [11].
+Pembaruan informasi secara *real-time* mendukung kelancaran koordinasi operasional harian indekos. Pemeliharaan sistem juga menjadi lebih efisien karena perbaikan celah keamanan maupun penambahan fitur baru cukup diterapkan terpusat pada *server* utama tanpa menyentuh perangkat pengguna satu per satu. Selain itu, pemisahan lapisan tampilan dari pemrosesan logika bisnis menjaga kestabilan waktu respons ketika beban transaksi meningkat [11].
 
 <br>
 
 ## 2.4 UI & UX
-Interaksi antara manusia dan perangkat lunak dijembatani oleh rancangan antarmuka pengguna (*User Interface* atau UI). Salah satu langgam visual modern di ranah web adalah *Neo-Brutalism*, yang menonjolkan garis bingkai hitam tegas, bayangan padat berkontras tajam, serta susunan bidang geometris tanpa efek gradasi berlapis. Karakter tegas tersebut membuat letak tombol aksi, label status transaksi, dan kolom formulir langsung tertangkap mata begitu halaman dimuat [12].
+Antarmuka pengguna (*User Interface* atau UI) menjembatani interaksi manusia dan aplikasi. Salah satu pendekatan visual modern pada aplikasi web adalah gaya *Neo-Brutalism*, yang menonjolkan garis tepi hitam tebal, bayangan padat berkontras tinggi, serta bidang geometris lugas. Karakter visual tersebut memperjelas posisi tombol aksi, penanda status transaksi, dan kolom formulir agar mudah dikenali pengguna sejak halaman pertama kali dimuat [12].
 
-Di balik tampilan visual, aspek pengalaman pengguna (*User Experience* atau UX) mengatur seberapa ringkas seseorang menuntaskan keperluannya di dalam sistem. Navigasi yang baik memangkas langkah berbelit. Ketika hierarki menu disusun mengikuti urutan kerja nyata dan ringkasan angka disajikan bertingkat, pengguna dapat menyelesaikan transaksi maupun memantau operasional harian dalam hitungan klik [13].
+Sementara itu, perancangan pengalaman pengguna (*User Experience* atau UX) berfokus pada kemudahan dan ketepatan alur interaksi di dalam aplikasi. Penyusunan hierarki menu yang mengikuti urutan kerja operasional serta penyajian informasi secara bertingkat membantu pengguna menyelesaikan transaksi maupun memantau laporan harian melalui tahapan yang ringkas [13].
 
 <br>
 
 ## 2.5 Laravel
-Laravel memisahkan pengolahan data, tampilan halaman, dan aturan bisnis pada aplikasi PHP melalui pola *Model-View-Controller* (MVC). Kerangka kerja (*framework*) ini membekali pengembang dengan *Eloquent Object-Relational Mapping* (ORM) untuk memodelkan tabel basis data sebagai objek serta mesin templat *Blade* perakit antarmuka dinamis. Penangkal serangan *Cross-Site Request Forgery* (CSRF) dan injeksi SQL sudah aktif secara bawaan [14].
+Laravel memisahkan pengelolaan data, tampilan, dan logika bisnis melalui MVC. Kerangka kerja (*framework*) berbasis PHP ini menyediakan *Eloquent Object-Relational Mapping* (ORM) untuk memodelkan tabel basis data sebagai objek serta mesin templat *Blade* guna merakit antarmuka halaman web secara dinamis. Perlindungan bawaan terhadap celah keamanan *Cross-Site Request Forgery* (CSRF) dan injeksi SQL turut terpasang sejak tahap awal pengembangan [14].
 
-Penumpukan logika bisnis di dalam *controller* menyulitkan perawatan kode. Oleh karena itu, pengembangan aplikasi web berskala menengah hingga besar lazim memisahkan aturan transaksi rumit ke dalam *Service Layer* terpisah agar tiap komponen memegang satu tanggung jawab spesifik. Pengujian modul maupun penambahan fitur baru pun menjadi jauh lebih terkendali [15].
+Pada pengembangan aplikasi web berskala menengah hingga besar, penumpukan aturan bisnis di dalam *controller* berisiko menyulitkan pemeliharaan kode. Oleh karena itu, logika transaksi yang kompleks dipisahkan ke dalam lapisan khusus (*Service Layer*) agar setiap komponen kode mengemban satu tanggung jawab spesifik. Pemisahan struktur modular tersebut mempermudah pengujian fungsionalitas sistem serta menjaga keteraturan kode saat penambahan fitur baru [15].
 
 <br>
 
 ## 2.6 RDBMS
-Sistem Manajemen Basis Data Relasional (*Relational Database Management System* atau RDBMS) menata data terstruktur ke dalam tabel-tabel dua dimensi yang saling terikat lewat kunci utama (*primary key*) dan kunci asing (*foreign key*). Keterhubungan tersebut menjaga keutuhan referensial antar-tabel. Selain itu, dukungan prinsip transaksi ACID (*Atomicity, Consistency, Isolation, Durability*) menjamin setiap pencatatan keuangan maupun perubahan status operasional tersimpan utuh tanpa risiko kerusakan data saat memproses kueri berjumlah besar [16].
+Sistem Manajemen Basis Data Relasional (*Relational Database Management System* atau RDBMS) mengelola data terstruktur dalam tabel dua dimensi yang terhubung melalui kunci utama (*primary key*) dan kunci asing (*foreign key*). Relasi antartabel tersebut menjaga integritas referensial, sedangkan penerapan prinsip transaksi ACID (*Atomicity, Consistency, Isolation, Durability*) melindungi keutuhan pencatatan keuangan dari risiko kerusakan data saat memproses kueri berskala besar [16].
 
-Penyusunan skema tabel yang melibatkan banyak entitas memerlukan tahapan normalisasi hingga Bentuk Normal Ketiga (3NF). Langkah perancangan ini mengurai atribut berulang ke dalam tabel-tabel terpisah guna menghilangkan redundansi penyimpanan serta mencegah anomali ketika data ditambah, diperbarui, atau dihapus. Konsistensi riwayat transaksi harian pun tetap terjaga [17].
+Perancangan skema banyak entitas memerlukan normalisasi hingga Bentuk Normal Ketiga (3NF). Tahapan perancangan ini menguraikan atribut berulang ke dalam tabel terpisah guna menghilangkan duplikasi ruang penyimpanan, mencegah anomali pembaruan data, serta menjaga konsistensi seluruh riwayat transaksi harian [17].
 
 <br>
 
 ## 2.7 MySQL Database
-MySQL mengelola basis data relasional sumber terbuka (*open-source*) berbasis bahasa *Structured Query Language* (SQL). Arsitektur *client-server multithread* di dalamnya sanggup menangani proses baca dan tulis serentak oleh banyak sesi pengguna dengan konsumsi memori *server* yang tetap irit. Eksekusi operasi CRUD (*Create, Read, Update, Delete*) pada ekosistem Laravel pun berjalan stabil [18].
+MySQL merupakan perangkat lunak manajemen basis data relasional sumber terbuka (*open-source*) yang menggunakan bahasa *Structured Query Language* (SQL) sebagai standar pengolahannya. Arsitektur *client-server multithread* di dalamnya mampu menangani operasi baca dan tulis serentak oleh banyak sesi pengguna dengan pemakaian memori *server* yang efisien. Karakteristik tersebut mendukung kelancaran eksekusi operasi CRUD (*Create, Read, Update, Delete*) secara stabil pada ekosistem kerangka kerja Laravel [18].
 
-Keamanan transaksi konkuren pada MySQL ditopang oleh mesin penyimpanan (*storage engine*) InnoDB. Mesin ini menjalankan kaidah ACID sekaligus menyediakan penguncian tingkat baris (*row-level locking*) agar dua transaksi yang menyentuh baris kamar atau tagihan yang sama secara bersamaan tidak saling menimpa. Penambahan indeks pencarian (*indexing*) beserta batasan kunci asing (*foreign key constraints*) turut mempercepat pembacaan kueri tanpa mengorbankan keutuhan relasi antar-tabel [19].
+Keamanan pemrosesan transaksi konkuren pada MySQL ditopang oleh mesin penyimpanan InnoDB. Mesin berprinsip ACID ini menyediakan mekanisme penguncian tingkat baris (*row-level locking*) agar dua transaksi yang mengakses baris kamar atau tagihan yang sama secara bersamaan tidak saling menimpa. Penerapan indeks pencarian (*indexing*) beserta batasan kunci asing (*foreign key constraints*) turut mempercepat pembacaan kueri sekaligus menjaga keutuhan relasi antartabel [19].
 
 <br>
 
 ## 2.8 Payment Gateway
-Layanan gerbang pembayaran (*payment gateway*) menjembatani aplikasi niaga daring dengan jaringan perbankan serta penyelenggara dompet elektronik. Melalui penyedia domestik seperti Midtrans, satu integrasi sistem sudah membuka kanal pembayaran *Virtual Account* lintas bank, kode QRIS, *e-wallet*, hingga kartu kredit tanpa mengharuskan pemilik usaha membuka rekening penampung di tiap bank. Penyewa pun bebas melunasi tagihan secara praktis tanpa perlu mengirim foto resi transfer yang rawan dipalsukan [20].
+Layanan gerbang pembayaran (*payment gateway*) menjembatani aplikasi berbasis web secara langsung dengan jaringan perbankan dan penyelenggara dompet digital. Melalui penyedia layanan seperti Midtrans, satu integrasi sistem telah memfasilitasi pembayaran melalui *Virtual Account* lintas bank, kode QRIS, *e-wallet*, hingga kartu kredit tanpa pembukaan rekening terpisah di tiap bank. Keberagaman kanal ini memudahkan pelunasan sewa tanpa unggahan resi transfer manual [20].
 
-Layanan *payment gateway* memisahkan ruang kerja *Sandbox* dari ruang transaksi *Production*. Pengujian dilakukan sepenuhnya tanpa uang asli. Di lingkungan simulasi tersebut, pengembang leluasa memeriksa alur pelunasan, penolakan perbankan, hingga penanganan tagihan kedaluwarsa, lalu beralih ke mode produksi cukup dengan memperbarui kunci akses pada berkas *environment variable* tanpa mengubah kode aplikasi.
+Layanan *payment gateway* memisahkan ruang simulasi *Sandbox* dari lingkungan operasional *Production*. Pengembang dapat menguji skenario pelunasan, penolakan perbankan, hingga kedaluwarsa tagihan tanpa dana transaksi riil sebelum beralih ke mode produksi melalui pembaruan kunci konfigurasi pada berkas *environment variable*.
 
-Sinkronisasi status bayar bekerja otomatis lewat API dan *webhook callback*. Setiap sinyal konfirmasi perbankan wajib melewati pemeriksaan *signature key* berstandar kriptografi SHA-512 sebelum memperbarui status faktur di basis data lokal. Mekanisme ini meniadakan pengecekan mutasi rekening manual dan menjaga akurasi rekapitulasi kas [21].
+Sinkronisasi status pembayaran berjalan otomatis melalui API dan mekanisme *webhook callback*. Setiap notifikasi pembayaran dari jaringan perbankan wajib melewati validasi *signature key* berstandar kriptografi SHA-512 sebelum memperbarui status faktur menjadi lunas pada basis data lokal. Mekanisme verifikasi tersebut meniadakan pemeriksaan mutasi manual dan menjaga akurasi kas [21].
 
 <br>
 
 ## 2.9 WhatsApp Gateway API
-Integrasi *WhatsApp Gateway* API memampukan aplikasi web mengirimkan pesan pemberitahuan langsung ke nomor pengguna tanpa mengoperasikan ponsel secara manual. Kanal pesan instan ini dipilih banyak pengembang sistem layanan karena rasio keterbacaan pesannya (*open rate*) maupun kecepatan tanggapan penerima melampaui pengiriman SMS dan surat elektronik [22].
+API *WhatsApp Gateway* mengirimkan pesan otomatis langsung ke ponsel pengguna. Saluran pesan instan tanpa pengoperasian ponsel fisik ini banyak dimanfaatkan pada sistem informasi layanan karena tingkat keterbacaan pesannya (*open rate*) maupun kecepatan respons penerima melampaui pengiriman SMS dan *email* [22].
 
-Komunikasi antar-*server* pada gerbang pesan ini dijalankan lewat permintaan *HTTP POST request* berbekal token autentikasi khusus. Pengiriman pesan pun berjalan terjadwal secara terprogram. Pengelola terbebas dari pekerjaan mengetik pengingat satu per satu, sementara pengguna menerima rincian informasi tepat pada waktunya [23].
+Pertukaran data antar-*server* pada gerbang pesan instan tersebut dijalankan melalui permintaan *HTTP POST request* yang diamankan menggunakan token autentikasi khusus. Pengiriman pesan secara terprogram membebaskan pengelola dari pengetikan pengingat satu per satu sekaligus memastikan rincian tagihan diterima pengguna tepat pada jadwal yang ditetapkan [23].
 
 <br>
 
 ## 2.10 Email Gateway API
-Pertukaran surat elektronik (*email*) di jaringan internet berjalan mengikuti aturan *Simple Mail Transfer Protocol* (SMTP) yang diamankan enkripsi TLS (*Transport Layer Security*). Saluran ini lazim dipakai aplikasi web untuk mendistribusikan dokumen administrasi resmi. Pesan yang masuk tersimpan permanen di kotak surat pengguna sehingga mudah dicari kembali sebagai bukti sah transaksi [24].
+Pertukaran *email* internet beroperasi menggunakan protokol SMTP berenkripsi keamanan TLS. Aplikasi berbasis web memanfaatkan standar *Simple Mail Transfer Protocol* tersebut untuk mendistribusikan dokumen administrasi resmi yang tersimpan permanen di kotak pesan pengguna sebagai bukti sah transaksi pembayaran [24].
 
-Di tingkat kerangka kerja web, pendistribusian kuitansi pembayaran, faktur tagihan digital, hingga tautan pemulihan kata sandi disalurkan melewati layanan *mail relay* terenkripsi. Reputasi pengirim yang terverifikasi menjaga surat resmi tersebut tetap mendarat di kotak masuk utama dan terhindar dari penyaringan folder *spam*, sekaligus melengkapi peran notifikasi cepat WhatsApp [25].
+Pada tingkat kerangka kerja web, pengiriman kuitansi pembayaran, faktur tagihan digital, hingga tautan pemulihan kata sandi disalurkan melalui layanan *mail relay* terenkripsi. Reputasi pengirim yang terverifikasi menjaga surat resmi tersebut tetap masuk ke kotak pesan utama tanpa tersaring ke folder *spam* sehingga melengkapi fungsi notifikasi instan WhatsApp [25].
 
 <br>
 
 ## 2.11 Cronjob
-Sistem operasi keluarga Unix menyediakan penjadwal tugas berbasis waktu (*time-based job scheduler*) bernama *cron job* untuk mengeksekusi perintah program secara mandiri pada menit, jam, tanggal, atau bulan tertentu. Seluruh eksekusi berlangsung di latar belakang *server*. Tanpa campur tangan operator di depan layar, rutinitas pemeliharaan data maupun perhitungan denda keterlambatan tetap berjalan presisi mengikuti kalender kerja yang ditetapkan [26].
+*Cron job* menjalankan perintah terjadwal secara otomatis pada sistem operasi Unix. Penjadwal tugas berbasis waktu (*time-based job scheduler*) di latar belakang *server* ini mengeksekusi pemeliharaan data maupun perhitungan denda keterlambatan secara presisi sesuai kalender kerja tanpa intervensi operator [26].
 
-Pada alur pengingat tagihan, *cron job* memanggil perintah konsol aplikasi secara berkala untuk menyisir daftar tanggal jatuh tempo *invoice* di basis data. Data faktur yang mendekati tenggat langsung diteruskan otomatis menuju gerbang WhatsApp dan *email* [27].
+Pada pengelolaan pengingat tagihan, konfigurasi *cron job* memanggil perintah konsol aplikasi secara berkala untuk memeriksa tanggal jatuh tempo *invoice* pada basis data. Rincian faktur yang mendekati batas waktu pembayaran langsung diteruskan secara otomatis menuju layanan gerbang WhatsApp dan *email* [27].
 
-Kerangka kerja web modern menyederhanakan pengelolaan jadwal ini lewat fitur *task scheduling*, di mana satu *daemon cron* sistem operasi sudah cukup menggerakkan seluruh antrean skrip di latar belakang. Penerbitan faktur bulanan maupun kalkulasi denda pun tereksekusi tepat jadwal. Selain itu, perancangan logika yang bersifat idempoten menjamin skrip penjadwal tidak akan mencetak tagihan kembar meskipun perintah konsol tidak sengaja terpanggil lebih dari sekali.
+Kerangka kerja web modern menyederhanakan penjadwalan tersebut melalui fitur *task scheduling* yang menggerakkan seluruh antrean perintah latar belakang hanya dengan mengaktifkan satu *daemon cron* sistem operasi. Penerapan logika yang bersifat idempoten pada skrip penjadwal turut menjamin ketepatan siklus penerbitan faktur bulanan serta mencegah terbentuknya tagihan ganda apabila perintah dieksekusi berulang.
 
 <br>
 
 ## 2.12 Metode Waterfall
-Rekayasa perangkat lunak bermodel *Waterfall* menata siklus pembangunan sistem secara berurutan layaknya aliran bertingkat. Satu fase kerja wajib dituntaskan penuh sebelum pengembang melangkah ke fase berikutnya, dimulai dari analisis kebutuhan, perancangan arsitektur, penulisan kode program, pengujian fungsional, hingga pemeliharaan pascarilis [28].
+Model *Waterfall* menata siklus pengembangan perangkat lunak secara berurutan hingga tuntas. Setiap fase pengerjaan wajib diselesaikan secara penuh sebelum beralih ke fase berikutnya, meliputi analisis kebutuhan, perancangan arsitektur, penulisan kode program, pengujian fungsional, serta pemeliharaan pascarilis [28].
 
-Pendekatan sekuensial semacam ini tepat diterapkan ketika aturan bisnis sistem sudah terdefinisi terang sejak awal. Dokumentasi teknis yang terkunci di tiap peralihan tahap memandu penerjemahan skema basis data dan rancangan layar menjadi baris kode secara terarah, sekaligus membendung perubahan spesifikasi mendadak di tengah pengerjaan.
+Pendekatan sekuensial ini sesuai diterapkan pada pembangunan sistem informasi yang memiliki spesifikasi aturan bisnis terdefinisi jelas sejak awal. Kelengkapan dokumentasi teknis di setiap peralihan tahap memandu penerjemahan skema basis data dan rancangan antarmuka menjadi kode aplikasi secara terarah sekaligus menekan perubahan spesifikasi mendadak.
 
 <br>
 
@@ -589,46 +589,46 @@ Pendekatan sekuensial semacam ini tepat diterapkan ketika aturan bisnis sistem s
 <br>
 
 ## 3.1 Objek Penelitian
-Penelitian ini mengambil objek pada Asri Boarding House di Jalan Maera Sari Nomor 1, Tembalang, Kota Semarang. Indekos ini menyewakan 32 unit kamar bertipe VIP, Deluxe, dan Standar bagi mahasiswa maupun pekerja di sekitar lingkungan kampus, namun pencatatan pemesanan kamar, tagihan bulanan, dan arus kas hariannya masih mengandalkan buku besar fisik. Kondisi lapangan itulah yang melatarbelakangi pembangunan aplikasi web manajemen kost berintegrasi *payment gateway* pada penelitian ini.
+Objek penelitian ini adalah Asri Boarding House yang berlokasi di Jalan Maera Sari Nomor 1, Tembalang, Kota Semarang. Usaha penyewaan indekos tersebut mengelola 32 unit kamar bertipe VIP, Deluxe, dan Standar bagi mahasiswa maupun pekerja di sekitar kawasan pendidikan. Selama ini, pencatatan reservasi kamar, penagihan sewa bulanan, dan pembukuan kas harian masih mengandalkan buku besar fisik sehingga membutuhkan dukungan sistem informasi terintegrasi *payment gateway*.
 
 <br>
 
 ## 3.2 Jenis Penelitian
-Kajian ini menggunakan metode Penelitian dan Pengembangan (*Research and Development* atau R&D) berbasis rekayasa perangkat lunak. Pendekatan tersebut dipilih untuk menghasilkan sekaligus menguji produk aplikasi fungsional yang langsung membenahi kendala administrasi sewa di lapangan [29]. Setiap tahap rekayasa diarahkan menjawab kebutuhan nyata pengelola.
+Penelitian ini menerapkan metode Penelitian dan Pengembangan (*Research and Development* atau R&D) melalui pendekatan rekayasa perangkat lunak. Metode tersebut dipilih untuk merancang, membangun, dan menguji produk aplikasi fungsional yang secara terukur menyelesaikan permasalahan administrasi sewa kamar sesuai kebutuhan operasional pengelola [29].
 
-Pendekatan R&D tersebut dijalankan melalui studi kasus tunggal pada alur operasional sewa kamar Asri Boarding House. Penggalian masalah awal dilakukan secara deskriptif kualitatif guna memetakan titik rawan pembukuan kas tulis tangan, keterlambatan penagihan bulanan, serta benturan reservasi unit; sesudahnya, aplikasi diuji secara fungsional dan dievaluasi langsung bersama pengguna di lokasi.
+Metode R&D tersebut dipadukan dengan studi kasus tunggal Asri Boarding House. Pengumpulan data awal dilakukan secara deskriptif kualitatif guna memetakan kendala pembukuan kas manual, keterlambatan penagihan bulanan, dan benturan reservasi unit sebelum perangkat lunak diuji secara fungsional bersama pengguna di lokasi.
 
 <br>
 
 ## 3.3 Sumber Data
-Bahan analisis dalam penelitian ini bersumber dari data primer dan data sekunder. Keduanya dipadukan untuk memetakan aturan bisnis indekos sekaligus menentukan spesifikasi modul pada Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* di Asri Boarding House.
+Sumber data yang digunakan dalam penelitian ini terdiri atas data primer dan data sekunder. Kedua kelompok data tersebut dipadukan untuk memetakan proses bisnis indekos sekaligus merumuskan spesifikasi modul pada Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* di Asri Boarding House.
 
 1. Data Primer  
-Informasi lapangan utama digali langsung dari para pelaku operasional di Asri Boarding House melalui sesi wawancara tatap muka bersama:
-* **Penjaga kost**, guna menelusuri alur kerja harian, mekanisme pencatatan kontrak kamar, serta letak selisih pembukuan pada buku besar manual.
-* **Penghuni kost**, guna menghimpun pengalaman saat memesan unit kamar, kendala pelunasan tagihan bulanan, dan kebutuhan tanda bukti bayar resmi.
+Data primer diperoleh secara langsung dari pelaku operasional di Asri Boarding House melalui wawancara tatap muka bersama:
+* **Penjaga kost**, untuk menggali prosedur operasional harian, mekanisme pencatatan kontrak kamar, serta kendala selisih pembukuan pada buku besar manual.
+* **Penghuni kost**, untuk menghimpun pengalaman pemesanan unit kamar, kendala pelunasan tagihan sewa bulanan, serta kebutuhan bukti pembayaran resmi.
 
 2. Data Sekunder  
-Landasan teknis dan pembanding operasional dilengkapi melalui penelusuran dokumen internal maupun pustaka ilmiah berikut:
-* Berkas pembukuan internal Asri Boarding House berupa buku kas tulis tangan, arsip bukti transfer sewa, kuitansi belanja perawatan gedung, serta tabel tarif 32 unit kamar.
-* Dokumentasi teknis pengembang untuk API Midtrans, layanan pesan WhatsApp Fonnte, dan kerangka kerja resmi Laravel.
-* Publikasi jurnal ilmiah serta buku rujukan rekayasa perangkat lunak yang mengulas sistem manajemen hunian dan integrasi gerbang pembayaran digital.
+Data sekunder dihimpun melalui penelusuran dokumen internal objek penelitian dan pustaka ilmiah pendukung yang meliputi:
+* Arsip pembukuan internal Asri Boarding House berupa buku kas tulis tangan, bukti transfer sewa, nota belanja pemeliharaan gedung, serta daftar tarif 32 unit kamar.
+* Dokumentasi teknis pengembang untuk integrasi API Midtrans, layanan pesan WhatsApp Fonnte, dan kerangka kerja resmi Laravel.
+* Publikasi jurnal ilmiah serta buku referensi rekayasa perangkat lunak yang membahas sistem manajemen hunian dan gerbang pembayaran digital.
 
 <br>
 
 ## 3.4 Teknik Pengumpulan Data
-Penjaringan informasi lapangan dilakukan secara kualitatif menggunakan teknik wawancara mendalam di lingkungan Asri Boarding House [30]. Pendekatan lisan memudahkan penggalian masalah nyata. Peneliti dapat menelusuri langsung hambatan pembukuan lama di pos pengelola sekaligus menangkap tanggapan jujur pengguna seusai mengoperasikan aplikasi web yang dibangun.
+Pengumpulan data lapangan dilaksanakan secara kualitatif melalui teknik wawancara mendalam di lingkungan Asri Boarding House [30]. Teknik tersebut memungkinkan peneliti menelusuri kendala pembukuan konvensional secara rinci pada sisi pengelola sekaligus menjaring tanggapan pengguna setelah mengoperasikan aplikasi web yang dibangun.
 
-Setiap sesi tanya jawab dilangsungkan secara tatap muka dengan bantuan perekam suara. Rekaman audio tersebut selanjutnya disalin menjadi naskah transkripsi tertulis supaya rincian keterangan narasumber tidak tercecer sewaktu dianalisis pada tahap perancangan kebutuhan maupun evaluasi akhir sistem bersama:
-* **Penjaga kost**, yang menyoroti perbandingan beban rekapitulasi kas, pemantauan keterisian 32 unit kamar, kepraktisan pengingat tagihan terjadwal, hingga penghematan waktu kerja pasca-beralih dari buku besar fisik.
-* **Penghuni kost**, yang mengulas kemudahan reservasi kamar daring, keterbacaan komponen tagihan sewa, kelancaran pelunasan via *payment gateway*, serta manfaat kuitansi digital resmi.
+Setiap sesi tanya jawab dilangsungkan secara tatap muka dengan bantuan alat perekam suara. Rekaman audio tersebut kemudian disalin ke dalam naskah transkripsi tertulis agar seluruh keterangan narasumber terdokumentasi utuh saat dianalisis pada tahap perancangan maupun evaluasi sistem bersama:
+* **Penjaga kost**, yang mengevaluasi perbandingan beban rekapitulasi kas, pemantauan keterisian 32 unit kamar, kepraktisan pengingat tagihan terjadwal, serta efisiensi kerja setelah beralih dari buku besar fisik.
+* **Penghuni kost**, yang menilai kemudahan reservasi kamar daring, kejelasan komponen tagihan sewa bulanan, kelancaran pelunasan melalui *payment gateway*, serta manfaat kuitansi digital resmi.
 
 <br>
 
 ## 3.5 Metode Pengembangan Sistem
-Pembangunan perangkat lunak Asri Boarding House mengikuti siklus sekuensial metode *Waterfall*. Setiap fase kerja wajib diperiksa ketuntasannya terlebih dahulu sebelum berlanjut ke fase berikutnya agar tidak ada spesifikasi fungsional yang tertinggal.
+Pengembangan aplikasi Asri Boarding House menerapkan model sekuensial *Waterfall* secara bertahap. Setiap fase pengerjaan diperiksa ketuntasannya terlebih dahulu sebelum berlanjut ke tahap berikutnya agar seluruh spesifikasi kebutuhan fungsional dan alur transaksi sewa terpenuhi secara utuh.
 
-Model sekuensial ini sesuai dengan karakter bisnis Asri Boarding House karena aturan sewa kamar hingga denda bulanan di lapangan sudah baku sejak awal observasi. Kepastian alur tersebut mempercepat penulisan kode program dan penyambungan *payment gateway*.
+Pemilihan metode *Waterfall* didasarkan pada aturan bisnis sewa kamar dan ketentuan denda bulanan di Asri Boarding House yang telah terdefinisi jelas sejak observasi awal. Kepastian alur operasional tersebut mengarahkan penyusunan kode program serta pengintegrasian *payment gateway* secara terstruktur.
 
 <div align="center">
 
@@ -640,12 +640,12 @@ Model sekuensial ini sesuai dengan karakter bisnis Asri Boarding House karena at
 
 <br>
 
-Alur kerja pada Gambar 3.1 dibuka oleh fase *requirement gathering and analysis* untuk memetakan kebutuhan operasional indekos lewat wawancara lapangan. Pada tahap *design* dan *implementation*, hasil analisis tersebut dituangkan ke dalam skema basis data serta rancangan layar, lalu dikodekan menggunakan *framework* Laravel yang terhubung langsung dengan gerbang pembayaran Midtrans. Seluruh modul kemudian melewati pengujian *black box testing* pada fase *integration & testing* serta *verification*. Tidak boleh ada alur transaksi yang gagal. Siklus rekayasa ini ditutup oleh tahap *operation & maintenance* melalui pengunggahan aplikasi ke *server hosting* disertai pemantauan dan perawatan rutin.
+Berdasarkan alur pada Gambar 3.1, siklus pengembangan diawali oleh tahap *requirement gathering and analysis* untuk menghimpun kebutuhan operasional melalui wawancara lapangan. Hasil pemetaan kebutuhan tersebut dituangkan ke dalam skema basis data dan rancangan antarmuka pada tahap *design*, lalu diterjemahkan menjadi kode aplikasi Laravel terintegrasi Midtrans pada tahap *implementation*. Selanjutnya, seluruh modul diuji menggunakan metode *black box testing* pada fase *integration & testing* serta *verification* guna memastikan ketepatan validasi setiap alur transaksi sewa. Rangkaian rekayasa perangkat lunak ini ditutup oleh tahap *operation & maintenance* melalui pengunggahan sistem ke *server hosting* beserta pemeliharaan berkala.
 
 <br>
 
 ## 3.6 Kerangka Pemikiran
-Kerangka pemikiran penelitian ini disusun mengikuti logika kerja *Research and Development* (R&D) guna melahirkan sistem informasi yang teruji bagi Asri Boarding House. Masalah administrasi lapangan dipetakan langsung menuju solusi teknis hingga tahap evaluasi.
+Kerangka pemikiran disusun mengikuti alur pendekatan *Research and Development* (R&D). Melalui kerangka kerja terstruktur ini, setiap permasalahan administrasi sewa kamar di Asri Boarding House dihubungkan secara sistematis dengan rancangan solusi perangkat lunak berbasis web hingga tahap evaluasi penerimaan pengguna.
 
 <div align="center">
 
@@ -656,7 +656,7 @@ Kerangka pemikiran penelitian ini disusun mengikuti logika kerja *Research and D
 </div>
 <br>
 
-Bagan pada Gambar 3.2 membagi alur kajian ke dalam empat komponen berantai. Komponen masukan (*input*) menghimpun potret kendala buku besar manual beserta daftar kebutuhan fungsional indekos, lalu diteruskan ke komponen proses (*process*) yang mencakup perancangan skema sistem, pengkodean aplikasi, dan pengujian modul. Rangkaian rekayasa tersebut melahirkan keluaran (*output*) berupa sistem informasi manajemen kost berbasis web yang siap pakai. Adapun dampak akhirnya (*outcome*) tercermin dari rapinya pembukuan kas bulanan serta ringkasnya pelunasan sewa bagi penjaga kost maupun penghuni kost.
+Bagan pada Gambar 3.2 memetakan alur kajian penelitian ke dalam empat komponen yang saling berkesinambungan. Komponen masukan (*input*) merangkum kendala pembukuan buku besar manual beserta daftar kebutuhan sistem, kemudian diteruskan menuju komponen proses (*process*) yang meliputi perancangan arsitektur, pengodean aplikasi, dan pengujian fungsionalitas. Seluruh tahapan rekayasa tersebut menghasilkan keluaran (*output*) berupa sistem informasi manajemen kost berbasis web yang siap dioperasikan. Adapun capaian akhirnya (*outcome*) ditunjukkan oleh ketertiban pembukuan kas bulanan serta kemudahan pelunasan tagihan sewa bagi penjaga kost maupun penghuni kost.
 
 <br>
 
@@ -672,12 +672,12 @@ Bagan pada Gambar 3.2 membagi alur kajian ke dalam empat komponen berantai. Komp
 
 ## 4.1 Perancangan Aplikasi
 
-Tahap perancangan menerjemahkan kebutuhan operasional Asri Boarding House ke dalam cetak biru teknis sebelum penulisan kode program dimulai. Pemodelan sistem diwujudkan melalui *use case diagram* untuk batas wewenang pengguna, *Entity Relationship Diagram* (ERD) bagi relasi tabel, serta *activity diagram* dan *flowchart* guna memetakan urutan logika transaksi.
+Tahap perancangan menerjemahkan kebutuhan operasional indekos menjadi cetak biru teknis sistem. Pemodelan arsitektur ini menggunakan *use case diagram* untuk memetakan batas wewenang pengguna, *Entity Relationship Diagram* (ERD) untuk struktur relasi tabel, serta *activity diagram* dan *flowchart* guna menguraikan logika transaksi.
 
 <br>
 
 ### 4.1.1 Use Case Diagram
-Pembagian wewenang pengguna pada Sistem Informasi Manajemen Kost Asri Boarding House digambarkan melalui *use case diagram* pada Gambar 4.1. Tiap peran hanya dapat membuka menu sesuai porsi hak aksesnya.
+Pembagian wewenang pengguna pada Sistem Informasi Manajemen Kost Asri Boarding House dipetakan melalui *use case diagram* pada Gambar 4.1. Pemisahan peran ini membatasi akses menu sesuai hak akses tiap akun.
 
 <br>
 
@@ -691,21 +691,21 @@ Pembagian wewenang pengguna pada Sistem Informasi Manajemen Kost Asri Boarding H
 
 <br>
 
-Gambar 4.1 memisahkan interaksi sistem ke dalam tiga aktor: calon penyewa, admin (penjaga kost), dan penyewa aktif. Batas akses ketiganya dikunci ketat sejak gerbang autentikasi.
+Diagram pada Gambar 4.1 memisahkan interaksi operasional aplikasi web ke dalam tiga peran pengguna utama yang mencakup calon penyewa, admin atau penjaga kost, serta penyewa aktif. Batas wewenang ketiga aktor tersebut dikendalikan ketat sejak tahap autentikasi akun.
 
 1. Calon Penyewa  
-Calon penyewa mewakili pengunjung publik pencari hunian di situs web. Begitu menemukan tipe unit yang diminati dari katalog fasilitas dan harga Asri Boarding House, pemohon wajib membuat akun agar dapat mengajukan reservasi daring dari luar kota tanpa perlu datang lebih dulu ke lokasi kost. Pesanan kamar baru terkunci resmi di basis data setelah uang muka dilunasi melalui gerbang pembayaran Midtrans, sehingga peluang benturan pesanan ganda tertutup rapat.
+Calon penyewa merupakan pengunjung publik yang menelusuri informasi ketersediaan kamar, fasilitas, dan tarif sewa Asri Boarding House melalui situs web. Setelah menemukan tipe unit yang sesuai, pemohon diwajibkan mendaftarkan akun agar dapat mengajukan reservasi daring dari luar kota tanpa perlu datang terlebih dahulu ke lokasi. Pesanan kamar baru dikunci secara resmi pada basis data setelah uang muka dilunasi melalui gerbang pembayaran Midtrans sehingga risiko benturan pesanan ganda dapat dihindarkan.
 
 2. Admin (Penjaga Kost)  
-Pengawasan operasional harian indekos berada di tangan admin atau penjaga kost. Lewat dasbor khusus pengelola, aktor ini mengatur inventaris 32 unit kamar, menyesuaikan tarif sewa, serta memeriksa keabsahan kartu identitas penghuni baru. Pengecekan mutasi rekening bank secara manual tidak lagi diperlukan karena status tagihan berubah otomatis saat pembayaran masuk; dengan demikian, penjaga kost leluasa mencurahkan waktunya untuk menangani laporan perbaikan fasilitas kamar.
+Pengelolaan operasional harian indekos dijalankan sepenuhnya oleh admin atau penjaga kost melalui dasbor khusus pengelola. Aktor ini berwenang mengatur inventaris 32 unit kamar, memperbarui tarif sewa, serta memverifikasi kelengkapan dokumen identitas penghuni baru. Pemeriksaan mutasi rekening bank secara manual tidak lagi diperlukan karena status tagihan diperbarui otomatis saat pembayaran terverifikasi. Kemudahan tersebut memungkinkan penjaga kost memfokuskan waktu kerjanya untuk menindaklanjuti laporan kerusakan fasilitas kamar.
 
 3. Penyewa Kost (Penyewa Aktif)  
-Penghuni resmi yang sudah menempati kamar mengakses portal penyewa aktif. Setiap awal bulan, rincian nominal *invoice* beserta batas tanggal jatuh tempo tersaji jelas di layar akun masing-masing. Penghuni cukup melunasi tagihan sewa maupun denda keterlambatan lewat kanal pembayaran digital untuk langsung mengunduh kuitansi elektronik resmi, atau membuka menu pengaduan tatkala fasilitas di dalam kamarnya mengalami kerusakan.
+Penghuni resmi yang telah menempati unit kamar memiliki akses khusus menuju portal layanan mandiri penyewa aktif. Pada setiap awal periode penagihan, rincian nominal *invoice* bulanan beserta batas tanggal jatuh tempo ditampilkan secara transparan pada layar akun masing-masing. Penghuni dapat melunasi tagihan sewa maupun denda keterlambatan melalui kanal pembayaran digital untuk langsung mengunduh kuitansi elektronik resmi, serta mengajukan tiket keluhan apabila fasilitas kamar mengalami kerusakan.
 
 <br>
 
 ### 4.1.2 Entity Relationship Diagram (ERD)
-Penyimpanan data aplikasi ini dibangun di atas model pangkalan data relasional. Karena jumlah tabel dan atribut relasinya cukup padat, penyajian ERD pada Gambar 4.2 dipecah menjadi dua bagian: sub-diagram (a) yang memuat tabel transaksi hunian inti, serta sub-diagram (b) yang menangani pencatatan operasional dan layanan komunikasi publik.
+Struktur penyimpanan aplikasi ini dirancang menggunakan model basis data relasional. Mengingat banyaknya atribut dan keterkaitan antartabel, penyajian ERD pada Gambar 4.2 dipisahkan menjadi subdiagram (a) yang memuat tabel transaksi hunian inti serta subdiagram (b) untuk operasional dan komunikasi publik.
 
 <br>
 
@@ -729,29 +729,29 @@ Penyimpanan data aplikasi ini dibangun di atas model pangkalan data relasional. 
 
 <br>
 
-Rancangan skema pada Gambar 4.2 memisahkan kelompok tabel transaksi sewa dari tabel pendukung layanan harian ke dalam dua gugus modul berikut:
+Skema basis data pada Gambar 4.2 memisahkan domain transaksi penyewaan kamar dari layanan pendukung operasional harian ke dalam dua kelompok modul fungsional berikut:
 
 1. Modul Pengelolaan Kamar, Pengguna, Reservasi, dan Pembayaran (Gambar 4.2 (a))  
-Inti pendataan hunian bertumpu pada relasi antara tabel *users*, *kamar*, dan tabel penghubung *penyewa*. Akun kredensial pengelola maupun penghuni disimpan di tabel *users*, sedangkan spesifikasi fisik, tarif, dan status keterisian 32 unit kamar dikelola pada tabel *kamar*. Keduanya dipertemukan oleh tabel *penyewa* berelasi satu-ke-banyak (1:N) yang merekam penempatan unit spesifik beserta penguncian tarif kontrak (*snapshot* harga), tanggal masuk, masa berakhir sewa, dan kontak darurat wali; berkat cara ini, perubahan harga kamar di kemudian hari tidak merusak nilai kontrak penghuni lama.
+Pendataan hunian bertumpu pada relasi antara tabel *users*, *kamar*, dan tabel penghubung *penyewa*. Akun kredensial pengelola maupun penghuni dikelola pada tabel *users*, sedangkan spesifikasi fisik, tarif, dan status ketersediaan 32 unit kamar disimpan pada tabel *kamar*. Kedua tabel utama tersebut dihubungkan oleh tabel *penyewa* melalui relasi satu-ke-banyak (1:N) untuk mencatat penempatan unit spesifik beserta tanggal masuk, masa berakhir sewa, dan kontak darurat wali. Penguncian tarif kontrak (*snapshot* harga) pada tabel ini menjaga nilai kesepakatan penghuni lama tetap konsisten meskipun harga sewa kamar diperbarui di kemudian hari.
 
-Pencatatan siklus uang sewa mengalir melewati tabel *reservasi*, *tagihan*, dan *pembayaran*. Setiap pengajuan kamar daring mula-mula direkam ke tabel *reservasi* menggunakan kode pesanan unik sebelum diteruskan menjadi kewajiban uang muka atau tagihan bulanan di tabel *tagihan*. Sinyal *webhook* Midtrans kemudian langsung merekam nomor referensi bank dan waktu lunas ke tabel *pembayaran*.
+Alur transaksi keuangan dikelola melalui keterkaitan tabel *reservasi*, *tagihan*, dan *pembayaran*. Setiap pengajuan sewa kamar secara daring terlebih dahulu dicatat pada tabel *reservasi* menggunakan kode pesanan unik sebelum diteruskan menjadi rincian uang muka atau sewa berkala di tabel *tagihan*. Setelah pelunasan terverifikasi oleh Midtrans, sinyal *webhook* secara otomatis merekam nomor referensi perbankan beserta waktu penyelesaian transaksi ke dalam tabel *pembayaran*.
 
 <br>
 
 2. Modul Layanan Keluhan, Operasional Kost, Komunikasi, dan Informasi (Gambar 4.2 (b))  
-Urusan perawatan gedung dan arus kas keluar ditangani oleh tabel *keluhan*, *pengeluaran*, serta *log_notifikasi*. Tiket kerusakan kamar kiriman penghuni masuk ke tabel *keluhan* lengkap dengan kategori sarana dan lampiran foto fisiknya untuk ditindaklanjuti penjaga kost. Di sisi keuangan, pembelanjaan rutin seperti token listrik area umum, tagihan air, dan ongkos teknisi dihimpun pada tabel *pengeluaran* sebagai pengurang pendapatan kotor, sementara rekam jejak pengiriman pengingat WhatsApp Fonnte maupun *email* SMTP disimpan di tabel *log_notifikasi*.
+Pemeliharaan fasilitas gedung dan pencatatan arus kas keluar dipusatkan pada tabel *keluhan*, *pengeluaran*, serta *log_notifikasi*. Laporan kerusakan kamar dari penghuni dihimpun pada tabel *keluhan* lengkap dengan kategori sarana dan lampiran foto bukti fisik untuk ditindaklanjuti penjaga kost. Biaya operasional rutin seperti pembelian token listrik area umum, tagihan air, dan jasa teknisi dicatat pada tabel *pengeluaran* sebagai pengurang pendapatan kotor. Adapun tabel *log_notifikasi* menyimpan rekam jejak pengiriman pesan pengingat otomatis melalui gerbang WhatsApp Fonnte dan *email* SMTP.
 
-Komunikasi tamu dan konten halaman publik ditopang tabel *guest_chat_threads*, *chat_messages*, *customer_reviews*, *peraturan*, serta *faqs*. Tanpa perlu mendaftar akun, pengunjung dapat berkonsultasi lewat sesi *guest_chat_threads* yang menampung riwayat balasan di tabel *chat_messages* melalui relasi satu-ke-banyak (1:N). Ulasan penghuni selanjutnya disimpan di tabel *customer_reviews*, sedangkan tata tertib dan tanya-jawab dikelola lewat tabel *peraturan* serta *faqs*.
+Layanan komunikasi pengunjung dan pengelolaan informasi publik ditopang oleh tabel *guest_chat_threads*, *chat_messages*, *customer_reviews*, *peraturan*, serta *faqs*. Pengunjung situs web dapat berkonsultasi langsung tanpa mendaftarkan akun melalui sesi *guest_chat_threads* yang menampung riwayat percakapan pada tabel *chat_messages* dengan relasi satu-ke-banyak (1:N). Selain itu, ulasan pengalaman penghuni disimpan pada tabel *customer_reviews*, sedangkan rincian tata tertib hunian dan daftar tanya jawab dikelola melalui tabel *peraturan* serta *faqs*.
 
 <br>
 
 ### 4.1.3 Activity Diagram
-Urutan interaksi antara tindakan pengguna, pemrosesan aplikasi web, dan layanan eksternal dipetakan menggunakan *activity diagram*. Pemodelan dibagi ke dalam Gambar 4.3, Gambar 4.4, serta Gambar 4.5 sesuai peran calon penyewa, admin, dan penyewa aktif guna memperjelas alur kerja tiap aktor.
+Diagram aktivitas memetakan interaksi pengguna, aplikasi web, dan layanan pihak ketiga. Pemodelan proses bisnis tersebut dibagi ke dalam Gambar 4.3, Gambar 4.4, dan Gambar 4.5 mengikuti peran calon penyewa, admin, serta penyewa aktif guna memperjelas alur kerja tiap aktor.
 
 <br>
 
 1. Calon Penyewa  
-Rangkaian aktivitas calon penyewa disusun agar pemesanan kamar dari luar kota berjalan mandiri sejak memilih unit di katalog hingga membayar uang muka. Urutan langkah tersebut dipetakan pada Gambar 4.3.
+Urutan aktivitas pemesanan mandiri calon penyewa dipetakan pada Gambar 4.3.
 
 <br>
 
@@ -765,12 +765,12 @@ Rangkaian aktivitas calon penyewa disusun agar pemesanan kamar dari luar kota be
 
 <br>
 
-Alur Gambar 4.3 dimulai ketika calon penyewa memilih satu unit kosong dari 32 kamar. Sistem memvalidasi isian biodata pemohon lebih dulu sebelum meminta token transaksi ke *server* Midtrans Snap guna menampilkan opsi bayar *Virtual Account* atau dompet elektronik. Pelunasan yang berhasil seketika mengunci status unit di basis data sekaligus memicu pengiriman bukti reservasi via WhatsApp Fonnte.
+Alur aktivitas pada Gambar 4.3 berawal ketika calon penyewa memilih salah satu unit kosong dari 32 kamar yang tersedia. Sistem memeriksa kelengkapan biodata pemohon terlebih dahulu sebelum meminta token transaksi ke *server* Midtrans Snap guna menampilkan pilihan pembayaran *Virtual Account* atau dompet digital. Pelunasan uang muka yang tervalidasi berhasil akan langsung mengunci status unit kamar di basis data sekaligus memicu pengiriman bukti reservasi melalui layanan WhatsApp Fonnte.
 
 <br>
 
 2. Admin (Penjaga Kost)  
-Di sisi pengelola, diagram aktivitas menitikberatkan pada pengelolaan ketersediaan unit, pemeriksaan dokumen penyewa baru, serta penyusunan rekapitulasi kas. Urutan kerja penjaga kost tersebut diperlihatkan pada Gambar 4.4.
+Rangkaian aktivitas pengelolaan harian penjaga kost diperlihatkan pada Gambar 4.4.
 
 <br>
 
@@ -784,12 +784,12 @@ Di sisi pengelola, diagram aktivitas menitikberatkan pada pengelolaan ketersedia
 
 <br>
 
-Proses kerja dalam Gambar 4.4 diawali dengan masuknya penjaga kost ke dasbor admin melalui halaman autentikasi khusus. Dari ruang kendali tersebut, pengelola mengatur status 32 unit kamar, memperbarui harga sewa, dan memeriksa kecocokan identitas calon penghuni sebelum mengaktifkan masa tinggalnya. Penerbitan faktur bulanan beserta pengiriman pengingat ke WhatsApp penghuni berjalan otomatis di sisi sistem; pada penghujung bulan, admin tinggal mencatat nota belanja operasional lalu mengunduh laporan kas bersih.
+Rangkaian proses dalam Gambar 4.4 dimulai saat penjaga kost masuk ke dasbor admin. Melalui panel kendali tersebut, pengelola mengatur ketersediaan 32 unit kamar, memperbarui tarif sewa, serta memverifikasi berkas identitas calon penghuni baru sebelum mengaktifkan masa kontrak tinggalnya. Penerbitan faktur bulanan dan pengiriman pengingat WhatsApp berjalan otomatis sehingga pada akhir bulan admin cukup mencatat pengeluaran operasional lalu mengunduh laporan kas bersih.
 
 <br>
 
 3. Penyewa Aktif  
-Sepanjang masa sewa berlangsung, aktivitas penghuni terpusat pada portal layanan mandiri. Gambar 4.5 menjabarkan alur pemeriksaan faktur bulanan, pembayaran non-tunai lewat gerbang digital, hingga pelaporan kerusakan fasilitas kamar.
+Selama masa kontrak sewa berlangsung, aktivitas penghuni terpusat pada penggunaan portal layanan mandiri. Gambar 4.5 menguraikan alur pemeriksaan faktur sewa bulanan, penyelesaian pembayaran nontunai melalui gerbang digital, hingga pelaporan kerusakan fasilitas kamar.
 
 <br>
 
@@ -803,12 +803,12 @@ Sepanjang masa sewa berlangsung, aktivitas penghuni terpusat pada portal layanan
 
 <br>
 
-Di dalam alur Gambar 4.5, penghuni yang sudah masuk ke portal penyewa langsung disuguhi rincian tagihan sewa yang mendekati tanggal jatuh tempo. Penekanan tombol bayar seketika membuka jendela *pop-up* Midtrans Snap di halaman yang sama. Setelah transfer bank atau saldo dompet digital terkonfirmasi lunas dan memperpanjang masa aktif sewa, penghuni bebas mengunduh kuitansi PDF resmi maupun mengajukan tiket perbaikan apabila sarana kamarnya bermasalah.
+Melalui alur pada Gambar 4.5, penghuni yang telah masuk ke portal penyewa dapat langsung memeriksa rincian tagihan sewa yang mendekati tanggal jatuh tempo. Penekanan tombol pembayaran akan menampilkan jendela *pop-up* Midtrans Snap tanpa berpindah halaman peramban. Setelah pembayaran melalui transfer bank atau dompet digital terkonfirmasi lunas dan memperpanjang masa aktif sewa, penghuni dapat mengunduh kuitansi PDF resmi maupun mengajukan tiket perbaikan apabila sarana kamar mengalami kendala.
 
 <br>
 
 ### 4.1.4 Flowchart Sistem
-Logika pemrosesan sistem sejak pengajuan reservasi awal sampai pengaktifan status penghuni resmi di Asri Boarding House dirangkum melalui *flowchart* pada Gambar 4.6. Simpul percabangannya (*decision*) memperlihatkan penyaringan status kamar dan validasi transaksi.
+Bagan alir Gambar 4.6 memetakan logika reservasi awal hingga aktivasi penghuni. Titik-titik percabangan keputusan (*decision*) pada bagan tersebut memperlihatkan tahapan penyaringan ketersediaan 32 unit kamar dan validasi status transaksi pembayaran di Asri Boarding House.
 
 <br>
 
@@ -822,20 +822,20 @@ Logika pemrosesan sistem sejak pengajuan reservasi awal sampai pengaktifan statu
 
 <br>
 
-Rangkaian logika Gambar 4.6 bergerak saat calon penyewa membuka situs Asri Boarding House untuk mengecek ketersediaan 32 unit kamar. Jika unit incaran masih kosong, pemohon mengisi formulir biodata, mengunggah foto kartu identitas, memilih durasi sewa, lalu diarahkan menuju gerbang pembayaran Midtrans guna memilih kanal transfer bank atau dompet digital. Transaksi yang gagal atau kedaluwarsa akan dikembalikan ke tahap pemilihan metode bayar. Sebaliknya, pelunasan yang sah langsung mengunci unit kamar di basis data serta mengirimkan bukti reservasi via WhatsApp Fonnte; alur pun tuntas ketika pemohon datang menyerahkan berkas fisik kepada penjaga kost untuk diverifikasi, menerima kunci kamar, dan resmi berstatus penyewa aktif.
+Logika pemrosesan pada Gambar 4.6 bergerak sejak calon penyewa mengakses situs web Asri Boarding House untuk memeriksa ketersediaan 32 unit kamar. Apabila unit yang dipilih masih tersedia, pemohon mengisi formulir reservasi, mengunggah foto kartu identitas, menentukan durasi sewa, lalu diarahkan ke gerbang pembayaran Midtrans guna memilih metode transfer bank atau dompet digital. Transaksi yang gagal atau melewati batas waktu pembayaran akan dikembalikan ke tahap pemilihan kanal bayar. Sebaliknya, pembayaran yang tervalidasi lunas langsung mengunci unit kamar pada basis data serta mengirimkan bukti reservasi via WhatsApp Fonnte. Seluruh alur berakhir ketika pemohon tiba di lokasi indekos untuk verifikasi berkas fisik oleh penjaga kost, menerima kunci kamar, dan diaktifkan sebagai penyewa resmi.
 
 <br>
 
 ## 4.2 Implementasi Antarmuka Sistem
-Rancangan layar yang telah disusun sebelumnya diwujudkan menjadi halaman-halaman web fungsional dengan langgam visual *Neo-Brutalism* bergaris tepi tebal, kontras warna tajam, serta tata letak responsif. Uraian antarmuka pada sub-bab ini dipisahkan menurut empat kelompok hak akses: pengunjung umum, calon penyewa, admin atau penjaga kost, dan penyewa aktif.
+Hasil perancangan visual antarmuka sistem diwujudkan menjadi halaman-halaman web fungsional dengan pendekatan visual *Neo-Brutalism* yang bercirikan garis tepi tegas, kontras warna tinggi, serta tata letak responsif. Pembahasan antarmuka pada subbab ini dikelompokkan ke dalam empat bagian sesuai peran akses pengguna, yakni pengunjung umum, calon penyewa, admin atau penjaga kost, dan penyewa aktif.
 
 <br>
 
 ### 4.2.1 Implementasi Umum
-Kelompok antarmuka umum menghimpun sebelas halaman publik yang langsung terbuka tanpa perlu masuk akun. Pengunjung bebas menelusuri profil indekos, sisa unit kosong, kelengkapan fasilitas, alur reservasi, halaman autentikasi, hingga jendela obrolan tamu.
+Kelompok antarmuka umum mencakup sebelas halaman publik yang dapat diakses langsung oleh pengunjung tanpa harus masuk ke dalam akun terlebih dahulu. Rangkaian halaman ini menyajikan informasi profil indekos, ketersediaan unit kamar, daftar fasilitas, panduan reservasi, gerbang autentikasi, hingga fitur obrolan tamu.
 
 1. Implementasi Antarmuka *Home Page*  
-Beranda utama (*home page*) menyambut mahasiswa maupun pekerja perantau yang sedang mencari kamar sewa di kawasan Tembalang. Tanpa harus datang ke lokasi, calon penghuni sudah dapat meninjau profil singkat Asri Boarding House beserta kategori kamar dan fasilitas utamanya dalam tata letak yang tetap terbaca jelas di layar laptop maupun ponsel pintar (Gambar 4.7).
+Halaman beranda utama (*home page*) menjadi titik akses awal bagi mahasiswa maupun pekerja perantau yang mencari hunian sewa di kawasan Tembalang. Pengunjung dapat meninjau profil Asri Boarding House beserta kategori kamar dan fasilitas unggulan tanpa datang langsung ke lokasi melalui tata letak responsif yang ditampilkan pada Gambar 4.7.
 
 <div align="center">
 
@@ -845,14 +845,14 @@ Beranda utama (*home page*) menyambut mahasiswa maupun pekerja perantau yang sed
 
 </div>
 
-Bilah navigasi utama di sisi teratas Gambar 4.7 memuat pintasan menuju katalog kamar, daftar fasilitas, panduan *booking*, serta gerbang masuk akun. Bidang tengahnya terbelah menjadi spanduk pengenalan indekos lengkap dengan tombol cari kamar di sebelah kiri dan potret fisik gedung di sebelah kanan, sedangkan sudut kanan bawah menyematkan tombol obrolan langsung ke penjaga kost.
+Bilah navigasi utama di sisi teratas Gambar 4.7 memuat tautan menuju katalog kamar, daftar fasilitas, panduan *booking*, serta tombol akses akun. Area tengah layar memadukan spanduk pengenalan indekos bertombol pencarian kamar di sisi kiri dengan foto bangunan fisik di sisi kanan, dilengkapi tombol obrolan interaktif pada sudut kanan bawah layar.
 
 <br>
 
 2. Implementasi Antarmuka Fasilitas Kost  
-Daftar sarana bersama yang dapat dipakai seluruh penghuni Asri Boarding House dijabarkan terbuka pada halaman fasilitas kost. Calon penyewa pun memiliki gambaran objektif mengenai kelayakan hunian sebelum memutuskan memesan unit.
+Halaman fasilitas kost menjabarkan berbagai sarana penunjang bersama yang dapat dimanfaatkan oleh seluruh penghuni Asri Boarding House. Keterbukaan informasi sarana tersebut membantu calon penyewa menilai kelayakan lingkungan tempat tinggal sebelum mengajukan pemesanan unit kamar.
 
-Tiap fasilitas dilengkapi ringkasan fungsi dan ketentuan pemakaiannya sehari-hari. Wujud halaman tersebut diperlihatkan pada Gambar 4.8.
+Setiap fasilitas disertai uraian fungsi serta aturan pemakaiannya pada Gambar 4.8.
 
 <div align="center">
 
@@ -862,12 +862,12 @@ Tiap fasilitas dilengkapi ringkasan fungsi dan ketentuan pemakaiannya sehari-har
 
 </div>
 
-Susunan kartu berkisi (*grid*) digunakan pada Gambar 4.8 untuk menata sarana komunal seperti dapur bersama, lahan parkir kendaraan, jaringan internet nirkabel (*Wi-Fi*), serta kamera pengawas (CCTV). Masing-masing kartu menampilkan foto asli di lokasi beserta judul tebal dan keterangan peruntukannya secara ringkas.
+Tata letak kartu berbasis kisi (*grid*) pada Gambar 4.8 mengelompokkan sarana komunal seperti dapur bersama, area parkir kendaraan, jaringan internet nirkabel (*Wi-Fi*), serta kamera pengawas (CCTV). Masing-masing kartu menampilkan foto dokumentasi asli di lokasi beserta judul fasilitas berhuruf tebal dan deskripsi singkat peruntukannya.
 
 <br>
 
 3. Implementasi Antarmuka Tipe Kamar Kost  
-Spesifikasi ruang beserta daftar perabot tiap kategori unit di Asri Boarding House dipaparkan melalui katalog tipe kamar kost. Ukuran ruangan, ketersediaan kamar mandi dalam, sampai tarif sewa bulanan terpampang terang sehingga calon penghuni tinggal mencocokkannya dengan anggaran bulanan, lalu menekan tombol pesan pada kartu unit incaran sebagaimana tampak dalam Gambar 4.9.
+Katalog tipe kamar kost memaparkan spesifikasi ruang beserta kelengkapan perabot tiap unit di Asri Boarding House. Ukuran ruang, fasilitas kamar mandi dalam, dan tarif sewa bulanan tercantum jelas agar calon penghuni dapat menyesuaikan anggaran sebelum menekan tombol pesan pada Gambar 4.9.
 
 <div align="center">
 
@@ -877,14 +877,14 @@ Spesifikasi ruang beserta daftar perabot tiap kategori unit di Asri Boarding Hou
 
 </div>
 
-Kartu katalog tipe Deluxe pada Gambar 4.9 memajang potret area tidur dan kamar mandi dalamnya. Di bawah bingkai foto tertera tarif sewa per bulan, lencana sisa kamar kosong, serta rincian perabot berupa kasur, meja belajar, lemari pakaian, AC, dan pemanas air (*water heater*), diikuti tombol biru **"Pemesanan Kamar"** sebagai pintu masuk formulir reservasi.
+Kartu katalog tipe Deluxe dalam Gambar 4.9 menampilkan foto area tidur beserta kamar mandi dalamnya. Bagian bawah bingkai foto mencantumkan tarif sewa bulanan, lencana sisa unit kosong, serta daftar inventaris berupa kasur, meja belajar, lemari pakaian, AC, dan pemanas air (*water heater*). Pengguna dapat menekan tombol biru **"Pemesanan Kamar"** untuk membuka formulir reservasi.
 
 <br>
 
 4. Implementasi Antarmuka Galeri Kost  
-Dokumentasi fisik bangunan dan suasana lingkungan harian Asri Boarding House dikumpulkan di dalam halaman galeri kost. Potret tampak depan gedung, koridor kamar, area parkir, hingga ruang bersama sengaja disajikan utuh bagi calon penyewa asal luar kota.
+Antarmuka galeri kost menghimpun dokumentasi visual bangunan fisik dan suasana lingkungan harian di Asri Boarding House. Penyajian foto tampak depan gedung, koridor kamar, area parkir, hingga ruang bersama bertujuan memberikan gambaran nyata bagi calon penyewa dari luar daerah.
 
-Seluruh foto disusun proporsional dalam tata letak kisi yang dapat diperbesar lewat satu klik. Tampilan galeri tersebut tersaji pada Gambar 4.10.
+Seluruh foto disusun proporsional pada Gambar 4.10 dan dapat diperbesar saat ditekan.
 
 <div align="center">
 
@@ -894,12 +894,12 @@ Seluruh foto disusun proporsional dalam tata letak kisi yang dapat diperbesar le
 
 </div>
 
-Deretan foto dokumentasi di dalam Gambar 4.10 memperlihatkan fasad bangunan, lahan parkir motor dan mobil, lorong kamar lantai satu maupun lantai dua, serta ruang dapur bersama. Efek transisi halus muncul saat kursor menyentuh tiap bingkai foto guna memperjelas kondisi kebersihan gedung.
+Deretan dokumentasi visual pada Gambar 4.10 memperlihatkan fasad bangunan, lahan parkir kendaraan roda dua dan empat, lorong kamar lantai satu maupun dua, serta ruang dapur bersama. Setiap bingkai foto dilengkapi efek transisi halus saat disentuh kursor guna memperjelas tampilan kondisi kebersihan gedung.
 
 <br>
 
 5. Implementasi Antarmuka Alur Cara Reservasi  
-Pengunjung baru yang belum terbiasa menyewa kamar secara daring dipandu lewat halaman alur cara reservasi. Urutan langkah sejak registrasi akun, pemilihan unit kosong, pengisian biodata, hingga pembayaran uang muka dijabarkan runtut pada Gambar 4.11 supaya pemohon dapat menyiapkan kartu identitas lebih dulu sebelum membuka formulir sewa.
+Pengunjung baru yang hendak menyewa kamar secara daring dipandu melalui halaman alur cara reservasi. Tahapan pemesanan sejak registrasi akun, pemilihan unit kosong, pengisian biodata, hingga pembayaran uang muka diuraikan secara berurutan pada Gambar 4.11 agar calon penyewa dapat menyiapkan dokumen identitas sebelum mengisi formulir sewa.
 
 <div align="center">
 
@@ -909,12 +909,12 @@ Pengunjung baru yang belum terbiasa menyewa kamar secara daring dipandu lewat ha
 
 </div>
 
-Lima tahapan sewa kamar divisualisasikan berurutan dalam Gambar 4.11: pembuatan akun, seleksi unit kamar, pelengkapan profil diri, pelunasan uang muka via Midtrans, dan penerimaan tanda bukti reservasi. Setiap langkah diberi nomor urut berbingkai tebal disertai penjelasan ringkas agar prosedur pemesanan langsung dipahami tanpa harus bertanya berulang kali kepada penjaga kost.
+Visualisasi pada Gambar 4.11 menguraikan lima langkah pemesanan kamar, meliputi pembuatan akun, pemilihan unit kamar, pelengkapan profil diri, pelunasan uang muka melalui Midtrans, dan penerimaan bukti reservasi. Setiap langkah ditandai nomor urut berbingkai tebal dengan penjelasan ringkas agar prosedur sewa dipahami tanpa harus bertanya berulang kali kepada penjaga kost.
 
 <br>
 
 6. Implementasi Antarmuka Testimoni Penyewa Kost  
-Kesan para penghuni yang sedang maupun pernah tinggal di Asri Boarding House ditampilkan apa adanya pada bagian testimoni. Ulasan seputar kebersihan koridor, keamanan lingkungan, dan ketanggapan pengelola memberi rujukan nyata bagi calon penyewa sebelum mengunci kamar pilihan (Gambar 4.12).
+Bagian testimoni menampilkan ulasan serta penilaian dari para penghuni yang pernah maupun sedang menetap di Asri Boarding House. Penilaian mengenai kebersihan koridor, keamanan gedung, dan kesigapan pengelola pada Gambar 4.12 memberikan bahan pertimbangan objektif bagi calon penyewa sebelum memilih unit kamar.
 
 <div align="center">
 
@@ -924,14 +924,14 @@ Kesan para penghuni yang sedang maupun pernah tinggal di Asri Boarding House dit
 
 </div>
 
-Ulasan penghuni pada Gambar 4.12 dirangkai dalam kartu geser (*carousel*) dua arah yang memuat kutipan pengalaman tinggal, foto profil, inisial nama, kategori kamar yang dihuni, serta lima ikon bintang penanda tingkat kepuasan.
+Komponen ulasan dalam Gambar 4.12 menata penilaian penghuni ke dalam deretan kartu geser (*carousel*) dua arah yang mudah dijelajahi. Setiap kartu memuat kutipan pengalaman tinggal, foto profil, inisial nama penghuni, kategori kamar yang ditempati, serta lima ikon bintang penanda tingkat kepuasan layanan.
 
 <br>
 
 7. Implementasi Antarmuka FAQ  
-Pertanyaan yang berulang kali diajukan calon penghuni mengenai tata tertib dan aturan sewa Asri Boarding House dihimpun di halaman *Frequently Asked Questions* (FAQ). Pokok bahasannya mencakup jam akses malam, izin tamu menginap, besaran uang muka (*down payment*), sampai mekanisme perpanjangan sewa bulanan.
+Berbagai pertanyaan umum yang sering diajukan calon penghuni mengenai tata tertib dan prosedur sewa Asri Boarding House dirangkum pada halaman *Frequently Asked Questions* (FAQ). Penyediaan rangkuman aturan jam akses malam, izin tamu menginap, uang muka (*down payment*), hingga perpanjangan sewa bulanan ini mengurangi pengulangan penjelasan harian penjaga kost.
 
-Penjaga kost tidak perlu lagi mengetik jawaban dasar yang sama setiap hari. Tampilan halaman tanya-jawab mandiri ini ditunjukkan pada Gambar 4.13.
+Halaman tanya jawab mandiri tersebut diperlihatkan secara utuh pada Gambar 4.13.
 
 <div align="center">
 
@@ -941,12 +941,12 @@ Penjaga kost tidak perlu lagi mengetik jawaban dasar yang sama setiap hari. Tamp
 
 </div>
 
-Komponen panel lipat (*accordion*) menjadi kerangka daftar pertanyaan pada Gambar 4.13. Pengunjung tinggal mengeklik ikon panah di sisi kanan baris pertanyaan untuk membentangkan uraian jawaban atau melipatnya kembali di halaman yang sama.
+Daftar pertanyaan pada Gambar 4.13 dikemas menggunakan komponen panel lipat (*accordion*) yang tertata ringkas. Pengunjung cukup menekan ikon panah di sisi kanan bilah pertanyaan untuk membuka uraian jawaban lengkap atau menutupnya kembali tanpa perlu berpindah halaman.
 
 <br>
 
 8. Implementasi Antarmuka Tentang Kami  
-Identitas pengelola beserta titik lokasi Asri Boarding House di kawasan kampus Tembalang diperkenalkan lewat halaman Tentang Kami. Kejelasan alamat fisik yang tertaut langsung ke peta digital memberi kepastian bagi mahasiswa baru dari luar daerah, dilengkapi kontak resmi administrasi sebagaimana tampak pada Gambar 4.14.
+Identitas pengelola beserta titik lokasi Asri Boarding House di kawasan kampus Tembalang diperkenalkan melalui halaman Tentang Kami. Kejelasan alamat fisik yang terhubung langsung ke peta digital memberikan kepastian lokasi bagi mahasiswa perantau luar kota, dilengkapi rincian kontak administrasi resmi pada Gambar 4.14.
 
 <div align="center">
 
@@ -956,14 +956,14 @@ Identitas pengelola beserta titik lokasi Asri Boarding House di kawasan kampus T
 
 </div>
 
-Kartu profil di sisi utama Gambar 4.14 mengulas sejarah singkat pendirian Asri Boarding House dan standar pengelolaannya, bersanding dengan peta interaktif *Google Maps* penunjuk posisi bangunan terhadap kampus sekitar. Nomor telepon pengelola, alamat *email* resmi, serta jam layanan kantor dicantumkan tepat di bilah bawah halaman.
+Kartu profil di sisi utama Gambar 4.14 memaparkan latar belakang pendirian Asri Boarding House beserta standar pelayanan huniannya, berdampingan dengan peta interaktif *Google Maps* penunjuk posisi gedung terhadap area kampus sekitar. Bagian bawah halaman turut mencantumkan nomor telepon pengelola, alamat *email* resmi, serta jam operasional kantor.
 
 <br>
 
 9. Implementasi Antarmuka *Login User*  
-Calon penyewa terdaftar maupun penghuni aktif masuk ke ruang akun masing-masing melalui halaman *login user*. Sistem mencocokkan masukan alamat *email* dan kata sandi terhadap rekaman terenkripsi di basis data MySQL.
+Halaman *login user* berfungsi sebagai pintu autentikasi bagi calon penyewa terdaftar maupun penghuni aktif untuk mengakses ruang akun masing-masing. Modul ini mencocokkan masukan alamat *email* dan kata sandi pengguna terhadap rekaman kredensial terenkripsi pada basis data MySQL.
 
-Tautan atur ulang kata sandi via surat elektronik turut disediakan bila pengguna lupa kredensialnya. Antarmuka autentikasi tersebut disajikan pada Gambar 4.15.
+Tautan pemulihan kata sandi via *email* turut tersedia pada Gambar 4.15.
 
 <div align="center">
 
@@ -973,12 +973,12 @@ Tautan atur ulang kata sandi via surat elektronik turut disediakan bila pengguna
 
 </div>
 
-Kotak formulir *login* bergaya *Neo-Brutalism* dengan bingkai hitam tebal tampil di atas latar kuning cerah pada Gambar 4.15. Di dalamnya berjejer kolom *email*, kolom kata sandi berikon penampil karakter, kotak centang **"Ingat Saya"**, tombol biru **"Masuk ke Akun"**, serta tautan pindah ke halaman pendaftaran bagi pengunjung baru.
+Formulir autentikasi pada Gambar 4.15 dirancang menggunakan kartu bergaya *Neo-Brutalism* bergaris tepi hitam tebal di atas latar kuning cerah. Kartu tersebut memuat kolom input alamat *email*, kolom kata sandi berikon penampil karakter, kotak centang **"Ingat Saya"**, tombol biru **"Masuk ke Akun"**, serta tautan menuju halaman pendaftaran akun baru.
 
 <br>
 
 10. Implementasi Antarmuka *Register User*  
-Pemohon baru yang hendak memesan unit kamar wajib membuat akun terlebih dahulu pada halaman *register user*. Isian awalnya meliputi nama lengkap, nomor WhatsApp aktif, alamat *email*, dan kata sandi yang langsung diuji keunikan serta kesesuaian konfirmasinya sebelum disimpan ke basis data (Gambar 4.16).
+Calon penyewa baru wajib mendaftarkan akun pada halaman *register user*. Sistem memvalidasi keunikan alamat *email* serta kesesuaian konfirmasi kata sandi beserta nama lengkap dan nomor WhatsApp aktif sebelum menyimpan data pengguna, sebagaimana ditampilkan melalui formulir pada Gambar 4.16.
 
 <div align="center">
 
@@ -988,14 +988,14 @@ Pemohon baru yang hendak memesan unit kamar wajib membuat akun terlebih dahulu p
 
 </div>
 
-Kartu formulir **"Buat Akun Baru"** pada Gambar 4.16 memuat lima bidang masukan untuk nama lengkap, nomor WhatsApp, alamat *email*, kata sandi, serta pengulangan kata sandi lengkap dengan penanda validasi format. Saat tombol biru **"Daftar Akun"** ditekan, akun langsung terekam dan pengguna diarahkan melengkapi biodata kependudukan.
+Kartu formulir **"Buat Akun Baru"** dalam Gambar 4.16 memuat kolom nama lengkap, nomor WhatsApp, alamat *email*, kata sandi, dan konfirmasi kata sandi berindikator validasi. Penekanan tombol biru **"Daftar Akun"** langsung menyimpan identitas pengguna ke basis data serta mengarahkannya ke halaman pelengkapan profil.
 
 <br>
 
 11. Implementasi Antarmuka *Chat Real Time Guest*  
-Pengunjung yang sekadar ingin menanyakan sisa kamar atau menjadwalkan survei lokasi dapat menghubungi penjaga kost lewat fitur *chat real-time guest*. Pembuatan akun tidak diwajibkan; tamu cukup menuliskan nama panggilan beserta nomor kontak aktif.
+Pengunjung situs web yang ingin menanyakan ketersediaan unit kamar atau menjadwalkan kunjungan survei lokasi dapat menghubungi penjaga kost melalui fitur *chat real-time guest*. Layanan ini tidak mewajibkan akun sehingga tamu cukup mengisi nama dan kontak.
 
-Pesan yang terkirim seketika muncul di dasbor admin untuk segera ditanggapi. Wujud *widget* obrolan tersebut tampak pada Gambar 4.17.
+Setiap pesan tamu langsung diteruskan ke dasbor pengelola melalui *widget* Gambar 4.17.
 
 <div align="center">
 
@@ -1005,17 +1005,17 @@ Pesan yang terkirim seketika muncul di dasbor admin untuk segera ditanggapi. Wuj
 
 </div>
 
-Jendela obrolan mengambang di pojok kanan bawah Gambar 4.17 hadir dengan kepala panel kuning cerah dan tombol lipat layar (*minimize*). Ruang tengahnya memuat percakapan dua arah berpenanda waktu antara tamu dan penjaga kost, diikuti kolom ketik pesan serta tombol kirim pada bilah dasar jendela.
+Jendela percakapan mengambang di sudut kanan bawah Gambar 4.17 dilengkapi kepala panel berwarna kuning cerah dan tombol pengecil tampilan (*minimize*). Area tengah jendela menampilkan riwayat percakapan dua arah berpenanda waktu antara pengunjung dan penjaga kost, sedangkan bagian bawahnya memuat kolom pengetikan pesan beserta tombol kirim.
 
 <br>
 
 ### 4.2.2 Implementasi Calon Penyewa
-Ketujuh antarmuka dan integrasi layanan pada bagian ini memfasilitasi calon penyewa seusai mendaftarkan akun baru. Cakupannya membentang dari pengisian biodata kependudukan, pemantauan dasbor reservasi, simulasi tarif sewa, pembayaran uang muka lewat Midtrans, hingga pengiriman bukti lunas melalui WhatsApp serta *email*.
+Subbab ini menguraikan tujuh antarmuka dan integrasi layanan yang memfasilitasi calon penyewa setelah berhasil mendaftarkan akun baru. Cakupan modulnya meliputi pengisian biodata kependudukan, pemantauan dasbor reservasi, simulasi perhitungan biaya sewa, pelunasan uang muka melalui Midtrans, hingga pengiriman bukti transaksi via WhatsApp dan *email*.
 
 1. Implementasi Antarmuka Lengkapi Profil  
-Calon penyewa belum diizinkan mengunci unit kamar sebelum melengkapi biodata kependudukan pada halaman profil. Isian wajibnya mencakup Nomor Induk Kependudukan (NIK), nama beserta nomor telepon kontak darurat keluarga, asal perguruan tinggi atau tempat kerja, dan unggahan foto Kartu Tanda Penduduk (KTP) asli demi menjaga ketertiban penghuni di Asri Boarding House.
+Calon penyewa diwajibkan melengkapi biodata resmi pada halaman profil sebelum diizinkan memilih dan mengunci unit kamar. Formulir ini menghimpun Nomor Induk Kependudukan (NIK), nama serta nomor kontak darurat keluarga, asal perguruan tinggi atau instansi kerja, dan foto Kartu Tanda Penduduk (KTP) guna menjaga ketertiban penghuni Asri Boarding House.
 
-Berkas foto KTP tersebut disimpan ke dalam folder privat yang hanya dapat dibuka oleh administrator sewaktu verifikasi berlangsung (Gambar 4.18).
+Berkas foto identitas yang diunggah disimpan pada direktori terbatas yang hanya dapat diakses oleh administrator saat verifikasi berlangsung sebagaimana disajikan pada Gambar 4.18.
 
 <div align="center">
 
@@ -1025,12 +1025,12 @@ Berkas foto KTP tersebut disimpan ke dalam folder privat yang hanya dapat dibuka
 
 </div>
 
-Formulir kelengkapan profil dalam Gambar 4.18 menyediakan kolom nomor KTP, nama wali darurat, nomor telepon penjamin, serta bidang unggah identitas diri berfitur pratinjau gambar agar keterbacaan foto dapat dipastikan sebelum menekan tombol hijau **"Simpan Profil"**.
+Halaman formulir pada Gambar 4.18 menyajikan kolom nomor KTP, nama kerabat darurat, nomor telepon penjamin, serta bidang unggah foto identitas berfitur pratinjau gambar. Setelah keterbacaan foto dipastikan jelas, pemohon dapat menekan tombol hijau **"Simpan Profil"** untuk melanjutkan pengajuan sewa kamar.
 
 <br>
 
 2. Implementasi Antarmuka *Dashboard* Reservasi  
-Perkembangan pengajuan sewa kamar dipantau terpusat oleh pemohon melalui *dashboard* reservasi. Kode tagihan uang muka, status verifikasi dokumen, serta daftar pengajuan terdahulu terangkum dalam satu layar sebagaimana ditunjukkan pada Gambar 4.19.
+Perkembangan status pengajuan sewa kamar dipantau secara terpusat oleh pemohon melalui halaman dasbor reservasi. Nomor tagihan uang muka, status pemeriksaan berkas, serta riwayat pengajuan terdahulu terangkum dalam satu layar pada Gambar 4.19.
 
 <div align="center">
 
@@ -1040,14 +1040,14 @@ Perkembangan pengajuan sewa kamar dipantau terpusat oleh pemohon melalui *dashbo
 
 </div>
 
-Sisi atas Gambar 4.19 memuat sapaan akun bersama kartu ringkasan kode reservasi dan nomor kamar pilihan, diikuti bilah tahapan proses di area tengah layar. Panel sebelah kanan menempatkan tombol **"Bayar Uang Muka"** yang akan berganti menjadi tautan unduh tanda terima begitu pelunasan selesai.
+Bagian atas layar pada Gambar 4.19 memuat sapaan akun bersama kartu ringkasan kode reservasi dan nomor unit kamar pilihan, diikuti bilah indikator tahapan proses di area tengah. Panel sebelah kanan menyediakan tombol **"Bayar Uang Muka"** yang otomatis beralih menjadi tautan unduh tanda terima setelah pembayaran terverifikasi lunas.
 
 <br>
 
 3. Implementasi Antarmuka Simulasi Biaya Kamar  
-Perhitungan estimasi anggaran sewa difasilitasi lewat kalkulator simulasi biaya kamar. Modul ini menjumlahkan tarif sewa pokok, uang jaminan (*deposit*), hingga potongan sewa jangka panjang secara terbuka di awal sehingga tidak timbul selisih hitungan antara pemohon dan pengelola kost.
+Perhitungan estimasi anggaran tempat tinggal difasilitasi melalui modul kalkulator simulasi biaya kamar. Modul ini menjumlahkan tarif sewa pokok, uang jaminan (*deposit*), hingga potongan harga sewa jangka panjang secara transparan sejak awal agar tidak timbul selisih perhitungan antara calon penyewa dan pengelola indekos.
 
-Pilihan durasi sewa satu bulan, tiga bulan, maupun satu tahun bebas diganti sesuai rencana tinggal. Rincian tampilan kalkulator tersebut tampak pada Gambar 4.20.
+Pengguna dapat membandingkan durasi sewa bulanan hingga tahunan melalui kalkulator Gambar 4.20.
 
 <div align="center">
 
@@ -1057,12 +1057,12 @@ Pilihan durasi sewa satu bulan, tiga bulan, maupun satu tahun bebas diganti sesu
 
 </div>
 
-Kartu kalkulator di sebelah kiri Gambar 4.20 memuat menu *dropdown* durasi tinggal beserta opsi fasilitas tambahan. Setiap perubahan pilihan langsung memperbarui angka sewa pokok, *deposit*, dan total tagihan bersih pada tabel kanan tanpa memuat ulang halaman; selanjutnya, tombol biru **"Lanjutkan Pemesanan"** membawa pemohon masuk ke tahapan bayar.
+Kartu kalkulator di sisi kiri Gambar 4.20 menyediakan menu *dropdown* pilihan durasi tinggal beserta opsi fasilitas tambahan. Setiap perubahan parameter langsung memperbarui rincian sewa pokok, *deposit*, dan total pembayaran bersih pada tabel sebelah kanan tanpa memuat ulang halaman. Pemohon selanjutnya dapat menekan tombol biru **"Lanjutkan Pemesanan"** untuk memasuki alur pembayaran.
 
 <br>
 
 4. Implementasi Antarmuka Pembayaran 5 Tahap Reservasi  
-Penyelesaian pesanan kamar dipecah ke dalam layar pemantauan lima tahap: peninjauan rincian sewa, pemilihan skema bayar, pemeriksaan faktur, pelunasan via gerbang pembayaran, dan penerbitan tanda jadi. Selama hitung mundur pembayaran pada Gambar 4.21 masih berjalan, kamar pilihan dikunci sementara agar tidak diserobot pemohon lain.
+Penyelesaian reservasi kamar disusun ke dalam antarmuka pemantauan lima tahap yang mencakup konfirmasi rincian sewa, pemilihan metode bayar, pemeriksaan tagihan, pelunasan digital, dan penerbitan tanda jadi. Selama hitung mundur batas waktu pembayaran pada Gambar 4.21 masih aktif, unit kamar pilihan dikunci sementara agar tidak diambil oleh pemohon lain.
 
 <div align="center">
 
@@ -1072,14 +1072,14 @@ Penyelesaian pesanan kamar dipecah ke dalam layar pemantauan lima tahap: peninja
 
 </div>
 
-Indikator langkah di puncak layar Gambar 4.21 memberi warna hijau pada tahap yang sedang dikerjakan. Bidang utamanya menjabarkan tipe kamar pesanan, besaran uang muka, waktu tersisa untuk melunasi tagihan, tombol pemicu pembayaran digital, serta peringatan di kaki layar agar jendela peramban tidak ditutup sebelum verifikasi rampung.
+Bilah indikator pada bagian atas Gambar 4.21 menandai tahapan yang sedang berlangsung menggunakan warna hijau. Area utama halaman menjabarkan spesifikasi kamar pesanan, nominal uang muka, sisa waktu pelunasan, serta tombol pemicu pembayaran digital, dilengkapi catatan di bagian bawah agar pemohon tidak menutup peramban sebelum verifikasi selesai.
 
 <br>
 
 5. Implementasi *Payment Gateway* Midtrans  
-Transaksi uang muka maupun pelunasan penuh reservasi diproses menggunakan jendela *payment gateway* Midtrans Snap. Pemohon leluasa memilih jalur pembayaran non-tunai lewat *Virtual Account* berbagai bank, dompet elektronik (*e-wallet*), kode QRIS, atau gerai ritel terdekat.
+Pelunasan uang muka maupun pembayaran penuh reservasi diproses melalui integrasi layanan *payment gateway* Midtrans Snap. Modul ini memudahkan calon penghuni memilih berbagai saluran pembayaran nontunai, meliputi *Virtual Account* perbankan, dompet digital (*e-wallet*), kode QRIS, hingga gerai ritel modern.
 
-Sinyal *webhook callback* dari *server* Midtrans seketika melunasi status pesanan di basis data begitu transfer berhasil, tanpa menunggu pengecekan mutasi manual penjaga kost (Gambar 4.22).
+Mekanisme *webhook callback* dari *server* Midtrans langsung memperbarui status pesanan di basis data begitu dana berhasil ditransfer tanpa menunggu pemeriksaan mutasi manual penjaga kost. Tampilan jendela pembayaran digital Midtrans Snap tersebut disajikan pada Gambar 4.22.
 
 <div align="center">
 
@@ -1089,12 +1089,12 @@ Sinyal *webhook callback* dari *server* Midtrans seketika melunasi status pesana
 
 </div>
 
-Jendela *pop-up* Midtrans Snap di tengah layar Gambar 4.22 menampilkan nominal tagihan beserta batas waktu kedaluwarsanya. Daftar kanal bayar seperti GoPay, QRIS, serta *Virtual Account* BCA, BNI, dan Mandiri tersaji lengkap dengan petunjuk langkah pelunasan yang terenkripsi langsung ke *server* Midtrans.
+Jendela *pop-up* Midtrans Snap pada Gambar 4.22 menampilkan total tagihan beserta batas akhir waktu pelunasan di tengah layar. Daftar kanal transaksi seperti GoPay, QRIS, serta *Virtual Account* BCA, BNI, dan Mandiri disajikan lengkap dengan panduan pembayaran yang diamankan melalui validasi kriptografi *server* Midtrans.
 
 <br>
 
 6. Implementasi *WhatsApp Gateway* Fonnte  
-Begitu Midtrans mengonfirmasi pelunasan uang muka, aplikasi menembakkan pesan bukti pemesanan ke nomor ponsel pemohon lewat API *WhatsApp Gateway* Fonnte. Rincian kode transaksi, nomor unit yang dikunci, nilai setoran, serta jadwal masuk (*check-in*) langsung diterima di ponsel pengguna seperti pada Gambar 4.23.
+Sesaat setelah pembayaran uang muka terkonfirmasi lunas oleh Midtrans, aplikasi mengirimkan pesan bukti pemesanan secara otomatis ke nomor ponsel pemohon melalui API *WhatsApp Gateway* Fonnte. Informasi kode transaksi, nomor unit kamar yang dikunci, nominal setoran, serta jadwal mulai masuk (*check-in*) diterima langsung pada ponsel pengguna seperti pada Gambar 4.23.
 
 <div align="center">
 
@@ -1104,14 +1104,14 @@ Begitu Midtrans mengonfirmasi pelunasan uang muka, aplikasi menembakkan pesan bu
 
 </div>
 
-Tangkapan layar ruang obrolan Gambar 4.23 memperlihatkan pesan otomatis kiriman nomor resmi Asri Boarding House. Di dalamnya tercantum kode pesanan, nomor kamar, status lunas, dan tautan unduh kuitansi digital yang dibawa pemohon saat mengambil kunci kamar di lokasi indekos.
+Tangkapan layar ruang percakapan dalam Gambar 4.23 memperlihatkan pesan otomatis dari nomor layanan resmi Asri Boarding House. Isi pesan tersebut merangkum kode pemesanan, rincian nomor unit kamar, status pembayaran lunas, serta tautan unduh kuitansi digital sebagai bukti sah saat mengambil kunci kamar di lokasi indekos.
 
 <br>
 
 7. Implementasi *Email Gateway* SMTP  
-Pendistribusian dokumen bukti reservasi juga ditembuskan ke kotak surat elektronik pemohon menggunakan jalur protokol SMTP. Saluran *email* memberi pegangan arsip formal yang tidak mudah hilang dan praktis dicetak ulang kapan saja.
+Sistem juga mengirimkan dokumen bukti pembayaran resmi beserta rincian ketentuan sewa ke alamat surat elektronik pemohon menggunakan protokol SMTP. Pengiriman dokumen melalui *email* menyediakan arsip administrasi formal yang tersimpan rapi dan mudah dicetak ulang oleh penghuni kapan saja.
 
-Surat dikirim dalam balutan templat HTML beridentitas Asri Boarding House lengkap dengan lampiran berkas kuitansi. Wujud pesan konfirmasi tersebut tersaji pada Gambar 4.24.
+Pesan dikirimkan dalam format templat HTML berlampiran kuitansi seperti pada Gambar 4.24.
 
 <div align="center">
 
@@ -1121,15 +1121,15 @@ Surat dikirim dalam balutan templat HTML beridentitas Asri Boarding House lengka
 
 </div>
 
-Kotak masuk penyewa pada Gambar 4.24 menampilkan surat resmi bertajuk **"Bukti Pembayaran Reservasi Kamar Kost"**. Tabel rincian pembayaran, tanggal *check-in*, pokok tata tertib hunian, serta berkas lampiran PDF terlampir utuh sebagai arsip sah di sisi penghuni maupun pengelola.
+Kotak pesan penyewa pada Gambar 4.24 menampilkan surat elektronik resmi bertajuk **"Bukti Pembayaran Reservasi Kamar Kost"**. Bagian isi surat menyajikan tabel rincian pembayaran, jadwal *check-in*, pokok tata tertib hunian, serta lampiran berkas nota berformat PDF sebagai arsip transaksi yang sah bagi penghuni maupun pengelola.
 
 <br>
 
 ### 4.2.3 Implementasi Admin
-Sebelas halaman kendali pada sub-bab ini dirancang khusus untuk mendukung rutinitas kerja penjaga kost Asri Boarding House. Dari satu ruang kerja terpusat, pengelola mengawasi okupansi 32 unit kamar, memvalidasi reservasi masuk, mengatur tagihan bulanan, membukukan belanja operasional, mengunduh laporan kas, hingga membalas laporan keluhan serta pesan tamu.
+Sebelas antarmuka kendali operasional pada subbab ini dirancang khusus untuk menunjang pekerjaan harian penjaga kost Asri Boarding House. Melalui satu ruang kerja terpusat, pengelola memantau keterisian 32 unit kamar, memverifikasi reservasi masuk, mengatur tagihan bulanan, mencatat pengeluaran kas, mengekspor laporan keuangan, hingga menanggapi keluhan serta obrolan pengunjung.
 
 1. Implementasi Antarmuka *Admin Login*  
-Akses menuju panel pengelola dipisahkan secara ketat melalui halaman *admin login* agar data inventaris kamar, arus kas, dan foto identitas penghuni tertutup bagi publik. Percobaan masuk yang keliru berulang kali juga langsung dibatasi otomatis demi menangkal percobaan pembobolan akun sebagaimana tampak pada Gambar 4.25.
+Jalur masuk menuju panel pengelola dipisahkan secara ketat melalui halaman *admin login* agar data inventaris kamar, pembukuan kas, dan dokumen identitas penghuni tidak dapat diakses publik. Sistem juga membatasi jumlah percobaan masuk yang gagal secara beruntun guna mencegah upaya peretasan akun sebagaimana diperlihatkan pada Gambar 4.25.
 
 <div align="center">
 
@@ -1139,14 +1139,14 @@ Akses menuju panel pengelola dipisahkan secara ketat melalui halaman *admin logi
 
 </div>
 
-Bingkai kartu *Neo-Brutalism* bergaris hitam pekat bertajuk **"Masuk Portal Admin"** menjadi pusat tampilan Gambar 4.25. Penjaga kost tinggal mengetikkan *email* administrator dan kata sandi tersembunyi, kemudian mengeklik tombol hitam **"Masuk Dasbor"** untuk membuka panel kendali utama.
+Kartu autentikasi pada Gambar 4.25 mengusung gaya *Neo-Brutalism* bergaris tepi hitam pekat dengan tajuk **"Masuk Portal Admin"**. Penjaga kost cukup memasukkan alamat *email* administrator serta kata sandi pada kolom masukan yang disamarkan, lalu menekan tombol hitam **"Masuk Dasbor"** untuk membuka panel kendali utama.
 
 <br>
 
 2. Implementasi Antarmuka *Dashboard Admin*  
-Sesaat setelah kredensial pengelola tervalidasi, layar beralih ke *dashboard admin* yang memadukan indikator hunian dan posisi kas Asri Boarding House. Tingkat keterisian dari 32 unit kamar, akumulasi uang masuk bulan berjalan, cacah penyewa aktif, hingga antrean keluhan fasilitas langsung terbaca dalam sekali pandang.
+Setelah kredensial pengelola tervalidasi, sistem menampilkan halaman dasbor admin yang memadukan indikator hunian dan posisi keuangan Asri Boarding House. Tingkat keterisian dari 32 unit kamar, akumulasi kas masuk bulan berjalan, jumlah penghuni aktif, serta daftar keluhan fasilitas yang menunggu penanganan dapat dipantau dalam satu layar.
 
-Grafik tren bulanan turut disematkan untuk memudahkan evaluasi pendapatan harian. Wujud halaman ringkasan pengelola tersebut diperlihatkan pada Gambar 4.26.
+Grafik tren bulanan turut disertakan untuk memantau pendapatan harian pada Gambar 4.26.
 
 <div align="center">
 
@@ -1156,12 +1156,12 @@ Grafik tren bulanan turut disematkan untuk memudahkan evaluasi pendapatan harian
 
 </div>
 
-Deretan kartu metrik kuning dan biru di baris teratas Gambar 4.26 merangkum persentase keterisian unit, jumlah penghuni aktif, pemasukan berjalan, serta aduan yang belum rampung. Bidang tengahnya menyandingkan grafik batang pemasukan bulanan dengan tabel reservasi terbaru, diapit bilah menu vertikal di sisi kiri serta sakelar mode gelap (*OLED Dark Mode*) di pojok kanan atas agar mata pengelola tidak lekas lelah.
+Deretan kartu indikator di bagian atas Gambar 4.26 merangkum persentase okupansi kamar, jumlah penghuni aktif, akumulasi pemasukan, dan tiket aduan tertunda. Area tengah layar menyandingkan grafik batang pendapatan bulanan dengan tabel reservasi terbaru. Sisi kiri halaman memuat bilah navigasi vertikal antarmodul, sedangkan sudut kanan atas menyediakan pengalih tema gelap (*OLED Dark Mode*) demi kenyamanan visual pengelola.
 
 <br>
 
 3. Implementasi Antarmuka Manajemen Kamar  
-Inventaris seluruh 32 unit kamar sewa Asri Boarding House dikendalikan lewat halaman manajemen kamar. Penjaga kost berwenang menambah unit baru, mengubah status ketersediaan ruang, maupun memperbarui harga sewa beserta kelengkapan perabot per kategori kamar; pencatatan terpusat pada Gambar 4.27 ini sekaligus meniadakan celah pesanan ganda (*double booking*).
+Pengelolaan inventaris seluruh 32 unit kamar sewa Asri Boarding House dipusatkan pada halaman manajemen kamar. Penjaga kost berwenang menambahkan data unit baru, memperbarui status ketersediaan ruang, serta menyesuaikan tarif sewa dan rincian perabot pada tiap kategori kamar. Pemusatan status kamar pada Gambar 4.27 ini menutup celah terjadinya benturan pesanan ganda (*double booking*).
 
 <div align="center">
 
@@ -1171,14 +1171,14 @@ Inventaris seluruh 32 unit kamar sewa Asri Boarding House dikendalikan lewat hal
 
 </div>
 
-Tabel inventaris dalam Gambar 4.27 memuat nomor pintu kamar, kategori tipe (VIP, Deluxe, atau Standar), letak lantai, harga sewa bulanan, dan lencana ketersediaan unit. Sisi atas tabel menyediakan tombol kuning **"Tambah Kamar Baru"** bersama kolom cari dan penyaring kamar kosong, sementara ujung kanan tiap baris menyertakan tombol **"Edit"** serta **"Hapus"**.
+Tabel inventaris dalam Gambar 4.27 memuat nomor unit kamar, kategori tipe kamar (VIP, Deluxe, atau Standar), posisi lantai, tarif sewa bulanan, serta lencana ketersediaan unit. Bagian atas tabel menyediakan tombol kuning **"Tambah Kamar Baru"** bersama kolom pencarian dan penyaring unit kosong, sedangkan ujung kanan setiap baris menampilkan tombol **"Edit"** dan **"Hapus"**.
 
 <br>
 
 4. Implementasi Antarmuka Manajemen Fasilitas  
-Daftar sarana bersama yang tayang di katalog halaman depan diatur sepenuhnya dari antarmuka manajemen fasilitas. Setiap kali ada penambahan sarana baru atau penyesuaian tata tertib ruang komunal, admin tinggal mengganti foto dokumentasi beserta keterangannya di modul ini.
+Daftar sarana bersama yang ditampilkan pada katalog halaman depan dikelola sepenuhnya melalui antarmuka manajemen fasilitas. Apabila terdapat penambahan fasilitas baru atau penyesuaian aturan ruang bersama, admin dapat langsung memperbarui foto dokumentasi beserta keterangannya melalui modul ini.
 
-Urutan tampil kartu fasilitas pun bebas digeser sesuai prioritas. Tampilan halaman kelola sarana tersebut tersaji pada Gambar 4.28.
+Pengelola juga dapat mengatur urutan tampil kartu fasilitas melalui halaman Gambar 4.28.
 
 <div align="center">
 
@@ -1188,12 +1188,12 @@ Urutan tampil kartu fasilitas pun bebas digeser sesuai prioritas. Tampilan halam
 
 </div>
 
-Tabel pengelolaan pada Gambar 4.28 menjabarkan nama sarana umum, keterangan fungsi, ikon kategori, serta pratinjau foto dokumentasinya. Tombol **"Tambah Fasilitas"** dan bilah penyaring ditempatkan di kepala tabel; apabila suatu sarana sedang diperbaiki di lapangan, admin tinggal menonaktifkan status tampilnya lewat kolom aksi sebelah kanan.
+Daftar sarana pada Gambar 4.28 menyajikan nama fasilitas umum, uraian fungsi ruang, ikon kategori, serta pratinjau foto dokumentasinya dalam bentuk tabel. Bagian kepala tabel dilengkapi tombol **"Tambah Fasilitas"** beserta kolom pencarian kata kunci. Apabila suatu fasilitas sedang menjalani perbaikan fisik, admin dapat menonaktifkan status tampilnya melalui kolom aksi di sisi kanan tabel.
 
 <br>
 
 5. Implementasi Antarmuka Manajemen Penyewa  
-Biodata seluruh penghuni yang sedang aktif menyewa kamar di Asri Boarding House terhimpun pada halaman manajemen penyewa. Rekaman datanya meliputi identitas resmi penghuni, kontak darurat keluarga, nomor unit yang ditempati, dan tanggal berakhir kontrak, lengkap dengan fungsi penonaktifan hunian tatkala masa tinggal penyewa usai (*check-out*) seperti pada Gambar 4.29.
+Seluruh biodata penghuni yang sedang aktif menempati kamar di Asri Boarding House dihimpun pada halaman manajemen penyewa. Halaman ini mencatat identitas resmi penghuni, nomor kontak darurat kerabat, nomor unit kamar yang ditempati, serta masa berlaku kontrak sewa. Penjaga kost juga dapat menonaktifkan status hunian saat masa tinggal penyewa berakhir (*check-out*) seperti tampak pada Gambar 4.29.
 
 <div align="center">
 
@@ -1203,14 +1203,14 @@ Biodata seluruh penghuni yang sedang aktif menyewa kamar di Asri Boarding House 
 
 </div>
 
-Baris tabel penghuni pada Gambar 4.29 menampilkan nama lengkap penyewa, nomor WhatsApp, kamar yang dihuni, tanggal mulai masuk, serta lencana **"Aktif"**. Pencarian penghuni tertentu dipermudah lewat kolom kata kunci dan penyaring lantai di atas tabel, sedangkan tombol **"Detail"** di sisi kanan membuka arsip foto KTP beserta riwayat pelunasan sewanya.
+Tabel daftar penghuni dalam Gambar 4.29 menampilkan nama lengkap penyewa, nomor WhatsApp aktif, unit kamar yang dihuni, tanggal mulai masuk, serta lencana berstatus **"Aktif"**. Pencarian data penghuni tertentu dipermudah melalui kolom kata kunci dan penyaring lantai di atas tabel, sedangkan tombol **"Detail"** pada sisi kanan membuka arsip foto KTP beserta riwayat pembayaran sewanya.
 
 <br>
 
 6. Implementasi Antarmuka Manajemen Reservasi  
-Pengajuan sewa kamar yang masuk dari pemohon baru diverifikasi melalui halaman manajemen reservasi. Penjaga kost memeriksa kejelasan unggahan KTP dan status pelunasan uang muka dari Midtrans sebelum mengesahkan penempatan kamar.
+Daftar pengajuan sewa kamar yang masuk dari calon penyewa baru diproses melalui halaman manajemen reservasi. Penjaga kost memeriksa keterbacaan berkas KTP pemohon serta memastikan pelunasan uang muka dari Midtrans sebelum mengesahkan penempatan unit kamar.
 
-Pesanan yang melewati tenggat bayar dapat dibatalkan agar kamar kembali terbuka bagi peminat lain. Susunan antarmuka verifikasi reservasi ini tampak pada Gambar 4.30.
+Pesanan kedaluwarsa dapat dibatalkan melalui modul verifikasi reservasi pada Gambar 4.30.
 
 <div align="center">
 
@@ -1220,12 +1220,12 @@ Pesanan yang melewati tenggat bayar dapat dibatalkan agar kamar kembali terbuka 
 
 </div>
 
-Daftar pesanan masuk di Gambar 4.30 mencantumkan kode unik reservasi, nama pemohon, tipe kamar pilihan, jadwal rencana masuk, dan status pembayaran uang muka. Deretan penyaring di atas tabel mengelompokkan data ke dalam status **"Menunggu Pembayaran"**, **"Terverifikasi"**, atau **"Dibatalkan"**, diikuti tombol **"Konfirmasi"** di kolom kanan untuk mengaktifkan akun penghuni begitu pemeriksaan fisik selesai.
+Rekapitulasi pengajuan pada Gambar 4.30 mencantumkan kode unik reservasi, nama pemohon, tipe kamar pilihan, rencana tanggal masuk, dan status pelunasan uang muka. Deretan tombol penyaring di atas tabel mengelompokkan pesanan berdasarkan status **"Menunggu Pembayaran"**, **"Terverifikasi"**, atau **"Dibatalkan"**, disertai tombol **"Konfirmasi"** di kolom kanan untuk mengaktifkan status penghuni setelah pemeriksaan fisik selesai.
 
 <br>
 
 7. Implementasi Antarmuka Manajemen Tagihan  
-Penerbitan faktur sewa bulanan beserta pengenaan denda keterlambatan dikendalikan terpusat dari halaman manajemen tagihan. Modul ini tersambung langsung dengan penjadwal tugas (*cron job*) yang memantau batas jatuh tempo setiap tanggal 10 supaya tunggakan sewa tidak menumpuk (Gambar 4.31).
+Siklus penerbitan faktur sewa bulanan dan perhitungan denda keterlambatan dikendalikan secara terpusat melalui halaman manajemen tagihan. Modul yang disajikan pada Gambar 4.31 ini terhubung dengan penjadwal otomatis (*cron job*) untuk memantau batas jatuh tempo setiap tanggal 10 guna menekan penumpukan tunggakan sewa.
 
 <div align="center">
 
@@ -1235,14 +1235,14 @@ Penerbitan faktur sewa bulanan beserta pengenaan denda keterlambatan dikendalika
 
 </div>
 
-Kartu **"Daftar Tagihan Bulanan Penyewa"** pada Gambar 4.31 menyajikan nomor *invoice*, nama penyewa, nomor kamar, nilai tagihan berikut dendanya, tenggat jatuh tempo, serta lencana status pelunasan. Kepala tabelnya menyediakan tombol sinkronisasi tagihan dan kotak pencarian cepat, sementara tombol **"Detail"** di tiap baris dipakai memeriksa rincian biaya atau mengirim ulang pengingat tagihan.
+Kartu **"Daftar Tagihan Bulanan Penyewa"** dalam Gambar 4.31 menampilkan nomor *invoice*, nama penghuni, nomor unit kamar, nominal tagihan beserta denda, tanggal jatuh tempo, dan lencana status pembayaran. Bagian atas tabel menyediakan tombol sinkronisasi tagihan serta kotak pencarian cepat, sedangkan tombol **"Detail"** pada tiap baris digunakan memeriksa komponen biaya atau mengirim ulang pengingat tagihan.
 
 <br>
 
 8. Implementasi Antarmuka Manajemen Pengeluaran  
-Perhitungan laba bersih bulanan yang akurat menuntut pencatatan rutin atas seluruh kas keluar di halaman manajemen pengeluaran. Tagihan listrik gedung, air PDAM, belanja perlengkapan kebersihan, hingga ongkos panggil teknisi langsung dibukukan penjaga kost ke dalam modul ini.
+Perhitungan laba bersih indekos setiap bulan menuntut pencatatan teratur atas seluruh arus kas keluar melalui halaman manajemen pengeluaran. Penjaga kost mendata pembayaran tagihan listrik gedung, air PDAM, pembelian perlengkapan kebersihan, hingga biaya perbaikan fasilitas kamar ke dalam modul ini.
 
-Nama petugas pencatat dan keterangan penggunaan dana ikut direkam di setiap transaksi. Wujud halaman kas keluar tersebut disajikan pada Gambar 4.32.
+Setiap kas keluar mencatat peruntukan dana dan staf pencatat pada Gambar 4.32.
 
 <div align="center">
 
@@ -1252,12 +1252,12 @@ Nama petugas pencatat dan keterangan penggunaan dana ikut direkam di setiap tran
 
 </div>
 
-Kartu akumulasi belanja bulan berjalan di puncak Gambar 4.32 dipasangkan dengan tabel riwayat kas keluar di bawahnya yang memuat tanggal nota, pos biaya, uraian belanja, nominal uang, serta nama staf pencatat. Penambahan nota baru cukup dilakukan lewat tombol **"Tambah Biaya Operasional"**.
+Halaman pencatatan pada Gambar 4.32 memadukan kartu akumulasi pengeluaran bulan berjalan di bagian atas dengan tabel riwayat kas keluar di bagian bawah. Tabel tersebut merinci tanggal transaksi, kategori biaya, uraian penggunaan dana, nominal pengeluaran, serta staf pencatat, dilengkapi tombol **"Tambah Biaya Operasional"** untuk membukukan nota belanja baru.
 
 <br>
 
 9. Implementasi Antarmuka Manajemen Laporan Pemasukan  
-Seluruh aliran dana sewa dari Midtrans maupun setoran tunai dipadukan dengan catatan belanja operasional pada modul laporan pemasukan. Penjaga kost tidak perlu lagi menyandingkan lembar mutasi bank dan buku kas tulis tangan saat tutup buku akhir bulan, sebab rekapitulasi siap diunduh langsung ke format Excel atau PDF seperti diperlihatkan pada Gambar 4.33.
+Modul laporan pemasukan mengolah seluruh aliran dana sewa dari Midtrans maupun setoran tunai bersama belanja operasional menjadi laporan terpadu. Pengelola tidak perlu lagi mencocokkan mutasi bank dan buku kas secara manual karena rekapitulasi siap diunduh ke format Excel atau PDF pada Gambar 4.33.
 
 <div align="center">
 
@@ -1267,14 +1267,14 @@ Seluruh aliran dana sewa dari Midtrans maupun setoran tunai dipadukan dengan cat
 
 </div>
 
-Tiga kartu ringkasan di baris atas Gambar 4.33 menyandingkan pendapatan kotor, total biaya operasional, dan laba bersih usaha. Di bawahnya membentang grafik garis tren bulanan bersama tabel mutasi kas masuk berpenyaring tanggal, dilengkapi tombol hijau **"Ekspor Excel"** serta tombol merah **"Unduh PDF"** pada sudut kanan atas untuk pencetakan arsip pemilik kost.
+Tiga kartu metrik di bagian atas Gambar 4.33 menyandingkan pendapatan kotor, biaya operasional, dan laba bersih. Area bawah halaman menampilkan grafik tren pendapatan bulanan dan tabel mutasi kas berpenyaring tanggal, dilengkapi tombol **"Ekspor Excel"** serta **"Unduh PDF"** untuk pencetakan arsip.
 
 <br>
 
 10. Implementasi Antarmuka Manajemen Keluhan Penyewa  
-Aduan kerusakan fasilitas kamar maupun sarana bersama kiriman penghuni ditampung terpusat pada halaman manajemen keluhan penyewa. Dari daftar ini, penjaga kost memilah tingkat mendesaknya kendala seperti keran air bocor, lampu padam, atau perabot rusak agar jadwal panggil teknisi dapat segera diatur.
+Laporan kerusakan fasilitas kamar maupun sarana bersama yang dikirimkan oleh penghuni ditampung secara terpusat pada halaman manajemen keluhan penyewa. Melalui daftar tersebut, penjaga kost memetakan tingkat urgensi kendala seperti kebocoran saluran air, gangguan kelistrikan, atau kerusakan perabot agar jadwal perbaikan teknis dapat segera ditentukan.
 
-Perubahan status pengerjaan di sisi admin langsung terlihat pada akun penghuni pelapor. Tampilan halaman kelola aduan tersebut ditunjukkan pada Gambar 4.34.
+Perubahan status pengerjaan admin langsung tampil di akun pelapor melalui Gambar 4.34.
 
 <div align="center">
 
@@ -1284,12 +1284,12 @@ Perubahan status pengerjaan di sisi admin langsung terlihat pada akun penghuni p
 
 </div>
 
-Baris tiket aduan dalam Gambar 4.34 merangkum nama penghuni pelapor, nomor pintu kamar, jenis kerusakan, tanggal kirim, dan lencana progres perbaikan. Panel penyaring di atas tabel memudahkan pemilahan tiket baru, sedangkan tombol aksi sebelah kanan membuka foto bukti kerusakan sekaligus memperbarui statusnya ke **"Diproses"** atau **"Selesai"**.
+Tabel tiket aduan dalam Gambar 4.34 merangkum nama penghuni pelapor, nomor unit kamar, kategori kerusakan sarana, tanggal pengajuan, dan lencana progres penanganan. Panel penyaring di atas tabel membantu pemilahan laporan berstatus baru masuk, sedangkan tombol aksi di sisi kanan membuka lampiran foto kerusakan sekaligus memperbarui status tiket menjadi **"Diproses"** atau **"Selesai"**.
 
 <br>
 
 11. Implementasi Antarmuka Manajemen Fitur *Chat Guest*  
-Pertanyaan calon penyewa yang dikirim lewat *widget* obrolan halaman publik bermuara pada antarmuka manajemen *chat guest* di dasbor pengelola. Penjaga kost dapat langsung membalas pertanyaan ketersediaan unit maupun janji survei lokasi dari layar yang sama tanpa berpindah gawai (Gambar 4.35).
+Pertanyaan calon penyewa yang dikirimkan melalui *widget* obrolan di halaman publik diteruskan ke antarmuka manajemen fitur *chat guest* pada dasbor pengelola. Ruang pesan dua arah pada Gambar 4.35 ini memudahkan penjaga kost menanggapi pertanyaan ketersediaan kamar maupun jadwal survei lokasi tanpa berpindah perangkat.
 
 <div align="center">
 
@@ -1299,17 +1299,17 @@ Pertanyaan calon penyewa yang dikirim lewat *widget* obrolan halaman publik berm
 
 </div>
 
-Ruang pesan pada Gambar 4.35 terbelah menjadi daftar antrean tamu di sisi kiri dan jendela percakapan aktif berpenanda waktu di sisi kanan. Bilah bawah ruang obrolan turut menyediakan tombol balasan cepat (*quick reply*) guna mempercepat penjawaban pertanyaan dasar yang berulang.
+Layar pengelolaan pada Gambar 4.35 terbagi menjadi daftar antrean pesan pengunjung di panel kiri dan ruang percakapan aktif berpenanda waktu di panel kanan. Bagian bawah jendela obrolan turut menyediakan pilihan templat balasan cepat (*quick reply*) agar penjaga kost dapat merespons pertanyaan umum secara efisien.
 
 <br>
 
 ### 4.2.4 Implementasi Penyewa Aktif
-Tujuh antarmuka layanan mandiri pada sub-bab penutup ini diperuntukkan bagi penghuni resmi Asri Boarding House sepanjang masa kontraknya. Penghuni dapat mengecek sisa masa tinggal, membayar sewa bulanan lewat Midtrans, memperbarui kontak akun, menelusuri mutasi pembayaran, mengirim keluhan fasilitas berfoto, serta mengunduh kuitansi PDF resmi.
+Tujuh antarmuka layanan mandiri pada subbab penutup ini dirancang khusus bagi penghuni resmi Asri Boarding House selama masa kontraknya berlangsung. Melalui portal tersebut, penghuni dapat memantau sisa masa sewa, melunasi tagihan bulanan via Midtrans, memperbarui kontak profil, memeriksa riwayat transaksi, mengajukan keluhan fasilitas berfoto, serta mengunduh kuitansi PDF resmi.
 
 1. Implementasi Antarmuka *Login* Penyewa Aktif  
-Penghuni yang sudah menempati unit kamar masuk ke portal mandiri melalui halaman *login* penyewa aktif. Jalur autentikasi terpisah ini membawa penghuni langsung menuju ruang kelola tagihan bulanan tanpa melewati tahapan reservasi awal lagi.
+Penghuni yang telah resmi menempati unit kamar mengakses portal layanan mandiri melalui halaman *login* penyewa aktif. Pemisahan jalur autentikasi ini mengarahkan penghuni langsung menuju ruang pengelolaan tagihan bulanan tanpa melewati alur reservasi awal lagi.
 
-Enkripsi sesi menjaga kerahasiaan arsip tagihan dan biodata pribadi tiap penghuni. Wujud halaman masuk penyewa tersebut diperlihatkan pada Gambar 4.36.
+Enkripsi sesi melindungi kerahasiaan tagihan dan biodata penghuni pada Gambar 4.36.
 
 <div align="center">
 
@@ -1319,12 +1319,12 @@ Enkripsi sesi menjaga kerahasiaan arsip tagihan dan biodata pribadi tiap penghun
 
 </div>
 
-Kartu *Neo-Brutalism* berlatar kuning cerah dengan kepala tajuk **"Masuk Portal Penghuni Aktif"** tampil pada Gambar 4.36. Penghuni tinggal menuliskan alamat *email* beserta kata sandinya, memberi tanda centang pengingat sesi bila diinginkan, lalu mengeklik tombol biru **"Masuk ke Portal"**.
+Formulir autentikasi dalam Gambar 4.36 tampil menggunakan kartu *Neo-Brutalism* berlatar kuning cerah dengan tajuk **"Masuk Portal Penghuni Aktif"**. Penghuni cukup mengisi kolom alamat *email* beserta kata sandi terdaftar, mencentang opsi pengingat sesi apabila diperlukan, lalu menekan tombol biru **"Masuk ke Portal"** untuk membuka dasbor hunian.
 
 <br>
 
 2. Implementasi Antarmuka *Dashboard* Penyewa  
-Ringkasan status hunian dan tagihan berjalan bagi masing-masing penghuni terpusat di halaman *dashboard* penyewa. Nomor kamar yang ditempati, sisa masa kontrak, nominal tagihan bulan aktif, hingga papan pengumuman pengelola ditata ke dalam pintasan kartu sebagaimana tampak pada Gambar 4.37.
+Ringkasan informasi hunian dan status kewajiban sewa bagi masing-masing penghuni disajikan secara terpusat pada halaman dasbor penyewa. Nomor unit kamar yang ditempati, sisa masa kontrak, nominal tagihan bulan berjalan, hingga papan pengumuman pengelola ditata ke dalam pintasan kartu pada Gambar 4.37.
 
 <div align="center">
 
@@ -1334,14 +1334,14 @@ Ringkasan status hunian dan tagihan berjalan bagi masing-masing penghuni terpusa
 
 </div>
 
-Baris teratas Gambar 4.37 menampilkan sapaan nama penghuni bersanding dengan kartu nomor unit, tipe kamar, dan jadwal jatuh tempo berikutnya. Kartu kuning pemberitahuan tagihan di area tengah dilengkapi tombol **"Bayar Tagihan Sekarang"**, sedangkan bagian bawahnya memuat pintasan pelaporan kerusakan sarana, arsip nota PDF, serta pengumuman kost.
+Baris teratas pada Gambar 4.37 menampilkan sapaan nama penghuni berdampingan dengan kartu nomor unit kamar, kategori kamar, dan tanggal jatuh tempo berikutnya. Kartu pemberitahuan tagihan berwarna kuning di bagian tengah dilengkapi tombol **"Bayar Tagihan Sekarang"**, sedangkan area bawahnya memuat pintasan pengajuan keluhan sarana, arsip kuitansi PDF, serta pengumuman indekos.
 
 <br>
 
 3. Implementasi Antarmuka Tagihan Penyewa  
-Kewajiban sewa kamar setiap bulan dijabarkan rinci melalui antarmuka tagihan penyewa. Nominal sewa pokok, tambahan denda apabila melampaui masa tenggang tanggal 10, serta batas waktu bayar terpampang jelas di layar akun.
+Rincian kewajiban pembayaran sewa kamar setiap bulan dijabarkan secara transparan melalui antarmuka tagihan penyewa. Halaman ini mencantumkan nominal sewa pokok, tambahan biaya denda apabila melampaui masa tenggang tanggal 10, serta batas waktu pelunasan tagihan.
 
-Tombol bayar pada halaman ini langsung terhubung ke jendela Midtrans Snap. Tampilan rincian faktur bulanan tersebut tersaji pada Gambar 4.38.
+Tombol pembayaran halaman ini terhubung langsung ke Midtrans Snap pada Gambar 4.38.
 
 <div align="center">
 
@@ -1351,12 +1351,12 @@ Tombol bayar pada halaman ini langsung terhubung ke jendela Midtrans Snap. Tampi
 
 </div>
 
-Kartu faktur dalam Gambar 4.38 memuat nomor *invoice*, periode bulan sewa, total kewajiban bayar, tanggal jatuh tempo, serta lencana kuning **"Belum Dibayar"** bagi tagihan aktif. Sekali menekan tombol hijau **"Bayar Tagihan"**, jendela *pop-up* Midtrans Snap langsung terbuka untuk penyelesaian transfer bank atau dompet digital.
+Kartu tagihan dalam Gambar 4.38 memuat nomor *invoice*, periode bulan penagihan, total kewajiban bayar, tanggal jatuh tempo, serta lencana kuning **"Belum Dibayar"** bagi faktur aktif. Penekanan tombol hijau **"Bayar Tagihan"** di bagian bawah kartu langsung menampilkan jendela *pop-up* Midtrans Snap guna menyelesaikan transfer bank atau pembayaran dompet digital.
 
 <br>
 
 4. Implementasi Antarmuka Profil  
-Pembaruan nomor kontak pribadi maupun kata sandi akun dilakukan mandiri oleh penghuni lewat antarmuka profil tanpa perlu melapor ke meja penjaga kost. Keakuratan nomor WhatsApp penghuni dan telepon kerabat darurat pada Gambar 4.39 dibutuhkan pengelola apabila sewaktu-waktu muncul kondisi darurat di lingkungan hunian.
+Pembaruan nomor kontak pribadi maupun pengaturan keamanan kata sandi akun dapat dilakukan secara mandiri oleh penghuni melalui antarmuka profil tanpa perlu melapor kepada penjaga kost. Keterbaruan nomor WhatsApp penghuni dan telepon kerabat darurat pada Gambar 4.39 diperlukan pengelola apabila terjadi keadaan mendesak di lingkungan hunian.
 
 <div align="center">
 
@@ -1366,14 +1366,14 @@ Pembaruan nomor kontak pribadi maupun kata sandi akun dilakukan mandiri oleh pen
 
 </div>
 
-Halaman pada Gambar 4.39 terbelah menjadi kartu biodata di sebelah kiri dan panel keamanan kata sandi di sebelah kanan. Kartu kiri memuat foto profil, nama penghuni, NIK, nomor WhatsApp, serta kontak wali darurat yang sebagian angkanya disamarkan demi privasi, sementara panel kanan menyediakan kolom ganti kata sandi bertombol kuning **"Simpan Perubahan"**.
+Tata letak pada Gambar 4.39 membagi halaman menjadi kartu biodata penghuni di sisi kiri dan formulir pengaturan keamanan di sisi kanan. Kartu biodata menampilkan foto profil, nama lengkap, NIK, nomor WhatsApp, serta kontak darurat wali yang sebagian digitnya disamarkan demi privasi. Adapun panel kanan menyediakan kolom pembaruan kata sandi bertombol kuning **"Simpan Perubahan"**.
 
 <br>
 
 5. Implementasi Antarmuka Riwayat Pembayaran  
-Rekam jejak seluruh pelunasan sewa selama penghuni tinggal di Asri Boarding House tersusun urut menurut waktu pada halaman riwayat pembayaran. Kode referensi bank, tanggal lunas, metode bayar, dan jumlah uang yang disetorkan tersimpan permanen di basis data.
+Seluruh transaksi pelunasan sewa yang pernah diselesaikan penghuni selama menetap di Asri Boarding House tercatat secara kronologis pada halaman riwayat pembayaran. Kode referensi transaksi, tanggal pelunasan, metode pembayaran, dan nominal dana yang disetorkan tersimpan permanen di basis data.
 
-Salinan kuitansi lama pun dapat diunduh kembali kapan saja. Tampilan arsip mutasi sewa tersebut ditunjukkan pada Gambar 4.40.
+Arsip mutasi pada Gambar 4.40 memudahkan pengunduhan ulang kuitansi kapan saja.
 
 <div align="center">
 
@@ -1383,12 +1383,12 @@ Salinan kuitansi lama pun dapat diunduh kembali kapan saja. Tampilan arsip mutas
 
 </div>
 
-Setiap baris tabel dalam Gambar 4.40 mencantumkan tanggal pelunasan, kode pesanan, kanal *Virtual Account* atau dompet digital yang dipakai, nominal transaksi, serta lencana hijau **"Berhasil"**, ditutup tombol biru **"Cetak Nota"** di ujung kanan untuk mengunduh berkas kuitansi PDF.
+Tabel riwayat dalam Gambar 4.40 mencantumkan tanggal pelunasan, kode pesanan, saluran *Virtual Account* atau dompet digital yang digunakan, nominal transaksi, serta lencana hijau **"Berhasil"** pada setiap barisnya. Bagian ujung kanan masing-masing baris menyediakan tombol biru **"Cetak Nota"** untuk mengunduh salinan kuitansi resmi berformat PDF.
 
 <br>
 
 6. Implementasi Antarmuka Keluhan  
-Gangguan fasilitas di dalam kamar maupun area bersama dilaporkan langsung oleh penghuni melalui antarmuka keluhan tanpa perlu mencari keberadaan penjaga kost. Penghuni tinggal memilih kategori kerusakan, menuliskan uraian kendala, dan mengunggah foto bukti fisik sekaligus memantau tahapan perbaikannya seperti pada Gambar 4.41.
+Kerusakan fasilitas di dalam kamar maupun area bersama dapat dilaporkan langsung oleh penghuni melalui antarmuka keluhan tanpa harus menemui penjaga kost secara tatap muka. Penghuni cukup memilih kategori kerusakan, menuliskan deskripsi kendala, dan melampirkan foto bukti fisik sekaligus memantau progres penanganannya melalui halaman pada Gambar 4.41.
 
 <div align="center">
 
@@ -1398,14 +1398,14 @@ Gangguan fasilitas di dalam kamar maupun area bersama dilaporkan langsung oleh p
 
 </div>
 
-Kotak formulir **"Tambah Laporan Keluhan"** di paruh atas Gambar 4.41 menyediakan menu kategori sarana, kolom deskripsi kerusakan, dan bidang unggah foto bukti. Tepat di bawahnya terbentang tabel riwayat aduan milik penghuni lengkap dengan lencana progres penanganan dari pengelola.
+Formulir **"Tambah Laporan Keluhan"** pada bagian atas Gambar 4.41 menyediakan pilihan kategori sarana, kolom uraian masalah, dan bidang unggah foto bukti kerusakan. Bagian bawah halaman menyajikan tabel riwayat aduan yang pernah dikirimkan penghuni lengkap dengan lencana status tindak lanjut perbaikan dari pihak pengelola.
 
 <br>
 
 7. Implementasi Nota PDF  
-Begitu uang muka reservasi atau tagihan bulanan terkonfirmasi lunas, sistem menerbitkan tanda bukti sah berformat nota PDF. Dokumen digital ini memuat nomor faktur, nama penyewa, unit kamar, rincian biaya, dan stempel lunas otomatis.
+Setiap pelunasan uang muka reservasi maupun tagihan sewa bulanan yang telah terverifikasi lunas akan menerbitkan tanda terima sah berformat nota PDF. Dokumen digital ini mencantumkan nomor faktur, identitas penyewa, nomor unit kamar, rincian biaya, serta teraan cap lunas otomatis dari sistem.
 
-Tata letak kertasnya telah disesuaikan agar rapi saat dicetak tanpa teks terpotong. Wujud dokumen kuitansi tersebut tampak pada Gambar 4.42.
+Ukuran proporsional nota pada Gambar 4.42 mencegah teks terpotong saat dicetak.
 
 <div align="center">
 
@@ -1415,20 +1415,20 @@ Tata letak kertasnya telah disesuaikan agar rapi saat dicetak tanpa teks terpoto
 
 </div>
 
-Bingkai kuitansi digital dalam Gambar 4.42 memuat kop resmi Asri Boarding House beserta alamat lengkapnya di Tembalang. Isi dokumen mencantumkan nomor referensi nota, tanggal bayar, nomor kamar, nama penyewa yang disamarkan sebagian, dan nominal Rp1.700.000 bertempel cap **"LUNAS"** di tengah, disertai catatan verifikasi otomatis beserta kode unik transaksi pada kaki halaman.
+Dokumen kuitansi digital dalam Gambar 4.42 memuat kepala surat resmi Asri Boarding House beserta alamat lengkapnya di kawasan Tembalang. Bagian isi nota mencantumkan nomor referensi transaksi, tanggal pembayaran, nomor unit kamar, nama penyewa yang disamarkan sebagian, serta nominal Rp1.700.000 berstempel **"LUNAS"** di bagian tengah. Kaki halaman turut menyertakan keterangan verifikasi otomatis beserta kode unik keabsahan transaksi.
 
 <br>
 
 ## 4.3 Implementasi Kode Program
-Cetak biru sistem dan aturan bisnis indekos diwujudkan ke dalam kode PHP di atas kerangka kerja Laravel 11. Setiap logika transaksi diisolasi di dalam *Service Layer* tersendiri supaya validasi masukan, penguncian baris kamar, dan komunikasi API eksternal tetap rapi tanpa menumpuk di pengontrol tampilan; uraiannya terbagi atas ranah autentikasi, pemesanan kamar, *payment gateway*, serta penjadwalan notifikasi.
+Seluruh rancangan arsitektur dan aturan bisnis indekos diterjemahkan ke dalam kode PHP menggunakan kerangka kerja Laravel 11. Setiap logika transaksi diisolasi pada lapisan khusus (*Service Layer*) agar validasi masukan, penguncian baris kamar, serta komunikasi API eksternal tidak menumpuk di pengontrol tampilan. Pembahasan implementasi kode ini terbagi atas domain autentikasi, pemesanan kamar, *payment gateway*, dan penjadwalan notifikasi.
 
 <br>
 
 ### 4.3.1 Implementasi Autentikasi dan Hak Akses
-Gerbang autentikasi menyaring sesi masuk pengguna sebelum mengarahkan tiap akun ke ruang kerja masing-masing di Asri Boarding House. Wewenang calon penyewa, penjaga kost, dan penyewa aktif dikunci terpisah.
+Modul autentikasi menyaring sesi masuk pengguna pada aplikasi Asri Boarding House. Pemisahan wewenang antara calon penyewa, penjaga kost, dan penyewa aktif diterapkan secara ketat guna mencegah pelanggaran akses pada rute internal sistem.
 
 1. Implementasi Pembatasan Hak Akses Peran Pengguna (*Role Middleware*)  
-Setiap permintaan menuju rute internal dicegat lebih dulu oleh lapisan penengah (*middleware*). Potongan program pada Gambar 4.43 memeriksa keaktifan sesi *login* sekaligus mencocokkan label peran akun terhadap daftar izin rute yang diminta sebelum mengizinkan pengontrol utama bekerja.
+Setiap permintaan menuju rute internal diperiksa terlebih dahulu oleh lapisan penengah (*middleware*). Potongan program pada Gambar 4.43 memvalidasi keaktifan sesi *login* sekaligus mencocokkan label peran akun terhadap daftar izin rute sebelum meneruskan eksekusi ke pengontrol utama.
 
 <div align="center">
 
@@ -1438,12 +1438,12 @@ Setiap permintaan menuju rute internal dicegat lebih dulu oleh lapisan penengah 
 
 </div>
 
-Pemeriksaan sesi aktif mengawali kode Gambar 4.43. Pengunjung tanpa sesi langsung dikembalikan ke formulir *login*, sementara akun yang nekat membuka rute milik peran lain seketika dihentikan eksekusinya oleh blok validasi di bawahnya.
+Baris awal kode Gambar 4.43 memeriksa keaktifan sesi autentikasi pengguna. Pengunjung yang belum terautentikasi langsung dikembalikan ke formulir *login*, sedangkan pengguna yang mencoba mengakses rute milik peran lain langsung dihentikan eksekusinya oleh blok validasi di bawahnya.
 
 <br>
 
-2. Implementasi Pengalihan Portal Pasca-autentikasi (*Auth Redirect*)  
-Sesaat sesudah kredensial dinyatakan sah, sistem menentukan halaman tujuan pengguna. Kelengkapan nomor kontak, status kontrak hunian, hingga keberadaan pesanan tertunda diperiksa beruntun sebagaimana tampak pada Gambar 4.44.
+2. Implementasi Pengalihan Portal Pascaautentikasi (*Auth Redirect*)  
+Sistem menentukan halaman tujuan pengguna begitu kredensial akun dinyatakan valid. Logika pengalihan sesi pada Gambar 4.44 memeriksa kelengkapan nomor kontak telepon, status aktif kontrak hunian, hingga keberadaan transaksi reservasi kamar yang masih menunggu penyelesaian pembayaran uang muka.
 
 <div align="center">
 
@@ -1453,15 +1453,15 @@ Sesaat sesudah kredensial dinyatakan sah, sistem menentukan halaman tujuan pengg
 
 </div>
 
-Akun admin langsung diarahkan ke dasbor pengelola pada Gambar 4.44. Sebaliknya, penghuni resmi diantar masuk ke portal tagihan sewa kamar, sedangkan calon penyewa yang masih memiliki reservasi menunggu pembayaran langsung dibawa menuju rincian pesanannya.
+Logika pengalihan dalam Gambar 4.44 mengarahkan akun berstatus admin langsung menuju dasbor operasional pengelola. Sementara itu, penghuni resmi diantar masuk ke portal tagihan sewa kamar, sedangkan calon penyewa yang masih memiliki reservasi aktif dipandu menuju rincian pesanannya.
 
 <br>
 
 ### 4.3.2 Implementasi Pemesanan Kamar
-Ketepatan alokasi ke-32 unit kamar sewa Asri Boarding House dikawal ketat oleh modul pemesanan kamar. Kode inilah yang mencegah dua pemohon berhasil mengunci unit yang sama (*double booking*) pada jam sibuk.
+Modul pemesanan menjaga ketepatan alokasi 32 unit kamar Asri Boarding House. Penerapan logika penguncian eksklusif pada modul ini mencegah terjadinya benturan pesanan ganda (*double booking*) ketika beberapa calon penghuni memesan unit kamar pada waktu bersamaan.
 
 1. Implementasi Transaksi ACID dan Penguncian Baris Unit Kamar  
-Benturan tulis data sewaktu dua pemohon menekan tombol pesan pada detik bersamaan diredam lewat transaksi berprinsip ACID. Baris kamar sasaran pada Gambar 4.45 dikunci eksklusif sampai seluruh tahapan pemeriksaan ketersediaan selesai dijalankan di basis data.
+Persaingan akses tulis data saat dua pemohon memilih kamar yang sama pada detik bersamaan ditangani menggunakan prinsip transaksi ACID. Baris data kamar sasaran pada Gambar 4.45 dikunci secara eksklusif sampai seluruh tahapan validasi ketersediaan selesai dijalankan di basis data.
 
 <div align="center">
 
@@ -1471,12 +1471,12 @@ Benturan tulis data sewaktu dua pemohon menekan tombol pesan pada detik bersamaa
 
 </div>
 
-Pembuatan pesanan baru dibungkus utuh dalam satu transaksi basis data pada Gambar 4.45. Metode *lockForUpdate()* menahan baris kamar terpilih dari akses tulis sesi lain hingga validasi jadwal rampung; apabila kamar tersebut terbukti sudah terisi lebih dulu, seluruh transaksi dibatalkan otomatis disertai pesan peringatan.
+Seluruh tahapan pembuatan reservasi baru dibungkus dalam satu blok transaksi basis data pada Gambar 4.45. Metode *lockForUpdate()* menahan baris kamar terpilih dari akses tulis sesi lain hingga validasi jadwal selesai dieksekusi. Apabila kamar tersebut terbukti telah terisi lebih dahulu, sistem langsung membatalkan transaksi disertai pesan peringatan.
 
 <br>
 
 2. Implementasi Algoritma Pengecekan Benturan (*Double Booking*) Kamar  
-Ketersediaan fisik ke-32 unit kamar diuji ulang lewat algoritma pendeteksi irisan kalender sewa. Rentang tanggal masuk hingga selesai kontrak usulan pemohon disandingkan langsung terhadap antrean reservasi aktif beserta jadwal kontrak penghuni lama seperti pada Gambar 4.46.
+Status ketersediaan fisik ke-32 unit kamar diuji ulang melalui algoritma pendeteksi irisan kalender sewa. Rentang tanggal mulai hingga berakhirnya kontrak yang diajukan pemohon dibandingkan terhadap daftar reservasi aktif beserta jadwal kontrak penghuni lama seperti ditunjukkan pada Gambar 4.46.
 
 <div align="center">
 
@@ -1486,15 +1486,15 @@ Ketersediaan fisik ke-32 unit kamar diuji ulang lewat algoritma pendeteksi irisa
 
 </div>
 
-Dua kueri penyaring bekerja berurutan di dalam Gambar 4.46. Begitu ditemukan satu saja tumpang-tindih tanggal pada tabel reservasi aktif ataupun tabel kontrak penghuni untuk kamar yang sama, fungsi langsung mengembalikan nilai *true* guna menolak pengajuan baru.
+Dua kueri penyaring pada Gambar 4.46 bekerja secara berurutan memeriksa irisan jadwal sewa unit kamar terkait. Apabila ditemukan tumpang tindih tanggal pada tabel reservasi aktif maupun tabel kontrak penghuni, fungsi langsung mengembalikan nilai logika *true* untuk menolak pengajuan sewa baru.
 
 <br>
 
 ### 4.3.3 Implementasi *Payment Gateway*
-Sambungan gerbang pembayaran Midtrans membuka kanal pelunasan *Virtual Account*, QRIS, dan dompet digital langsung dari peramban. Perubahan status lunas di basis data dikerjakan otomatis oleh sinyal *webhook*.
+Integrasi gerbang pembayaran Midtrans memfasilitasi transaksi nontunai melalui *Virtual Account*, kode QRIS, dan dompet digital langsung dari peramban pengguna. Pembaruan status pelunasan tagihan dijalankan otomatis melalui mekanisme *webhook* Midtrans.
 
 1. Implementasi Pembuatan Transaksi dan *Snap Token* Midtrans  
-Penekanan tombol bayar memicu perakitan parameter transaksi menuju layanan Midtrans Snap. Nominal sewa pokok beserta denda dirangkum dalam muatan terverifikasi sebelum dikirim ke *server* pembayaran agar pengguna menerima instruksi bayar bermasa aktif 24 jam (Gambar 4.47).
+Penekanan tombol pembayaran memicu penyusunan parameter transaksi menuju layanan Midtrans Snap sebagaimana disajikan pada Gambar 4.47. Rincian sewa pokok beserta denda keterlambatan dikemas dalam struktur data terverifikasi agar pengguna memperoleh instruksi pelunasan dengan masa aktif 24 jam.
 
 <div align="center">
 
@@ -1504,12 +1504,12 @@ Penekanan tombol bayar memicu perakitan parameter transaksi menuju layanan Midtr
 
 </div>
 
-Pemisahan tarif pokok dari denda keterlambatan tampak pada susunan larik Gambar 4.47. Sesudah kode pesanan unik berbasis *timestamp* dan batas waktu 24 jam ditetapkan, baris penutup menembakkan permintaan *HTTP POST* berautentikasi *server key* guna memperoleh *Snap token* resmi.
+Susunan larik pada Gambar 4.47 memisahkan nilai tarif sewa pokok dari komponen denda keterlambatan secara terukur. Setelah identitas pesanan unik berbasis *timestamp* dan batas waktu 24 jam ditetapkan, baris akhir mengeksekusi permintaan *HTTP POST* berautentikasi *server key* guna memperoleh *Snap token* resmi.
 
 <br>
 
 2. Implementasi Validasi *Signature Key* dan *Webhook Callback* Midtrans  
-Status tagihan bulanan maupun uang muka diperbarui otomatis lewat pengendali *webhook callback* Midtrans. Setiap paket notifikasi dari luar wajib melewati uji tanda tangan kriptografi SHA-512 demi menangkal pemalsuan pembayaran, seperti ditunjukkan pada Gambar 4.48.
+Pengendali *webhook callback* Midtrans memperbarui status pelunasan tagihan secara otomatis. Setiap paket notifikasi pembayaran sewa bulanan maupun uang muka dari *server* eksternal wajib melewati verifikasi tanda tangan kriptografi SHA-512 guna mencegah manipulasi transaksi seperti diperlihatkan pada Gambar 4.48.
 
 <div align="center">
 
@@ -1519,15 +1519,15 @@ Status tagihan bulanan maupun uang muka diperbarui otomatis lewat pengendali *we
 
 </div>
 
-Pencocokan tanda tangan pada Gambar 4.48 memakai fungsi *hash_equals()* untuk menutup celah *timing attack*. Sistem turut memeriksa status faktur terdahulu supaya sifat idempoten terjaga dari pencatatan kas ganda, lalu langsung melunasi tagihan di basis data lokal begitu seluruh validasi terpenuhi.
+Pemeriksaan keaslian tanda tangan digital dalam Gambar 4.48 menggunakan fungsi *hash_equals()* untuk menutup celah serangan *timing attack*. Sistem selanjutnya memeriksa status faktur terdahulu guna menjaga sifat idempoten dari pencatatan ganda sebelum memperbarui status tagihan menjadi lunas di basis data lokal.
 
 <br>
 
 ### 4.3.4 Implementasi Penjadwalan dan Notifikasi
-Rutinitas penagihan dijalankan mandiri oleh penjadwal tugas *server* yang tersambung ke API WhatsApp dan surat elektronik. Pengingat manual setiap tanggal 10 tidak lagi diperlukan.
+Otomasi penagihan sewa dijalankan secara mandiri oleh penjadwal tugas *server* yang terhubung langsung dengan layanan API WhatsApp dan surat elektronik. Mekanisme terjadwal ini meniadakan pengiriman pengingat manual setiap tanggal 10.
 
 1. Implementasi Penjadwalan Tugas Otomatis (*Task Scheduler Cron Job*)  
-Penerbitan tagihan rutin tanggal 10 serta pembersihan pesanan kedaluwarsa dikendalikan lewat penjadwal tugas bawaan Laravel. Satu proses *cron* sistem operasi sudah cukup menggerakkan seluruh perintah konsol aplikasi di latar belakang *server* sebagaimana diperlihatkan pada Gambar 4.49.
+Penerbitan tagihan rutin tanggal 10 serta pembersihan pesanan kedaluwarsa dikendalikan melalui fitur penjadwal tugas pada kerangka kerja Laravel. Pengaktifan satu proses *cron* pada sistem operasi telah mencukupi untuk menggerakkan seluruh perintah konsol aplikasi di latar belakang *server* seperti tampak pada Gambar 4.49.
 
 <div align="center">
 
@@ -1537,12 +1537,12 @@ Penerbitan tagihan rutin tanggal 10 serta pembersihan pesanan kedaluwarsa dikend
 
 </div>
 
-Jadwal penerbitan faktur bulanan dieksekusi setiap tanggal 1 pukul 00:05 WIB pada Gambar 4.49. Pengecekan tunggakan menyusul setiap pukul 01:00 WIB dini hari untuk menandai masa tenggang pascatanggal 10 serta menjatuhkan denda *flat* 5% satu kali saat melintasi pergantian bulan, dikawal metode *withoutOverlapping()* agar proses tidak tumpang-tindih.
+Konfigurasi pada Gambar 4.49 menjadwalkan perintah penerbitan faktur sewa bulanan setiap tanggal 1 pukul 00:05 WIB. Pemeriksaan tunggakan dijalankan setiap pukul 01:00 WIB untuk menandai masa tenggang setelah tanggal 10 dan mengenakan denda *flat* 5% satu kali saat melintasi pergantian bulan. Rantai metode *withoutOverlapping()* turut diterapkan agar eksekusi penjadwal tidak berjalan tumpang tindih.
 
 <br>
 
 2. Implementasi Integrasi Layanan Pesan *WhatsApp Gateway* Fonnte  
-Pesan tagihan awal bulan dan bukti kunci kamar ditembakkan ke ponsel penyewa lewat API Fonnte. Sebelum dikirim melalui protokol HTTP, nomor tujuan diseragamkan lebih dulu ke format kode negara internasional seperti pada Gambar 4.50.
+Pesan pengingat tagihan awal bulan dan bukti penguncian kamar dikirimkan otomatis ke ponsel penyewa melalui integrasi API Fonnte. Sebelum diteruskan melalui protokol HTTP, format nomor telepon pengguna diseragamkan terlebih dahulu ke awalan kode negara internasional sebagaimana ditunjukkan pada Gambar 4.50.
 
 <div align="center">
 
@@ -1552,12 +1552,12 @@ Pesan tagihan awal bulan dan bukti kunci kamar ditembakkan ke ponsel penyewa lew
 
 </div>
 
-Standarisasi awalan kode panggil Indonesia mengawali fungsi pada Gambar 4.50. Aplikasi kemudian mengirimkan *HTTP POST* ber-*header* token otorisasi rahasia ke *server* Fonnte dan membaca kode koneksi beserta balasan JSON untuk memastikan pesan terkirim.
+Standardisasi awalan kode panggil negara Indonesia mengawali alur fungsi pengiriman pesan pada Gambar 4.50. Aplikasi selanjutnya mengirimkan permintaan *HTTP POST* ber-*header* token otorisasi rahasia menuju *server* Fonnte serta memeriksa kode status koneksi dan respons JSON guna memastikan pesan terkirim.
 
 <br>
 
 3. Implementasi Integrasi Pengiriman Dokumen Tagihan via *Email Gateway* SMTP  
-Faktur sewa resmi beserta kuitansi digital dikirimkan menuju surat elektronik penghuni menggunakan protokol SMTP berenkripsi TLS. Proses kirimnya dialihkan ke antrean latar belakang (*message queue*) supaya interaksi pengguna di layar peramban tidak tersendat, seperti tampak pada Gambar 4.51.
+Dokumen faktur sewa resmi beserta rincian kuitansi digital dikirimkan ke alamat surat elektronik penghuni menggunakan protokol SMTP berenkripsi TLS. Pemrosesan pengiriman dialihkan menuju antrean latar belakang (*message queue*) agar interaksi pengguna pada peramban tidak terhambat seperti disajikan pada Gambar 4.51.
 
 <div align="center">
 
@@ -1567,12 +1567,12 @@ Faktur sewa resmi beserta kuitansi digital dikirimkan menuju surat elektronik pe
 
 </div>
 
-Kontrak *ShouldQueue* diterapkan pada kelas surat Gambar 4.51 agar pengiriman ditangani pekerja antrean *server*. Metode *envelope()* merakit subjek surat bernomor faktur penghuni, sedangkan metode *content()* menyatukan rincian sewa pokok, biaya denda, dan tautan masuk portal ke dalam templat tampilan *email*.
+Kelas pengirim surat pada Gambar 4.51 mengimplementasikan antarmuka *ShouldQueue* agar pengiriman berkas ditangani secara asinkron oleh pekerja antrean *server*. Metode *envelope()* merakit subjek surat resmi bernomor faktur penghuni, sedangkan metode *content()* memadukan rincian sewa pokok, biaya denda, dan tautan portal ke dalam templat tampilan *email*.
 
 <br>
 
 ## 4.4 Pengujian Sistem
-Kelayakan seluruh modul aplikasi web Asri Boarding House diuji menggunakan pendekatan kotak hitam (*black box testing*). Pengujian dijalankan langsung dari antarmuka pengguna dengan memberikan variasi masukan valid maupun tidak valid guna mengamati ketepatan respons sistem. Rangkaian skenarionya terbagi atas enam kelompok fungsi: autentikasi peran, katalog publik dan obrolan tamu, pemesanan kamar lima tahap, portal penyewa aktif, ruang kendali administrator, serta eksekusi penjadwal otomatis beserta API pihak ketiga pada Tabel 4.1.
+Pengujian fungsionalitas seluruh modul aplikasi web Asri Boarding House dilaksanakan menggunakan metode kotak hitam (*black box testing*). Evaluasi dijalankan langsung melalui antarmuka pengguna dengan memberikan variasi masukan valid maupun tidak valid untuk mengamati ketepatan respons sistem. Seluruh skenario uji pada Tabel 4.1 terbagi atas enam domain, meliputi autentikasi peran, katalog publik, pemesanan lima tahap, portal penyewa, manajemen admin, serta penjadwal otomatis.
 
 <br>
 
@@ -1591,17 +1591,17 @@ Kelayakan seluruh modul aplikasi web Asri Boarding House diuji menggunakan pende
 | 8 | Permintaan lupa kata sandi *email* tidak terdaftar | Masukkan alamat *email* yang tidak tercatat di dalam basis data | Sistem menampilkan pesan kesalahan bahwa alamat *email* tidak ditemukan | Sesuai ekspektasi | Berhasil |
 | 9 | Pembaruan kata sandi dengan token valid | Klik tautan token pada *email*, lalu masukkan kata sandi baru minimal 8 karakter | Kata sandi berhasil diperbarui dan pengguna dapat *login* kembali | Sesuai ekspektasi | Berhasil |
 | 10 | Pendaftaran akun baru Calon Penyewa | Isi nama lengkap, nomor WhatsApp, *email*, dan kata sandi pada halaman registrasi | Akun baru berhasil dibuat dan pengguna diarahkan ke halaman pelengkapan profil | Sesuai ekspektasi | Berhasil |
-| 11 | Lengkapi profil dengan nomor WhatsApp valid | Masukkan nomor WhatsApp format Indonesia (`081234567890`) dan unggah foto KTP pada formulir profil | Data profil tersimpan dan pengguna diarahkan kembali ke alur pemesanan kamar | Sesuai ekspektasi | Berhasil |
-| 12 | Lengkapi profil dengan nomor telepon tidak valid | Masukkan karakter huruf atau simbol pada kolom nomor telepon | Validasi formulir gagal dan muncul pesan peringatan format nomor tidak valid | Sesuai ekspektasi | Berhasil |
+| 11 | Pelengkapan profil dengan nomor WhatsApp valid | Masukkan nomor WhatsApp format Indonesia (`081234567890`) dan unggah foto KTP pada formulir profil | Data profil tersimpan dan pengguna diarahkan kembali ke alur pemesanan kamar | Sesuai ekspektasi | Berhasil |
+| 12 | Pelengkapan profil dengan nomor telepon tidak valid | Masukkan karakter huruf atau simbol pada kolom nomor telepon | Validasi formulir gagal dan muncul pesan peringatan format nomor tidak valid | Sesuai ekspektasi | Berhasil |
 | **Domain II: Portal Publik, Katalog & Guest Chat** | | | | | |
 | 13 | Akses halaman beranda (*home page*) publik | Buka alamat situs web utama Asri Boarding House pada peramban web | Informasi 32 unit kamar, daftar fasilitas, dan panduan reservasi tampil dengan rapi | Sesuai ekspektasi | Berhasil |
 | 14 | Penyaringan kamar berdasarkan lantai | Klik tombol *filter* "Lantai 1" pada katalog kamar | Katalog hanya menampilkan daftar unit kamar yang berada di lantai 1 | Sesuai ekspektasi | Berhasil |
 | 15 | Penyaringan kamar berdasarkan tipe | Klik tombol *filter* tipe kamar "VIP" pada katalog | Katalog hanya menampilkan daftar unit kamar dengan kategori tipe VIP | Sesuai ekspektasi | Berhasil |
 | 16 | Akses halaman detail kamar berstatus kosong | Klik salah satu kartu unit kamar yang berstatus "Tersedia" | Halaman detail terbuka, lencana hijau tampil aktif, dan tombol pemesanan muncul | Sesuai ekspektasi | Berhasil |
 | 17 | Akses halaman detail kamar berstatus terisi | Klik salah satu kartu unit kamar yang berstatus "Terisi" | Tombol pemesanan disembunyikan dan digantikan dengan tombol tanya admin | Sesuai ekspektasi | Berhasil |
-| 18 | Klik tombol pintasan WhatsApp pengelola | Klik tombol pintasan kontak di bagian bawah halaman publik | Peramban membuka halaman WhatsApp menuju nomor resmi pengelola kost | Sesuai ekspektasi | Berhasil |
-| 19 | Membuka *widget* *Guest Chat* tanpa *login* | Klik *widget* obrolan tamu di pojok kanan bawah layar | Jendela obrolan terbuka dan sistem membuat sesi percakapan tamu secara otomatis | Sesuai ekspektasi | Berhasil |
-| 20 | Mengirim pesan pertanyaan melalui *Guest Chat* | Ketik pesan pertanyaan ketersediaan kamar lalu tekan tombol kirim | Pesan terkirim tanpa memuat ulang halaman, tersimpan di basis data, dan masuk ke dasbor admin | Sesuai ekspektasi | Berhasil |
+| 18 | Penekanan tombol pintasan WhatsApp pengelola | Klik tombol pintasan kontak di bagian bawah halaman publik | Peramban membuka halaman WhatsApp menuju nomor resmi pengelola kost | Sesuai ekspektasi | Berhasil |
+| 19 | Pembukaan *widget* *Guest Chat* tanpa *login* | Klik *widget* obrolan tamu di pojok kanan bawah layar | Jendela obrolan terbuka dan sistem membuat sesi percakapan tamu secara otomatis | Sesuai ekspektasi | Berhasil |
+| 20 | Pengiriman pesan pertanyaan melalui *Guest Chat* | Ketik pesan pertanyaan ketersediaan kamar lalu tekan tombol kirim | Pesan terkirim tanpa memuat ulang halaman, tersimpan di basis data, dan masuk ke dasbor admin | Sesuai ekspektasi | Berhasil |
 | 21 | Uji ketahanan sesi obrolan tamu saat *refresh* | Muat ulang (*refresh*) halaman peramban saat sedang menggunakan *Guest Chat* | Riwayat percakapan sebelumnya tetap tampil utuh pada jendela obrolan | Sesuai ekspektasi | Berhasil |
 | 22 | Penampilan galeri foto dan detail fasilitas | Klik salah satu foto pada halaman galeri kost dan panel lipat FAQ | Pratinjau foto tampil jelas dan panel jawaban FAQ terbuka sesuai kategori yang dipilih | Sesuai ekspektasi | Berhasil |
 | **Domain III: Calon Penyewa & Alur Pemesanan 5 Tahap** | | | | | |
@@ -1616,9 +1616,9 @@ Kelayakan seluruh modul aplikasi web Asri Boarding House diuji menggunakan pende
 | 31 | Penutupan jendela Snap sebelum transfer | Tutup jendela *pop-up* Midtrans tanpa menyelesaikan pembayaran | Pesanan tercatat berstatus *pending* dan unit kamar dikunci sementara selama masa tunggu | Sesuai ekspektasi | Berhasil |
 | 32 | Pembayaran uang muka hingga lunas | Selesaikan pembayaran uang muka melalui simulator pembayaran Midtrans | Status reservasi berubah terverifikasi, unit kamar terkunci, serta bukti kirim masuk ke WhatsApp dan *email* | Sesuai ekspektasi | Berhasil |
 | **Domain IV: Portal Penyewa Aktif, Tagihan & Keluhan** | | | | | |
-| 33 | Menampilkan dasbor ringkasan hunian | Buka halaman `/penyewa/dashboard` setelah status penghuni diaktifkan | Layar menampilkan nomor kamar, sisa masa sewa, dan ringkasan tagihan berjalan | Sesuai ekspektasi | Berhasil |
-| 34 | Menampilkan daftar riwayat tagihan sewa | Klik menu tagihan penyewa pada bilah navigasi portal penghuni | Sistem menampilkan daftar seluruh tagihan sewa bulanan beserta lencana statusnya | Sesuai ekspektasi | Berhasil |
-| 35 | Menampilkan rincian komponen *invoice* | Klik salah satu kartu tagihan yang berstatus belum dibayar | Sistem menampilkan rincian nominal sewa pokok, biaya denda, dan tanggal jatuh tempo | Sesuai ekspektasi | Berhasil |
+| 33 | Penampilan dasbor ringkasan hunian | Buka halaman `/penyewa/dashboard` setelah status penghuni diaktifkan | Layar menampilkan nomor kamar, sisa masa sewa, dan ringkasan tagihan berjalan | Sesuai ekspektasi | Berhasil |
+| 34 | Penampilan daftar riwayat tagihan sewa | Klik menu tagihan penyewa pada bilah navigasi portal penghuni | Sistem menampilkan daftar seluruh tagihan sewa bulanan beserta lencana statusnya | Sesuai ekspektasi | Berhasil |
+| 35 | Penampilan rincian komponen *invoice* | Klik salah satu kartu tagihan yang berstatus belum dibayar | Sistem menampilkan rincian nominal sewa pokok, biaya denda, dan tanggal jatuh tempo | Sesuai ekspektasi | Berhasil |
 | 36 | Pelunasan tagihan sewa via Midtrans Snap | Klik tombol "Bayar Tagihan" lalu selesaikan pembayaran melalui *Virtual Account* | *Webhook* Midtrans memvalidasi transaksi dan status tagihan langsung berubah menjadi lunas | Sesuai ekspektasi | Berhasil |
 | 37 | Pengunduhan kuitansi resmi berformat PDF | Klik tombol cetak nota pada baris transaksi yang telah berstatus lunas | Sistem menghasilkan dan mengunduh dokumen kuitansi digital resmi berformat PDF | Sesuai ekspektasi | Berhasil |
 | 38 | Pengajuan laporan keluhan fasilitas kamar | Pilih kategori kerusakan dan tulis deskripsi kendala pada formulir keluhan | Tiket keluhan tersimpan di basis data dan langsung tampil pada daftar keluhan di dasbor admin | Sesuai ekspektasi | Berhasil |
@@ -1626,7 +1626,7 @@ Kelayakan seluruh modul aplikasi web Asri Boarding House diuji menggunakan pende
 | 40 | Validasi penolakan berkas bukan gambar | Unggah berkas dokumen berformat `.pdf` atau `.docx` pada kolom foto keluhan | Sistem menolak berkas dan menampilkan peringatan bahwa format lampiran harus berupa gambar | Sesuai ekspektasi | Berhasil |
 | 41 | Pemantauan status penyelesaian keluhan | Buka halaman keluhan setelah status tiketnya diperbarui oleh admin menjadi "Selesai" | Penghuni dapat melihat lencana hijau berstatus "Selesai" beserta catatan tindak lanjut perbaikan | Sesuai ekspektasi | Berhasil |
 | **Domain V: Administrator & Manajemen Operasional** | | | | | |
-| 42 | Menampilkan kartu ringkasan operasional | Buka halaman utama `/admin/dashboard` menggunakan akun penjaga kost | Kartu indikator okupansi kamar, total pemasukan, pengeluaran, dan keluhan tampil akurat | Sesuai ekspektasi | Berhasil |
+| 42 | Penampilan kartu ringkasan operasional | Buka halaman utama `/admin/dashboard` menggunakan akun penjaga kost | Kartu indikator okupansi kamar, total pemasukan, pengeluaran, dan keluhan tampil akurat | Sesuai ekspektasi | Berhasil |
 | 43 | Penambahan data unit kamar baru | Masukkan nomor kamar, lantai, kategori tipe, dan tarif pada formulir tambah kamar | Data kamar baru tersimpan di basis data dan langsung tampil pada katalog halaman depan | Sesuai ekspektasi | Berhasil |
 | 44 | Pembaruan tarif dan spesifikasi kamar | Ubah nominal harga sewa dan deskripsi inventaris pada salah satu unit kamar | Perubahan data berhasil disimpan dan informasi tarif di halaman katalog ikut diperbarui | Sesuai ekspektasi | Berhasil |
 | 45 | Pencegahan hapus kamar yang sedang dihuni | Tekan tombol hapus pada unit kamar yang masih memiliki penghuni aktif | Sistem menolak penghapusan data demi menjaga keutuhan relasi riwayat transaksi sewa | Sesuai ekspektasi | Berhasil |
@@ -1634,9 +1634,9 @@ Kelayakan seluruh modul aplikasi web Asri Boarding House diuji menggunakan pende
 | 47 | Konfirmasi aktivasi reservasi masuk | Klik tombol konfirmasi pada pesanan kamar yang telah melunasi uang muka dan verifikasi KTP | Status pemohon berubah menjadi penyewa aktif dan pemberitahuan aktivasi dikirim via WhatsApp Fonnte | Sesuai ekspektasi | Berhasil |
 | 48 | Pencatatan pelunasan tagihan secara tunai | Klik tombol konfirmasi pembayaran pada daftar tagihan penghuni yang membayar tunai | Status tagihan berubah menjadi lunas, kas masuk tercatat di pembukuan, dan nota digital diterbitkan | Sesuai ekspektasi | Berhasil |
 | 49 | Penonaktifan status hunian (*check-out*) | Klik tombol nonaktifkan pada data penghuni yang masa kontrak sewanya telah berakhir | Status akun penyewa berubah menjadi nonaktif dan riwayat sewanya tersimpan di arsip | Sesuai ekspektasi | Berhasil |
-| 50 | Pembaruan status kamar pasca-inspeksi | Ubah status unit kamar menjadi "Tersedia" setelah pemeriksaan kebersihan kamar selesai | Status kamar kembali menjadi kosong di katalog publik dan siap dipesan oleh calon penyewa baru | Sesuai ekspektasi | Berhasil |
+| 50 | Pembaruan status kamar pascainspeksi | Ubah status unit kamar menjadi "Tersedia" setelah pemeriksaan kebersihan kamar selesai | Status kamar kembali menjadi kosong di katalog publik dan siap dipesan oleh calon penyewa baru | Sesuai ekspektasi | Berhasil |
 | 51 | Pengelolaan tindak lanjut tiket keluhan | Buka tiket aduan masuk, periksa foto kerusakan, lalu ubah statusnya menjadi "Diproses" | Perubahan status tiket tersimpan dan dapat langsung dipantau oleh penghuni yang melapor | Sesuai ekspektasi | Berhasil |
-| 52 | Membalas pesan pengunjung pada *Guest Chat* | Pilih antrean obrolan tamu pada panel admin, ketik jawaban, lalu tekan tombol kirim | Balasan pesan terkirim secara langsung ke jendela obrolan pengunjung di halaman publik | Sesuai ekspektasi | Berhasil |
+| 52 | Pembalasan pesan pengunjung pada *Guest Chat* | Pilih antrean obrolan tamu pada panel admin, ketik jawaban, lalu tekan tombol kirim | Balasan pesan terkirim secara langsung ke jendela obrolan pengunjung di halaman publik | Sesuai ekspektasi | Berhasil |
 | 53 | Pencatatan pengeluaran operasional kost | Masukkan rincian biaya perawatan gedung dan nominal pengeluaran pada menu pengeluaran | Catatan kas keluar tersimpan dan otomatis memperbarui perhitungan laba bersih bulanan | Sesuai ekspektasi | Berhasil |
 | 54 | Ekspor laporan keuangan ke PDF dan Excel | Pilih rentang periode bulan laporan, lalu tekan tombol "Ekspor Excel" dan "Unduh PDF" | Dokumen rekapitulasi arus kas bulanan berhasil terunduh dalam format Excel maupun PDF dengan rapi | Sesuai ekspektasi | Berhasil |
 | **Domain VI: Otomasi Task Scheduler, Denda & API Eksternal** | | | | | |
@@ -1649,17 +1649,17 @@ Kelayakan seluruh modul aplikasi web Asri Boarding House diuji menggunakan pende
 
 <br>
 
-Rekapitulasi pada Tabel 4.1 memperlihatkan seluruh 60 skenario uji fungsional tuntas dijalankan sesuai rancangan. Tidak ditemukan satu pun galat transaksi. Validasi isian formulir, penguncian baris kamar berkaidah ACID, hingga pertukaran data dengan Midtrans, Fonnte, serta SMTP bekerja presisi di sisi *server*, yang selanjutnya dikonfirmasi langsung melalui pengujian lapangan bersama penjaga dan penghuni kost.
+Rekapitulasi pengujian pada Tabel 4.1 menunjukkan bahwa seluruh 60 skenario uji fungsional berjalan sesuai spesifikasi rancangan tanpa galat transaksi. Proses validasi formulir, penguncian baris kamar berprinsip ACID, hingga pertukaran data bersama layanan Midtrans, Fonnte, dan SMTP beroperasi secara presisi di sisi *server*. Hasil pengujian fungsional tersebut selanjutnya dievaluasi langsung melalui uji pemakaian lapangan bersama penjaga kost dan penghuni kost.
 
 <br>
 
 ## 4.5 Hasil Wawancara
-Kelayakan pakai aplikasi di lapangan diukur lewat pengujian penerimaan pengguna (*User Acceptance Testing*) bersama penjaga kost senior serta lima mahasiswa penghuni aktif Asri Boarding House. Pengujian ditempuh melalui pendampingan penggunaan langsung (*side-by-side usability testing*) yang dilanjutkan sesi wawancara semiterstruktur berekam suara sebagai bukti otentik. Fokus penjaringan masukannya mencakup keterbacaan katalog publik, alur pemesanan bertahap, kemudahan bayar via Midtrans, manfaat kuitansi PDF, hingga kecepatan tutup buku bulanan.
+Kelayakan operasional sistem di lapangan diukur melalui pengujian penerimaan pengguna (*User Acceptance Testing*) bersama penjaga kost senior dan lima mahasiswa penghuni aktif Asri Boarding House. Evaluasi dilaksanakan melalui pendampingan penggunaan langsung (*side-by-side usability testing*) yang dilanjutkan wawancara semiterstruktur berekam suara sebagai bukti autentik. Ruang lingkup evaluasi meninjau keterbacaan katalog publik, alur reservasi bertahap, kemudahan pembayaran Midtrans, manfaat kuitansi PDF, hingga kecepatan pembukuan kas bulanan.
 
 <br>
 
 1. Wawancara dengan Penjaga Kost  
-Pengujian pertama bersama Bapak Asep menelaah sejauh mana ruang kendali admin mampu meringankan administrasi kost sesudah 20 tahun bertumpu pada buku besar tulis tangan. Tanya jawab dilangsungkan tatap muka di meja pengelola disertai perekaman audio penuh.
+Pengujian pertama bersama Bapak Asep menelaah sejauh mana panel pengelola mampu meringankan beban administrasi harian setelah 20 tahun mengandalkan buku besar tulis tangan. Sesi tanya jawab dilaksanakan secara tatap muka di ruang kerja pengelola disertai perekaman audio penuh sebagai dokumentasi verifikasi.
 
 <br>
 
@@ -1685,17 +1685,17 @@ Pengujian pertama bersama Bapak Asep menelaah sejauh mana ruang kendali admin ma
 | 6 | Aturan Denda Flat 5% Kalender | Di sistem ini ada aturan denda: jika anak kost terlambat membayar sewa melewati tanggal 10 di bulan berjalan belum dikenakan denda (bebas denda), baru jika menyeberang ke bulan berikutnya dikenakan denda flat 5% satu kali (tidak berbunga harian). Menurut pengalaman 20 tahun Bapak, aturan ini adil dan tepat? | Aturan denda ini sangat tepat dan bijaksana Mas Rafif! Mahasiswa di sini kiriman uang dari orang tuanya kadang suka mundur beberapa hari, jadi kalau belum lewat bulan jangan langsung didenda. Tapi kalau sudah menyeberang bulan baru didenda flat 5% supaya tertib dan ada ketegasan. Denda flat sekali ini tidak memberatkan mahasiswa tapi mendidik mereka disiplin. |
 | 7 | Penguncian Kamar Pasca-Checkout: Karantina Fisik | Ketika ada anak kost yang selesai sewa atau checkout, status kamarnya di sistem tidak langsung berubah menjadi tersedia, melainkan tetap terkunci merah terisi sampai Bapak selesai memeriksa fisik kebersihan kamar baru diubah manual. Bagaimana pandangan Bapak tentang aturan ini? | Nah, ini hukumnya wajib Mas! Pengalaman saya 20 tahun, kalau kamar baru ditinggal keluar penghuni lama itu kasur, sprei, dan kamar mandinya harus dibersihkan dulu oleh petugas, lampu dan keran air dicek. Kalau kamar langsung otomatis jadi kosong di web padahal fisiknya masih kotor atau berantakan, nanti ada calon penyewa lain yang keburu pesan dan pas datang kamarnya belum siap, pengelola yang malu. Jadi kunci merah ini luar biasa penting mencegah komplain. |
 | 8 | Pencatatan Biaya & Rekap Laporan Keuangan: Menu Laporan | Jika ada pengeluaran rutin seperti pembelian token listrik, air PAM, atau biaya teknisi, bisa dicatat di menu Pengeluaran. Saat pemilik kost meminta laporan bulanan, cukup klik satu tombol ekspor PDF atau Excel, seluruh laba bersih sudah terhitung otomatis. Fitur ini membantu pekerjaan Bapak? | Sangat membantu sekali Mas. Dulu setiap akhir bulan saya butuh waktu 3 sampai 4 hari untuk mengumpulkan nota-nota bon di laci meja, rekap pengeluaran satu per satu pakai kalkulator, baru diserahkan ke pemilik. Sekarang dalam hitungan detik laporannya sudah jadi rapi, bisa langsung dicetak atau dikirim lewat WhatsApp ke pemilik kost. |
-| 9 | Portal Mandiri Anak Kost: Pembayaran BCA VA & Keluhan Berfoto | Anak kost memiliki portal mandiri di HP untuk membayar sewa via BCA Virtual Account (Midtrans) dan mengunduh kuitansi PDF sendiri. Selain itu, ada menu Keluhan di mana mereka bisa lapor kran bocor atau lampu mati disertai foto bukti fisik. Bagaimana respon Bapak? | Anak-anak mahasiswa zaman sekarang pasti senang sekali karena serba online dari HP tanpa perlu tarik tunai ke ATM. Terus fitur aduan keluhan berfoto ini sangat menolong kerjaan saya. Selama ini aduan anak kost sering disampaikan lisan pas papasan di lorong lalu saya lupa karena banyak kerjaan, atau lewat chat WA pribadi yang tertimbun. Dengan adanya foto kerusakan di sistem, saya bisa langsung teruskan fotonya ke tukang ledeng atau teknisi listrik agar cepat ditangani. |
+| 9 | Portal Mandiri Anak Kost: Pembayaran BCA VA & Keluhan Berfoto | Anak kost memiliki portal mandiri di HP untuk membayar sewa via BCA Virtual Account (Midtrans) dan mengunduh kuitansi PDF sendiri. Selain itu, ada menu Keluhan di mana mereka bisa lapor kran bocor atau lampu mati disertai foto bukti fisik. Bagaimana respons Bapak? | Anak-anak mahasiswa zaman sekarang pasti senang sekali karena serba online dari HP tanpa perlu tarik tunai ke ATM. Terus fitur aduan keluhan berfoto ini sangat menolong kerjaan saya. Selama ini aduan anak kost sering disampaikan lisan pas papasan di lorong lalu saya lupa karena banyak kerjaan, atau lewat chat WA pribadi yang tertimbun. Dengan adanya foto kerusakan di sistem, saya bisa langsung teruskan fotonya ke tukang ledeng atau teknisi listrik agar cepat ditangani. |
 | 10 | Refleksi 20 Tahun Manual vs Web & Penilaian Akhir | Pertanyaan terakhir Pak Asep, setelah mencoba langsung seluruh fitur: jika dibandingkan dengan pengalaman 20 tahun Bapak mengelola kos secara manual dengan buku besar, apakah sistem website ini membuat pekerjaan administrasi jauh lebih ringan dan bebas selisih uang kas? Berapa nilai kepuasan yang Bapak berikan dari skala 1 sampai 10? | Wah, kalau dibandingkan 20 tahun kemarin, perbedaannya seperti bumi dan langit Mas Rafif! Pakai website ini pekerjaan mengurus kost terasa jauh lebih enteng, hati jadi tenang karena tidak ada lagi selisih uang kas atau catatan nota yang tercecer. Semuanya transparan dan otomatis. Dari nilai 1 sampai 10, saya mantap memberikan nilai 9,5 atau bahkan 10! Sistem ini sangat siap dan sangat membantu operasional Asri Boarding House. |
 
 <br>
 
-Bapak Asep memberikan skor kepuasan 9,5 dari skala 10 seusai mencoba seluruh modul pengelola pada Tabel 4.2. Ukuran huruf yang tegas beserta mode gelap OLED Black Dark Mode membuat mata pengelola senior tidak cepat lelah, sedangkan rekapitulasi kas otomatisnya memangkas pekerjaan tutup buku dari tiga sampai empat hari menjadi hitungan detik tanpa selisih uang fisik. Beliau juga menilai aturan denda flat 5% lintas bulan mendidik kedisiplinan mahasiswa secara wajar, dilengkapi kunci karantina kamar pasca-checkout yang mencegah kamar kotor terpesan sebelum dibersihkan petugas.
+Evaluasi bersama Bapak Asep pada Tabel 4.2 mencatatkan skor kepuasan 9,5 dari skala 10 berkat keterbacaan tipografi tegas dan kenyamanan tema *OLED Black Dark Mode* bagi pengelola senior. Fitur rekapitulasi kas otomatis memangkas durasi penutupan buku bulanan dari tiga hingga empat hari menjadi hitungan detik tanpa selisih kas fisik. Selain itu, aturan denda *flat* 5% lintas bulan dinilai wajar mendisiplinkan mahasiswa, didukung status karantina kamar pasca-*checkout* yang mencegah pemesanan unit sebelum selesai dibersihkan.
 
 <br>
 
 2. Hasil Wawancara dengan Arjun  
-Pengalaman penghuni lama dalam menelusuri katalog unit dan membayar tagihan lewat aplikasi m-Banking digali melalui sesi uji mandiri bersama Arjun, mahasiswa UNDIP. Seluruh jalannya percobaan dan wawancara direkam secara audio.
+Pengalaman penghuni lama dalam menelusuri katalog unit kamar dan melunasi tagihan sewa melalui aplikasi *m-banking* digali lewat sesi pengujian mandiri bersama Arjun selaku mahasiswa UNDIP. Seluruh percobaan antarmuka dan diskusi tersebut direkam menggunakan perekam suara.
 
 <br>
 
@@ -1710,18 +1710,18 @@ Pengalaman penghuni lama dalam menelusuri katalog unit dan membayar tagihan lewa
 | 5 | Konfirmasi Otomatis Tanpa Resi | Setelah transfer di m-Banking selesai, status pembayaran seketika berubah lunas otomatis di sistem tanpa perlu mengirim foto bukti transfer ke pengelola. Bagaimana tanggapan Mas mengenai fitur ini? | Fitur ini yang paling bikin tenang sih. Hitungan detik setelah transfer berhasil, status di web langsung berubah hijau jadi Lunas. Nggak perlu repot kirim screenshot resi, nggak usah nungguin chat WA dibalas bapak kos, dan nggak waswas uangnya salah masuk. |
 | 6 | Penerbitan Kuitansi Digital A5 | Terkait kuitansi digital format A5 resmi berstempel lunas yang terbit otomatis, bagaimana kegunaannya buat Mas? | Format PDF A5-nya rapi dan kelihatan resmi, lengkap sama rincian transaksi dan cap stempelnya. Kuitansinya bisa langsung aku forward ke WhatsApp orang tua buat bukti laporan uang kos bulanan. Jauh lebih aman dibanding nota kertas yang gampang keselip atau rusak di dompet. |
 | 7 | Navigasi Dasbor Portal Mandiri Penghuni | Saat masuk ke portal mandiri penghuni, bagaimana kesan Mas terhadap tata letak menu dasbor dan tampilan informasi masa sewanya? | Tampilannya simpel dan langsung memperlihatkan kartu status masa sewa aktif sama jadwal tagihannya. Navigasinya jelas, tombol buat bayar tagihannya juga gampang banget ditemuin. |
-| 8 | Notifikasi Tagihan via WhatsApp | Sistem mengirimkan notifikasi rincian tagihan sewa ke nomor WhatsApp Anda setiap tanggal 1 awal bulan. Bagaimana respon Mas terhadap pesan otomatis tersebut? | Ngebantu banget buat jadi pengingat di awal bulan biar uang kiriman orang tua nggak kepakai buat kebutuhan lain duluan. Bahasanya juga sopan dan tertata, nggak terkesan nodong atau mendesak. |
+| 8 | Notifikasi Tagihan via WhatsApp | Sistem mengirimkan notifikasi rincian tagihan sewa ke nomor WhatsApp Anda setiap tanggal 1 awal bulan. Bagaimana respons Mas terhadap pesan otomatis tersebut? | Ngebantu banget buat jadi pengingat di awal bulan biar uang kiriman orang tua nggak kepakai buat kebutuhan lain duluan. Bahasanya juga sopan dan tertata, nggak terkesan nodong atau mendesak. |
 | 9 | Pelunasan Rutin Tagihan Bulanan | Ketika menyimulasikan pembayaran rutin tagihan bulanan langsung dari tombol bayar di portal, bagaimana alurnya dibanding kebiasaan bayar tunai ke pos penjaga? | Jauh lebih praktis. Nggak perlu repot nyari keberadaan penjaga kos buat ngasih uang tunai atau nunggu beliau di pos. Cukup buka portal dari kamar, klik bayar, dan kelar cuma dalam hitungan menit. |
 | 10 | Penilaian Keseluruhan & Masukan | Secara keseluruhan, bagaimana penilaian Mas terhadap sistem informasi Asri Boarding House ini? Berapa skor kepuasan Mas (skala 1-10) dan apa saran untuk pengembangannya? | Secara overall, sistem ini ngebantu banget rutinitas anak kos. Nilai dari aku 8,5 dari skala 10 karena alurnya dari cari kamar sampai bayar tagihan bulanan ringkas dan transparan banget. Masukan dariku, sistemnya sebaiknya ditambahin pesan pengingat otomatis di WhatsApp pas H-3 sebelum tanggal jatuh tempo tanggal 10, biar anak kos yang jadwal kuliahnya lagi padat nggak sampai kelewatan bayar. |
 
 <br>
 
-Penilaian Arjun pada Tabel 4.3 berhenti di angka 8,5 dari skala 10. Katalog bergaya Neo-Brutalism berpenanda ketersediaan hijau dinilai menghapus kerepotan survei keliling Tembalang, sementara pembayaran BCA Virtual Account Midtrans yang langsung menerbitkan kuitansi resmi ukuran A5 memudahkannya mengirim bukti bayar bulanan ke orang tua tanpa perlu memotret resi transfer. Sebagai masukan tambahan, ia mengusulkan pengiriman pengingat WhatsApp otomatis pada H-3 sebelum jatuh tempo tanggal 10 agar mahasiswa yang sedang padat jadwal kuliah tidak terlewat melunasi sewa.
+Hasil wawancara bersama Arjun pada Tabel 4.3 memperoleh skor kepuasan 8,5 dari skala 10 karena katalog bergaya *Neo-Brutalism* berpenanda status hijau meniadakan keharusan survei fisik keliling Tembalang. Pembayaran melalui BCA *Virtual Account* Midtrans yang menerbitkan kuitansi resmi format A5 turut memudahkannya mengirimkan bukti pelunasan bulanan kepada orang tua tanpa memotret resi transfer. Sebagai saran pengembangan, responden mengusulkan penambahan pengingat WhatsApp otomatis pada H-3 sebelum jatuh tempo tanggal 10 bagi mahasiswa berjadwal kuliah padat.
 
 <br>
 
 3. Hasil Wawancara dengan Farrel  
-Sudut pandang mahasiswa perantau luar daerah yang mengoperasikan sistem dari layar ponsel Android ditelusuri bersama Farrel, mahasiswa USM. Tanya jawab direkam penuh guna mencatat kenyamanan navigasi selulernya.
+Sudut pandang mahasiswa perantau luar daerah saat mengoperasikan sistem reservasi dari layar ponsel Android ditelusuri bersama Farrel selaku mahasiswa USM. Tanya jawab direkam menyeluruh guna mendokumentasikan kenyamanan navigasi peramban seluler.
 
 <br>
 
@@ -1733,21 +1733,21 @@ Sudut pandang mahasiswa perantau luar daerah yang mengoperasikan sistem dari lay
 | 2 | Formulir Pemesanan Bertahap | Saat mengisi formulir reservasi bertahap di layar ponsel, bagaimana alur pengisian datanya menurut Mas? | Formulirnya cukup simpel dan gampang diikutin. Tombol buat lanjut ke langkah berikutnya responsif di layar HP dan kolom isiannya juga nggak bikin pusing karena nggak terlalu padat. |
 | 3 | Transparansi Rincian Biaya | Bagaimana dengan ringkasan nominal sewa yang tertera sebelum lanjut ke pembayaran? | Nominalnya pasti dan jelas. Di layar langsung kelihatan total yang wajib dibayar, jadi nggak ada rasa waswas bakal muncul biaya tambahan mendadak yang nggak dibilang di awal. |
 | 4 | Prosedur Pembayaran Midtrans VA | Bagaimana pengalaman Mas saat masuk ke menu pembayaran Virtual Account di Midtrans? | Proses generate kode VA-nya cepat banget. Jendela pop-up pembayarannya juga pas di layar HP, tinggal salin nomornya ke aplikasi bank di ponsel dan langsung beres tanpa kendala. |
-| 5 | Konfirmasi Otomatis Tanpa Resi | Setelah transfer selesai, sistem langsung mencatat status lunas otomatis tanpa perlu kirim resi manual ke WhatsApp pengelola. Bagaimana respon Mas? | Ini sangat menghemat waktu sih. Kalau cara manual dulu kan sering nunggu lama balasan penjaga kos yang kadang lagi sibuk. Verifikasi otomatis begini bikin transaksi langsung beres seketika tanpa drama. |
+| 5 | Konfirmasi Otomatis Tanpa Resi | Setelah transfer selesai, sistem langsung mencatat status lunas otomatis tanpa perlu kirim resi manual ke WhatsApp pengelola. Bagaimana respons Mas? | Ini sangat menghemat waktu sih. Kalau cara manual dulu kan sering nunggu lama balasan penjaga kos yang kadang lagi sibuk. Verifikasi otomatis begini bikin transaksi langsung beres seketika tanpa drama. |
 | 6 | Penerbitan Kuitansi Digital A5 | Terkait bukti bayar kuitansi digital format A5 yang langsung terunduh di ponsel, bagaimana kegunaannya bagi mahasiswa perantau? | Praktis banget karena berkas PDF-nya langsung tersimpan di memori HP. Jauh lebih aman dibanding kuitansi kertas biasa yang rawan banget keselip atau rusak pas ditaruh di kos. |
 | 7 | Navigasi Dasbor Portal Penghuni | Saat menjelajahi portal penghuni melalui browser ponsel, bagaimana kenyamanan tata letak menunya menurut Mas? | Tampilannya lumayan clean. Cuma pas awal-awal login lewat browser HP, aku sempat butuh waktu sebentar buat nyari tombol riwayat pembayaran sama unduh kuitansi, soalnya layarnya harus digeser sedikit ke samping. |
-| 8 | Notifikasi Tagihan via WhatsApp | Bagaimana respon Mas saat menerima pesan WhatsApp pengingat tagihan sewa di awal bulan? | Pengingatnya berguna banget, berasa jadi alarm pengeluaran bulanan anak rantau. Rinciannya jelas dan udah langsung nyediain informasi portal pembayarannya. |
+| 8 | Notifikasi Tagihan via WhatsApp | Bagaimana respons Mas saat menerima pesan WhatsApp pengingat tagihan sewa di awal bulan? | Pengingatnya berguna banget, berasa jadi alarm pengeluaran bulanan anak rantau. Rinciannya jelas dan udah langsung nyediain informasi portal pembayarannya. |
 | 9 | Pelunasan Rutin Tagihan Bulanan | Ketika menyimulasikan pelunasan sewa bulanan langsung via portal tanpa perlu tarik tunai malam-malam, bagaimana tanggapan Mas? | Bikin gampang banget, nggak perlu lagi repot ngantre tarik uang tunai di mesin ATM malam-malam. Bayar sewa bulanan bisa langsung diberesin dari kamar. |
 | 10 | Penilaian Keseluruhan & Masukan | Secara keseluruhan, bagaimana penilaian Mas terhadap sistem website ini dan berapa skor kepuasan Mas (skala 1-10) serta apa saran perbaikannya? | Secara umum sistem ini ngebantu banget buat anak kos. Nilai dari aku 7,0 dari skala 10. Alurnya sebenarnya udah praktis, tapi aku kasih 7 karena aksesnya sekarang masih harus buka browser dulu di HP dan belum ada fitur kontrak sewa digital. Masukan dariku, coba ke depannya dibikin aplikasi mobile khusus Android sama ditambah fitur kontrak sewa digital di portal biar makin praktis. |
 
 <br>
 
-Skor kepuasan 7,0 dari skala 10 tercatat dari pengujian Farrel dalam Tabel 4.4. Kemudahan mengecek sudut kamar dari luar kota lewat ponsel Android serta pelunasan sewa mandiri dari kamar membebaskannya dari keharusan mengantre tarik tunai di mesin ATM pada malam hari. Meski alur transaksinya dinilai ringkas, responden berharap pengembangan berikutnya menghadirkan aplikasi *mobile* Android tersendiri berikut fitur kontrak sewa digital (*e-contract*) supaya penghuni tidak perlu lagi membuka peramban ponsel dan menggeser tabel riwayat ke samping.
+Penilaian Farrel dalam Tabel 4.4 menghasilkan skor kepuasan 7,0 dari skala 10 atas kemudahan memeriksa rincian kamar dari luar kota melalui ponsel Android. Fitur pelunasan mandiri dari dalam kamar juga membebaskan penghuni dari antrean penarikan uang tunai di mesin ATM pada malam hari. Meskipun alur transaksinya dinilai praktis, responden menyarankan pengembangan aplikasi *mobile* Android khusus beserta fitur kontrak sewa digital (*e-contract*) agar akses riwayat tagihan tidak lagi memerlukan peramban seluler.
 
 <br>
 
 4. Hasil Wawancara dengan Iman  
-Ketelitian pencatatan mutasi sewa digital dan kerapian arsip pembayaran bulanan diuji langsung pada layar laptop bersama Iman, mahasiswa tingkat akhir UDINUS. Bukti rekaman suara turut disimpan sepanjang sesi evaluasi.
+Ketelitian pencatatan mutasi pembayaran digital serta kerapian arsip tagihan bulanan diuji langsung pada layar laptop bersama Iman, mahasiswa tingkat akhir UDINUS. Rekaman suara disimpan sepanjang pengujian untuk memvalidasi tanggapan teknis responden.
 
 <br>
 
@@ -1759,7 +1759,7 @@ Ketelitian pencatatan mutasi sewa digital dan kerapian arsip pembayaran bulanan 
 | 2 | Formulir Pemesanan Bertahap | Saat mencoba formulir pemesanan 5 langkah di layar laptop, bagaimana alurnya menurut Mas? | Tampilan form di laptop rapi dan petunjuknya jelas. Cuma menurut saya alur 5 tahapannya agak kerasa kepanjangan pas klik tombol Lanjut-nya berkali-kali, walau validasi datanya memang rapi. |
 | 3 | Transparansi Rincian Biaya | Bagaimana evaluasi Mas terhadap rincian nominal sewa yang ditampilkan sistem sebelum pembayaran? | Transparan banget. Rincian tarif dasar sampai total biayanya kelihatan jelas dan nggak ada biaya tersembunyi. Buat anak kos, kejelasan kayak gini penting banget biar anggarannya pasti. |
 | 4 | Prosedur Pembayaran Midtrans VA | Bagaimana kemudahan transaksi melalui nomor BCA Virtual Account di Midtrans menurut Mas? | Cepat banget prosesnya. Begitu klik tombol bayar, nomor Virtual Account-nya langsung keluar dan tinggal disalin ke m-Banking tanpa nunggu lama. |
-| 5 | Konfirmasi Otomatis Tanpa Resi | Mengingat Mas Iman pernah mengalami masalah kuitansi hilang di kos lama, bagaimana respon Mas saat sistem mendeteksi pembayaran lunas otomatis tanpa perlu kirim resi ke pengelola? | Fitur ini yang paling saya suka. Dulu di kos lama saya sempat dituduh belum bayar sewa gara-gara bapak kos lupa nyatet di buku, padahal saya udah transfer. Karena sistemnya otomatis begini, semuanya langsung tercatat rapi di database dan nggak bakal ada celah buat salah paham. |
+| 5 | Konfirmasi Otomatis Tanpa Resi | Mengingat Mas Iman pernah mengalami masalah kuitansi hilang di kos lama, bagaimana respons Mas saat sistem mendeteksi pembayaran lunas otomatis tanpa perlu kirim resi ke pengelola? | Fitur ini yang paling saya suka. Dulu di kos lama saya sempat dituduh belum bayar sewa gara-gara bapak kos lupa nyatet di buku, padahal saya udah transfer. Karena sistemnya otomatis begini, semuanya langsung tercatat rapi di database dan nggak bakal ada celah buat salah paham. |
 | 6 | Penerbitan Kuitansi Digital A5 | Bagaimana penilaian Mas mengenai kuitansi digital format A5 resmi yang bisa diunduh dan disimpan secara digital? | Praktis banget. File PDF format A5-nya kelihatan resmi lengkap ada cap lunasnya, jadi bisa langsung saya simpan di Google Drive buat arsip pribadi. |
 | 7 | Navigasi Dasbor Portal Penghuni | Saat membuka portal penghuni di laptop, bagaimana kenyamanan tata letak menu dan riwayat pembayarannya? | Tampilannya enteng dan responsif pas dibuka di laptop. Tabel riwayat pembayaran sebelumnya juga tersusun urut per bulan, jadi gampang banget kalau mau ngecek mutasi sewa yang lama. |
 | 8 | Notifikasi Tagihan via WhatsApp | Bagaimana tanggapan Mas terhadap pengingat tagihan bulanan otomatis yang masuk via WhatsApp di awal bulan? | Pengingatnya tepat waktu dan rasanya nggak canggung dibanding kalau ditagih langsung secara tatap muka atau lisan sama pemilik kos. Pesan otomatis ini ngebantu banget biar bayarnya tetap tertib. |
@@ -1768,12 +1768,12 @@ Ketelitian pencatatan mutasi sewa digital dan kerapian arsip pembayaran bulanan 
 
 <br>
 
-Pengalaman pernah mengalami sengketa nota terselip di kost lama membuat Iman memberi nilai tinggi 9,0 dari skala 10 pada Tabel 4.5. Deteksi lunas otomatis ke basis data begitu transfer m-Banking selesai, ditambah kuitansi PDF format A5 berstempel resmi yang mudah disimpan ke Google Drive, menutup celah salah paham dengan pengelola kost. Dari sisi teknis, ia mengingatkan perlunya menjaga kestabilan *server hosting* setiap tanggal 1 awal bulan ketika seluruh penghuni mengakses portal tagihan secara bersamaan.
+Pengalaman pernah menghadapi sengketa kuitansi terselip di tempat indekos terdahulu mendorong Iman memberikan skor kepuasan 9,0 dari skala 10 sebagaimana tercantum pada Tabel 4.5. Verifikasi lunas otomatis ke basis data seusai transfer *m-banking* serta kuitansi PDF format A5 berstempel resmi yang mudah disimpan ke *Google Drive* menutup celah kesalahpahaman dengan pengelola. Dari aspek infrastruktur, responden menyarankan pemeliharaan kestabilan *server hosting* setiap tanggal 1 ketika seluruh penghuni mengakses portal tagihan secara bersamaan.
 
 <br>
 
 5. Hasil Wawancara dengan Ammar  
-Kenyamanan mahasiswa baru saat memesan kamar dan menyalin kode bayar lewat peramban Safari di iPhone diamati melalui pengujian bersama Ammar dari PKN STAN. Percakapan evaluasi direkam utuh guna menampung masukannya terkait alur notifikasi WhatsApp.
+Kenyamanan mahasiswa baru saat menavigasi alur pemesanan kamar dan menyalin kode pembayaran melalui peramban Safari pada iPhone diamati bersama Ammar dari PKN STAN. Percakapan evaluasi direkam lengkap guna menghimpun masukan tautan notifikasi WhatsApp.
 
 <br>
 
@@ -1788,18 +1788,18 @@ Kenyamanan mahasiswa baru saat memesan kamar dan menyalin kode bayar lewat peram
 | 5 | Konfirmasi Otomatis Tanpa Resi | Begitu transfer selesai dan status pesanan langsung berubah lunas tanpa konfirmasi manual ke penjaga kos, bagaimana tanggapan Mas? | Sangat praktis sih, status lunasnya langsung keluar seketika. Jadi nggak perlu repot-repot screenshot bukti transfer terus dikirim ke WhatsApp penjaga kos. |
 | 6 | Penerbitan Kuitansi Digital A5 | Terkait kuitansi digital format A5 yang terbit otomatis dan bisa diunduh di iPhone, bagaimana manfaatnya? | Tersimpan rapi di file dokumen HP dan bisa di-download kapan aja, jadi nggak perlu khawatir berkas kertasnya hilang atau keselip. |
 | 7 | Navigasi Dasbor Portal Penghuni | Bagaimana kenyamanan navigasi dasbor portal penghuni pada layar ponsel pintar Mas? | Layout-nya pas di layar HP. Ukuran teks sama tombol-tombol menunya juga enak dijangkau walau cuma pakai satu tangan. |
-| 8 | Notifikasi Tagihan via WhatsApp | Mengenai pesan pengingat tagihan bulanan otomatis via WhatsApp di awal bulan, bagaimana respon Mas? | Bahasanya sopan dan infonya jelas, ngebantu banget ngingetin jadwal bayar sebelum tanggal 10 biar uang saku bulanan nggak kepakai duluan. |
+| 8 | Notifikasi Tagihan via WhatsApp | Mengenai pesan pengingat tagihan bulanan otomatis via WhatsApp di awal bulan, bagaimana respons Mas? | Bahasanya sopan dan infonya jelas, ngebantu banget ngingetin jadwal bayar sebelum tanggal 10 biar uang saku bulanan nggak kepakai duluan. |
 | 9 | Pelunasan Rutin Tagihan Bulanan | Jika sewaktu-waktu Mas sedang libur semester dan berada di rumah orang tua di luar kota, bagaimana kepraktisan bayar sewa lewat portal ini? | Ngebantu banget, soalnya pas lagi di luar kota pun tetap bisa bayar sewa kos sendiri tanpa harus repot nitip uang tunai ke teman. |
 | 10 | Penilaian Keseluruhan & Masukan | Secara keseluruhan, bagaimana penilaian Mas terhadap sistem ini, berapa skor kepuasan Mas (skala 1-10) serta apa saran peningkatannya? | Sistem ini berguna banget buat anak kos, nilai dari aku 7,5 dari skala 10 karena secara fungsi udah jalan dengan baik. Saran dari aku, di pesan WhatsApp pengingat tagihan sebaiknya ditempel direct link, biar pas diklik bisa langsung lari ke halaman pembayaran di portal dan alurnya makin cepat. |
 
 <br>
 
-Tanggapan Ammar pada Tabel 4.6 menghasilkan nilai kepuasan 7,5 dari skala 10. Tampilan halaman web di Safari iPhone terasa pas dioperasikan satu tangan, pengisian kontak darurat wali menenangkan orang tua di daerah asal, dan portal tagihan memungkinkannya tetap melunasi sewa sendiri sewaktu pulang libur semester tanpa menitip uang tunai ke teman. Agar langkah pelunasan kian singkat, ia menyarankan penyisipan tautan langsung (*direct link*) di dalam pesan pengingat WhatsApp menuju halaman bayar portal.
+Ulasan Ammar pada Tabel 4.6 mencatatkan nilai kepuasan 7,5 dari skala 10 dengan apresiasi terhadap kenyamanan tata letak antarmuka web saat dioperasikan satu tangan di Safari iPhone. Penyediaan kolom kontak darurat wali turut memberikan ketenangan bagi orang tua di daerah asal, sedangkan portal daring memudahkannya melunasi sewa sewaktu libur semester di luar kota. Guna mempercepat alur transaksi, responden menyarankan penyematan tautan langsung (*direct link*) pada pesan pengingat WhatsApp menuju halaman pembayaran portal.
 
 <br>
 
 6. Hasil Wawancara dengan Sindhu  
-Sesi evaluasi terakhir bersama Sindhu, penghuni kost berstatus mahasiswa UI, menyoroti adaptasi pengguna baru saat pertama kali membuka dasbor portal hunian serta kecepatan verifikasi transaksi. Rekaman suara digunakan untuk mendokumentasikan seluruh tanggapan dan usulan perbaikannya.
+Sesi evaluasi terakhir bersama Sindhu, penghuni kost berstatus mahasiswa UI, menyoroti kemudahan adaptasi pengguna baru pada dasbor portal hunian serta kecepatan verifikasi pembayaran instan. Rekaman suara digunakan selama pengujian guna mendokumentasikan penilaian serta sarannya.
 
 <br>
 
@@ -1814,17 +1814,17 @@ Sesi evaluasi terakhir bersama Sindhu, penghuni kost berstatus mahasiswa UI, men
 | 5 | Konfirmasi Otomatis Tanpa Resi | Ketika pembayaran selesai dan status langsung berubah lunas secara real-time di sistem tanpa perlu kirim resi manual, bagaimana tanggapan Mas? | Puas banget sih. Pembayarannya langsung terverifikasi seketika tanpa jeda, jadi nggak bikin waswas atau ragu apakah transaksinya sudah tercatat atau belum. |
 | 6 | Penerbitan Kuitansi Digital A5 | Mengenai dokumen kuitansi digital format A5 resmi berstempel lunas yang terbit otomatis, bagaimana manfaatnya dibanding nota kertas? | Kuitansi digital berstempel ini jauh lebih rapi dan gampang disimpan di HP, beda sama kuitansi kertas biasa yang gampang keselip atau hilang. |
 | 7 | Navigasi Dasbor Portal Penghuni | Sebagai pengguna yang baru pertama kali masuk ke portal penghuni, bagaimana kemudahan navigasi dasbornya menurut Mas? | Tampilannya bersih dan cukup mudah dipahami. Cuma pas awal pakai, saya sempat butuh waktu beberapa menit buat membiasakan diri nyari menu kuitansi sama menu pelaporan keluhan fasilitas. |
-| 8 | Notifikasi Tagihan via WhatsApp | Bagaimana respon Mas terhadap pengingat tagihan sewa otomatis via WhatsApp yang masuk setiap awal bulan? | Pengingat lewat WhatsApp tiap awal bulan sangat ngebantu, jadi nggak bakal kelewat bayar sewa sebelum jatuh tempo. |
+| 8 | Notifikasi Tagihan via WhatsApp | Bagaimana respons Mas terhadap pengingat tagihan sewa otomatis via WhatsApp yang masuk setiap awal bulan? | Pengingat lewat WhatsApp tiap awal bulan sangat ngebantu, jadi nggak bakal kelewat bayar sewa sebelum jatuh tempo. |
 | 9 | Pelunasan Rutin Tagihan Bulanan | Ketika menyimulasikan pelunasan tagihan bulanan langsung dari tombol bayar di portal web, bagaimana kepraktisannya? | Nggak ribet lagi karena nggak perlu repot ketemu langsung sama bapak atau ibu kos cuma buat bayar bulanan. Semuanya bisa diberesin sendiri lewat web. |
 | 10 | Penilaian Keseluruhan & Masukan | Secara keseluruhan, bagaimana penilaian Mas terhadap sistem informasi Asri Boarding House ini? Berapa skor kepuasan Mas (skala 1-10) dan apa saran perbaikannya? | Sistem ini bikin pengelolaan kos terasa jauh lebih modern dan tertata. Nilai dari saya 8,0 dari skala 10. Masukan saya, mungkin bisa ditambah panduan visual singkat atau tur panduan pas pertama kali login, supaya pengguna baru langsung paham letak menu-menunya. |
 
 <br>
 
-Uji pakai bersama Sindhu pada Tabel 4.7 mencatatkan skor kepuasan 8,0 dari skala 10. Kesesuaian foto katalog dengan kondisi ruang asli serta ketiadaan biaya tambahan tersembunyi membantunya menyusun anggaran bulanan secara pasti, ditambah praktisnya pelunasan mandiri tanpa harus mencari penjaga kost. Mengingat pengguna baru sempat memerlukan beberapa menit untuk mengenali letak menu kuitansi dan menu keluhan, ia mengusulkan penambahan tur panduan visual singkat ketika penghuni masuk ke portal untuk pertama kalinya.
+Pengujian bersama Sindhu dalam Tabel 4.7 menghasilkan skor kepuasan 8,0 dari skala 10 berkat kesesuaian foto katalog dengan kondisi ruang asli serta keterbukaan komponen tarif sewa. Pelunasan tagihan secara mandiri melalui portal web juga dinilai praktis tanpa harus menemui penjaga kost secara langsung. Mengingat pengguna baru memerlukan waktu sejenak untuk mengenali posisi menu kuitansi dan menu keluhan, responden mengusulkan penambahan tur panduan visual singkat saat pertama kali masuk ke portal.
 
 <br>
 
-Rekapitulasi penilaian dari keenam narasumber menghasilkan skor kepuasan 9,5 pada penjaga kost dan rata-rata 8,0 pada kelima penghuni dari skala maksimal 10. Beban tutup buku bulanan di meja pengelola kini terpangkas menjadi hitungan detik tanpa selisih uang fisik. Di sisi mahasiswa penghuni, pemesanan kamar jarak jauh beserta pembayaran *Virtual Account* Midtrans yang langsung menerbitkan kuitansi PDF terbukti menggantikan cara lama yang rawan nota terselip, disertai sejumlah usulan pengembangan berupa pengingat WhatsApp H-3 bertautan bayar langsung, aplikasi *mobile* berfitur tur panduan awal, dan kontrak sewa digital.
+Secara akumulatif, evaluasi wawancara dari keenam narasumber menghasilkan skor kepuasan 9,5 pada penjaga kost dan rata-rata 8,0 pada kelima penghuni dari skala maksimal 10. Pekerjaan penutupan buku bulanan pengelola kini selesai dalam hitungan detik tanpa selisih kas fisik, sedangkan mahasiswa penghuni terbantu oleh kemudahan reservasi jarak jauh dan pembayaran *Virtual Account* Midtrans berkuitansi PDF resmi. Sejumlah masukan pengembangan turut dihimpun dari evaluasi ini, meliputi pengingat WhatsApp H-3 bertautan bayar langsung, aplikasi *mobile* berfitur tur panduan awal, serta kontrak sewa digital.
 
 <br>
 
@@ -1839,21 +1839,21 @@ Rekapitulasi penilaian dari keenam narasumber menghasilkan skor kepuasan 9,5 pad
 <br>
 
 ## 5.1 Kesimpulan
-Rancangan arsitektur sistem informasi manajemen kost Asri Boarding House disusun melalui pemodelan *use case diagram*, ERD, *activity diagram*, serta *flowchart* transaksi. Basis data MySQL berstruktur tiga peran pengguna menyatukan pendataan 32 unit kamar dan arus kas harian ke dalam satu pusat penyimpanan sehingga meniadakan pencatatan buku besar manual maupun benturan reservasi ganda. Seluruh hak akses terkunci sesuai wewenang.
+Arsitektur sistem informasi manajemen kost Asri Boarding House dirancang melalui *use case*, ERD, *activity diagram*, dan *flowchart*. Skema basis data MySQL menyatukan pengelolaan 32 unit kamar beserta pencatatan arus kas harian dalam satu pusat penyimpanan terpadu dengan pembagian hak akses tiga peran pengguna. Rancangan terpusat ini meniadakan pembukuan manual dan mencegah benturan reservasi ganda.
 
-Pembangunan aplikasi di atas kerangka kerja Laravel memadukan penguncian baris basis data (`lockForUpdate`) dengan gerbang pembayaran Midtrans Snap. Penerbitan tagihan sewa, perhitungan denda keterlambatan, hingga pengiriman pengingat via WhatsApp dan *email* berjalan mandiri lewat penjadwal tugas (*cron job*) di *server*. Pengujian 60 skenario *black box* membuktikan ketangguhan seluruh fitur tanpa kegagalan.
+Implementasi aplikasi web di atas kerangka kerja Laravel memadukan mekanisme penguncian baris basis data (`lockForUpdate`) dengan integrasi gerbang pembayaran Midtrans Snap. Penerbitan tagihan sewa bulanan, perhitungan denda keterlambatan, serta pengiriman notifikasi melalui WhatsApp dan *email* dieksekusi otomatis oleh penjadwal tugas (*cron job*) di *server*. Hasil pengujian melalui 60 skenario *black box* menunjukkan bahwa seluruh modul fungsional dan validasi transaksi berjalan stabil sesuai spesifikasi kebutuhan.
 
-Evaluasi lapangan menghasilkan skor kepuasan 9,5 dari 10 pada sisi penjaga kost. Rekapitulasi kas bulanan kini rampung seketika tanpa selisih uang fisik, sementara lima mahasiswa penghuni kost memberikan rata-rata nilai 8,0 dari 10 berkat praktisnya pemesanan jarak jauh, pembayaran *Virtual Account*, dan kuitansi PDF resmi. Operasional harian Asri Boarding House pun berjalan jauh lebih tertib.
+Evaluasi penerapan sistem di lapangan menghasilkan skor kepuasan 9,5 dari skala 10 pada penjaga kost karena rekapitulasi kas bulanan dapat diselesaikan dalam hitungan detik tanpa selisih uang fisik. Sementara itu, kelima mahasiswa penghuni kost memberikan rata-rata skor kepuasan 8,0 dari skala 10 atas kemudahan pemesanan kamar jarak jauh, kepraktisan pembayaran *Virtual Account*, dan kejelasan kuitansi PDF resmi. Capaian evaluasi tersebut membuktikan efektivitas sistem dalam menertibkan administrasi operasional harian Asri Boarding House.
 
 <br>
 
 ## 5.2 Saran
-Berdasarkan temuan pengujian dan masukan pengguna di lapangan, pengembangan sistem pada penelitian selanjutnya dapat diarahkan pada lima poin berikut:
-1. Integrasi perangkat IoT seperti kunci pintu pintar (*smart lock*) dan meteran listrik digital di tiap kamar layak diterapkan pada tahap pengembangan berikutnya.
-2. Arsitektur basis data dapat diperluas menjadi platform multi-cabang supaya pemilik mudah memantau inventaris kamar sekaligus arus kas ketika membuka lokasi indekos baru.
-3. Pesan WhatsApp perlu ditambah pengingat otomatis pada H-3 sebelum jatuh tempo yang menyertakan tautan bayar langsung (*direct link*) ke halaman tagihan penyewa.
-4. Penyediaan aplikasi *mobile* khusus Android serta iOS lengkap dengan tur panduan awal (*onboarding tour*) akan mempercepat adaptasi penghuni baru yang bertransaksi lewat ponsel.
-5. Portal hunian juga dapat dilengkapi fitur kontrak sewa digital (*e-contract*) serta *chatbot* penjawab otomatis 24 jam.
+Berdasarkan hasil pengujian fungsional dan evaluasi pengguna di lapangan, pengembangan sistem pada penelitian selanjutnya disarankan untuk:
+1. Mengintegrasikan sistem informasi dengan perangkat *Internet of Things* (IoT) berupa kunci pintu pintar (*smart lock*) dan meteran listrik digital pada setiap unit kamar.
+2. Memperluas arsitektur basis data menjadi platform multicabang guna mempermudah pemantauan inventaris kamar serta pembukuan kas apabila pemilik membuka cabang indekos baru.
+3. Menambahkan fitur pengingat otomatis pada H-3 sebelum tanggal jatuh tempo melalui pesan WhatsApp yang dilengkapi tautan pembayaran langsung (*direct link*) menuju halaman tagihan.
+4. Mengembangkan aplikasi *mobile* berbasis Android dan iOS yang disertai tur panduan visual (*onboarding tour*) guna mempercepat adaptasi penghuni baru pada perangkat seluler.
+5. Melengkapi portal layanan hunian dengan fitur kontrak sewa digital (*e-contract*) serta *chatbot* penjawab otomatis untuk melayani pertanyaan calon penyewa selama 24 jam.
 
 <br>
 
