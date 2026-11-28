@@ -32,7 +32,7 @@
 ### **I. INTRODUCTION**
 
 <p align="justify">
-  Every new academic year brings a wave of out-of-town students to the Tembalang university district in Semarang, yet word-of-mouth marketing still forces applicants to check room vacancies in person [1]. Across conventional student housing, manual occupancy logs frequently cause double bookings whenever two prospective tenants request a unit simultaneously [2]. Asri Boarding House on Jalan Maera Sari No. 1 experiences this exact bottleneck across its 32 VIP, Deluxe, and Standard rooms because the caretaker records leases in a handwritten ledger while answering inquiries through personal messaging apps.
+  Every new academic year brings a wave of out-of-town students to the Tembalang university district in Semarang, yet word-of-mouth marketing still forces applicants to check room vacancies in person [1]. Across conventional student housing, manual occupancy logs frequently cause double bookings whenever two prospective tenants request a unit simultaneously [2]. Asri Boarding House on Maera Sari Street No. 1 experiences this exact bottleneck across its 32 VIP, Deluxe, and Standard rooms because the caretaker records leases in a handwritten ledger while answering inquiries through personal messaging apps.
 </p>
 
 <p align="justify">
@@ -76,7 +76,7 @@
 #### **A. RESULT**
 
 <p align="justify">
-  Middleware guards segregate routing by user role: prospective tenants consult the caretaker via live chat and submit room reservations, active tenants pay monthly bills or file photo-attached maintenance complaints, and the caretaker controls room inventory alongside daily cash ledgers through the administrator account. Core lease and payment records reside in six Third Normal Form (3NF) MySQL InnoDB tables (Figure 2). Linking <em>users</em>, <em>kamar</em>, <em>reservasi</em>, <em>tagihan</em>, and <em>pembayaran</em> through <em>penyewa</em> preserves an immutable snapshot of the agreed monthly tariff, check-in date, lease expiry date, and emergency guardian phone number so subsequent room rate updates never alter running contracts. Eight supporting tables separately store maintenance complaints (<em>keluhan</em>), operational expenses (<em>pengeluaran</em>), dispatch logs (<em>log_notifikasi</em>), guest live chat (<em>guest_chat_threads</em> and <em>chat_messages</em>), tenant reviews (<em>customer_reviews</em>), house rules (<em>peraturan</em>), and FAQs (<em>faqs</em>).
+  Middleware guards segregate routing by user role: prospective tenants consult the caretaker via live chat and submit room reservations, active tenants pay monthly bills or file photo-attached maintenance complaints, and the caretaker controls room inventory alongside daily cash ledgers through the administrator account. Core lease and payment records reside in six Third Normal Form (3NF) MySQL InnoDB tables (Figure 2). Linking users, rooms, reservations, invoices, and payments through the tenant contract table preserves an immutable snapshot of the agreed monthly tariff, check-in date, lease expiry date, and emergency guardian phone number so subsequent room rate updates never alter running contracts. Eight supporting tables separately store maintenance complaints, operational expenses, dispatch logs, guest chat threads, chat messages, tenant reviews, house rules, and FAQs.
 </p>
 
 <div align="center">
@@ -86,7 +86,7 @@
 </div>
 
 <p align="justify">
-  When an applicant selects a vacant room and uploads a 16-digit National Identity Number (NIK) card (Figure 3), the reservation service wraps the submission inside an ACID database transaction. Calling <em>lockForUpdate()</em> on the target room row alongside date-overlap queries blocks simultaneous requests for the same unit. Once transfer completes, Midtrans posts an HTTP notification to the Laravel webhook controller, which verifies the SHA-512 signature via <em>hash_equals()</em> and validates the gross amount before marking the reservation paid (<em>dp</em> or <em>lunas</em>) to lock the unit and dispatch WhatsApp and SMTP email receipts. Account activation into an official tenant occurs only after the caretaker inspects the physical ID card upon arrival and hands over the room key. During active leases, <em>withoutOverlapping()</em> cron jobs issue invoices on the first day of each month (00:05 WIB) due on the 10th, sending penalty-free overdue reminders past that date before charging one idempotent 5% cross-month fine guarded by <em>nominal_denda == 0</em> under <em>lockForUpdate()</em>.
+  When an applicant selects a vacant room and uploads a 16-digit national identity card (Figure 3), the reservation service wraps the submission inside an ACID database transaction. Calling <em>lockForUpdate()</em> on the target room row alongside date-overlap queries blocks simultaneous requests for the same unit. Once transfer completes, Midtrans posts an HTTP notification to the Laravel webhook controller, which verifies the SHA-512 signature via <em>hash_equals()</em> and validates the gross amount before marking the reservation paid to lock the unit and dispatch WhatsApp and SMTP email receipts. Account activation into an official tenant occurs only after the caretaker inspects the physical ID card upon arrival and hands over the room key. During active leases, <em>withoutOverlapping()</em> cron jobs issue invoices on the first day of each month (00:05 UTC+7) due on the 10th, sending penalty-free overdue reminders past that date before charging one idempotent 5% cross-month fine guarded by a zero-fine check under <em>lockForUpdate()</em>.
 </p>
 
 <div align="center">
@@ -120,7 +120,7 @@
 </div>
 
 <p align="justify">
-  All 60 black-box test scenarios across the six functional modules passed without error. Room tier filters, 16-digit NIK validation, post-checkout room quarantine locks, automated A5 landscape PDF receipts, and financial ledger exports operated accurately throughout verification. In post-deployment field evaluations using recorded 10-point semi-structured interviews, the caretaker assigned a score of 9.5/10, whereas five active student tenants recorded a mean score of 8.0/10 with individual ratings spanning 7.0 to 9.0.
+  All 60 black-box test scenarios across the six functional modules passed without error. Room tier filters, 16-digit national ID validation, post-checkout room quarantine locks, automated A5 landscape PDF receipts, and financial ledger exports operated accurately throughout verification. In post-deployment field evaluations using recorded 10-point semi-structured interviews, the caretaker assigned a score of 9.5/10, whereas five active student tenants recorded a mean score of 8.0/10 with individual ratings spanning 7.0 to 9.0.
 </p>
 
 #### **B. DISCUSSION**
