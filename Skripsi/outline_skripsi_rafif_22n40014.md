@@ -4,20 +4,20 @@
 **NIM:** 22.N4.0014  
 **Program Studi / Konsentrasi:** Sistem Informasi / E-Commerce  
 **Fakultas / Universitas:** Fakultas Ilmu Komputer / Universitas Katolik Soegijapranata Semarang (2026)  
-**Dosen Pembimbing 1:** Ir. Andre Kurniawan Pamudji, S.Kom., M.Ling.  
-**Dosen Pembimbing 2:** Erdhi Widyarto Nugroho, S.T., M.T.  
+**Dosen Pembimbing 1:** Ir. Andre Kurniawan Pamudji, S.Kom., M.Ling. (NPP 058.1.1994.161)  
+**Dosen Pembimbing 2:** Erdhi Widyarto Nugroho, S.T., M.T. (NPP 058.1.2002.254)  
 
 ---
 
 ## RINGKASAN BAGIAN AWAL (PRA-BAB)
 Bagian pembuka sebelum Bab 1 memuat kelengkapan administratif dan intisari penelitian:
 1. **Halaman Sampul dan Judul:** Menampilkan judul penelitian, identitas penulis (`Rafif Arsya Pradiva, NIM 22.N4.0014`), serta nama institusi.
-2. **Halaman Pengesahan (10 April 2026):** Memuat tanda tangan persetujuan Dosen Pembimbing 1, Dosen Pembimbing 2, dan Ketua Program Studi Sistem Informasi (`Dr. Albertus Dwiyoga Widiantoro, S.Kom., M.Kom.`).
-3. **Halaman Pernyataan Keaslian dan Persetujuan Publikasi:** Berisi pernyataan bebas plagiasi di atas meterai serta penyerahan Hak Bebas Royalti Non-eksklusif kepada Unika Soegijapranata untuk keperluan repositori kampus.
-4. **Kata Pengantar:**
+2. **Halaman Pengesahan (14 Nov 2026):** Memuat tanda tangan persetujuan Dosen Pembimbing 1 (`NPP 058.1.1994.161`), Dosen Pembimbing 2 (`NPP 058.1.2002.254`), dan Ketua Program Studi Sistem Informasi (`Dr. Albertus Dwiyoga Widiantoro, S.Kom., M.Kom.`).
+3. **Halaman Pernyataan Keaslian dan Persetujuan Publikasi (14 Nov 2026):** Berisi pernyataan bebas plagiasi di atas meterai serta penyerahan Hak Bebas Royalti Non-eksklusif kepada Unika Soegijapranata untuk keperluan repositori kampus.
+4. **Kata Pengantar (14 Nov 2026):**
    - **Paragraf 1:** Penulis menyampaikan rasa syukur atas tuntasnya laporan skripsi sebagai syarat memperoleh gelar Sarjana Komputer.
-   - **Paragraf 2 dan Daftar Poin (1 sampai 8):** Rangkaian ucapan terima kasih ditujukan kepada Dekan Fakultas Ilmu Komputer, Kaprodi Sistem Informasi, kedua dosen pembimbing, jajaran dosen dan staf, orang tua beserta keluarga, rekan mahasiswa, serta seluruh pihak yang telah membantu jalannya penelitian.
-   - **Paragraf 3:** Penulis menutup pengantar dengan sikap terbuka terhadap kritik maupun saran demi penyempurnaan karya ilmiah ini.
+   - **Paragraf 2 dan Daftar Poin (1 sampai 8):** Penulis menyadari berbagai hambatan selama penyusunan skripsi dapat teratasi berkat bimbingan dan dukungan berbagai pihak, diikuti ucapan terima kasih kepada Dekan Fakultas Ilmu Komputer, Kaprodi Sistem Informasi, Dosen Pembimbing 1 dan 2, Bapak/Ibu dosen dan staf, kedua orang tua beserta keluarga, rekan mahasiswa, serta penjaga kost dan penghuni Asri Boarding House.
+   - **Paragraf 3:** Penulis menyadari keterbatasan dalam penyusunan skripsi, membuka diri terhadap kritik serta saran yang membangun, dan berharap skripsi ini memberi manfaat nyata bagi pengembangan ilmu pengetahuan serta para pembaca.
 5. **Abstrak / Abstract:**
    - **Paragraf 1 (Masalah dan Metode Solusi):** Pengelolaan 32 unit kamar di Asri Boarding House selama ini masih mengandalkan buku besar fisik dan pesan singkat manual. Cara lama tersebut kerap memicu benturan reservasi, keterlambatan penagihan sewa, hingga selisih kas akibat tutup buku yang memakan waktu berhari-hari. Sebagai jalan keluar, penelitian ini membangun aplikasi web dengan metode *Waterfall* berbasis Laravel dan MySQL (*pessimistic row-level locking*) yang dipadukan dengan gerbang pembayaran Midtrans Snap serta pengingat otomatis melalui WhatsApp dan surel.
    - **Paragraf 2 (Hasil Pengujian dan Evaluasi):** Pengujian 60 skenario *black box* membuktikan seluruh modul berjalan stabil tanpa kegagalan transaksi maupun validasi data. Evaluasi bersama pengelola indekos menunjukkan waktu tutup buku bulanan terpangkas dari beberapa hari menjadi instan dan bebas selisih kas. Sementara itu, wawancara bersama mahasiswa penghuni mengonfirmasi kepuasan tinggi atas kemudahan pemesanan kamar jarak jauh, pembayaran *Virtual Account*, serta kuitansi digital yang transparan.
@@ -43,15 +43,15 @@ Bab pertama menguraikan latar belakang masalah di lapangan, rumusan masalah, ser
 
 ### 1.2 Rumusan Masalah (1 Paragraf Pengantar dan 3 Poin)
 * **Paragraf Pengantar:** Tiga pertanyaan penelitian dirumuskan langsung dari permasalahan operasional yang telah dipetakan pada latar belakang.
-* **Poin 1 (Perancangan Arsitektur):** Bagaimana merancang arsitektur Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House sebagai solusi atas kendala pemesanan unit, pencatatan pembukuan manual, dan keterlambatan penagihan sewa?
-* **Poin 2 (Implementasi Teknis):** Bagaimana mengimplementasikan sistem tersebut menggunakan kerangka kerja Laravel yang dipadukan dengan gerbang pembayaran Midtrans, penjadwalan tagihan otomatis berkala, serta pengiriman notifikasi melalui WhatsApp dan *email*?
-* **Poin 3 (Evaluasi Efektivitas):** Bagaimana hasil penerapan dan efektivitas sistem berdasarkan evaluasi wawancara bersama penjaga kost serta penghuni kost pada operasional harian Asri Boarding House?
+* **Poin 1 (Perancangan Arsitektur):** Bagaimana merancang arsitektur Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House untuk mengatasi kendala benturan reservasi kamar, pencatatan buku besar manual, dan keterlambatan penagihan sewa?
+* **Poin 2 (Implementasi Teknis):** Bagaimana mengimplementasikan aplikasi web tersebut menggunakan kerangka kerja Laravel yang terintegrasi dengan gerbang pembayaran Midtrans, penjadwal tagihan otomatis berkala, serta layanan notifikasi WhatsApp dan *email*?
+* **Poin 3 (Evaluasi Efektivitas):** Bagaimana mengevaluasi efektivitas penerapan sistem dalam menunjang operasional harian Asri Boarding House melalui wawancara bersama penjaga kost dan penghuni kost?
 
 ### 1.3 Tujuan Penelitian (1 Paragraf Pengantar dan 3 Poin)
 * **Paragraf Pengantar:** Tujuan penelitian disusun selaras untuk menjawab ketiga butir rumusan masalah di atas.
-* **Poin 1 (Tujuan Perancangan):** Merancang arsitektur Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House sebagai solusi terpadu atas kendala pemesanan unit, pencatatan pembukuan manual, dan keterlambatan penagihan sewa.
-* **Poin 2 (Tujuan Implementasi):** Mengimplementasikan sistem tersebut menggunakan kerangka kerja Laravel yang dipadukan dengan gerbang pembayaran Midtrans, penjadwalan tagihan otomatis berkala, serta pengiriman notifikasi melalui WhatsApp dan *email*.
-* **Poin 3 (Tujuan Evaluasi):** Menganalisis hasil penerapan dan efektivitas sistem berdasarkan evaluasi wawancara bersama penjaga kost serta penghuni kost pada operasional harian Asri Boarding House.
+* **Poin 1 (Tujuan Perancangan):** Merancang arsitektur Sistem Informasi Manajemen Kost Terintegrasi *Payment Gateway* pada Asri Boarding House untuk mengatasi kendala benturan reservasi kamar, pencatatan buku besar manual, dan keterlambatan penagihan sewa.
+* **Poin 2 (Tujuan Implementasi):** Mengimplementasikan aplikasi web tersebut menggunakan kerangka kerja Laravel yang terintegrasi dengan gerbang pembayaran Midtrans, penjadwal tagihan otomatis berkala, serta layanan notifikasi WhatsApp dan *email*.
+* **Poin 3 (Tujuan Evaluasi):** Mengevaluasi efektivitas penerapan sistem dalam menunjang operasional harian Asri Boarding House melalui wawancara bersama penjaga kost dan penghuni kost.
 
 ---
 
@@ -141,7 +141,7 @@ Bab ketiga memaparkan lokasi penelitian, pendekatan metodologi, sumber dan cara 
 ### 3.5 Metode Pengembangan Sistem (3 Paragraf dan Gambar 3.1)
 * **Paragraf 1 (Penerapan Bertahap Metode *Waterfall*):** Pembangunan sistem informasi manajemen pada Asri Boarding House menerapkan metode *Waterfall*. Seluruh pengerjaan aplikasi dilakukan bertahap sesuai urutan kerja yang telah ditetapkan sejak awal penelitian, disertai pemeriksaan pada setiap akhir tahap agar tidak ada kebutuhan fungsional yang terlewat.
 * **Paragraf 2 (Alasan Pemilihan Metode *Waterfall*):** Metode *Waterfall* dipilih karena alur operasional indekos, mulai dari pemesanan kamar hingga penagihan bulanan, sudah terpetakan jelas melalui studi lapangan. Kepastian aturan bisnis ini membuat pembuatan kode program dan integrasi *payment gateway* berjalan lebih terarah.
-* **Paragraf 3 (Uraian Gambar 3.1 Tahapan Metode *Waterfall*):** Lima tahapan rekayasa sistem pada Gambar 3.1 dijalankan secara berurutan:
+* **Paragraf 3 (Uraian Gambar 3.1 Tahapan Metode SDLC *Waterfall*):** Enam tahapan rekayasa sistem pada Gambar 3.1 dijalankan secara berurutan:
   1. *Requirement gathering and analysis:* Menghimpun kebutuhan operasional indekos melalui wawancara mendalam.
   2. *Design:* Menyusun rancangan antarmuka visual, alur kerja sistem, dan skema basis data.
   3. *Implementation:* Menulis kode program menggunakan *framework* Laravel dan mengintegrasikan *payment gateway* Midtrans.
@@ -163,7 +163,6 @@ Bab ketiga memaparkan lokasi penelitian, pendekatan metodologi, sumber dan cara 
 Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengguna, implementasi 9 modul kode program inti, pengujian 60 skenario *black box*, serta evaluasi wawancara bersama 6 narasumber.
 
 ### 4.1 Perancangan Aplikasi
-* **Paragraf Pengantar Subbab 4.1:** Tahap perancangan menerjemahkan kebutuhan operasional Asri Boarding House ke dalam cetak biru teknis sebelum penulisan kode dimulai. Pemodelan ini meliputi *use case diagram*, *Entity Relationship Diagram* (ERD), *activity diagram*, dan *flowchart* sistem.
 
 #### 4.1.1 Use Case Diagram (2 Paragraf Pengantar, Gambar 4.1, dan 3 Poin Aktor)
 * **Paragraf 1:** Batasan hak akses dan cakupan fitur bagi setiap pengguna di dalam aplikasi web dipetakan melalui *use case diagram* pada Gambar 4.1.
@@ -178,7 +177,7 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
 * **Poin 1: Modul Pengelolaan Kamar, Pengguna, Reservasi, dan Pembayaran pada Gambar 4.2 (a) (2 Paragraf):**
   * *Paragraf 1 (Tabel Master dan Penempatan Hunian):* Pendataan hunian bertumpu pada relasi antara tabel `users` (akun pengelola dan penyewa), tabel `kamar` (data fisik 32 unit kamar, tarif, dan status), serta tabel penghubung `penyewa`. Melalui relasi satu-ke-banyak (1:N), tabel `penyewa` mengunci *snapshot* harga sewa riil, tanggal masuk, batas akhir kontrak, dan nomor darurat wali agar nilai kontrak tidak berubah saat tarif kamar diperbarui di masa depan.
   * *Paragraf 2 (Tabel Transaksi Keuangan):* Siklus keuangan dikelola oleh tabel `reservasi`, `tagihan`, dan `pembayaran`. Pengajuan sewa daring dicatat pada tabel `reservasi` dengan kode unik, diteruskan menjadi rincian uang muka atau sewa bulanan pada tabel `tagihan`, lalu sinyal *webhook* Midtrans otomatis mencatat nomor transaksi perbankan beserta waktu pelunasan ke tabel `pembayaran`.
-* **Poin 2: Modul Layanan Keluhan, Operasional Kost, Komunikasi, dan Informasi pada Gambar 4.2 (b) (2 Paragraf):**
+* **Poin 2: Modul Layanan, Keluhan, Operasional Kost, dan Informasi pada Gambar 4.2 (b) (2 Paragraf):**
   * *Paragraf 1 (Tabel Keluhan, Pengeluaran, dan Log Notifikasi):* Laporan kerusakan fasilitas beserta foto buktinya ditampung pada tabel `keluhan`, sedangkan biaya rutin seperti token listrik bersama, air, dan jasa teknisi dicatat pada tabel `pengeluaran` untuk menghitung kas bersih. Sementara itu, tabel `log_notifikasi` menyimpan rekam jejak pengiriman pengingat otomatis melalui WhatsApp Fonnte dan *email* SMTP.
   * *Paragraf 2 (Tabel Komunikasi Tamu dan Informasi Publik):* Konsultasi pengunjung tanpa akun dilayani oleh tabel `guest_chat_threads` yang berelasi satu-ke-banyak (1:N) dengan `chat_messages`. Untuk melengkapi informasi beranda publik, tabel `customer_reviews` menyimpan ulasan penghuni, sedangkan tabel `peraturan` dan `faqs` memuat tata tertib hunian serta daftar tanya-jawab umum.
 
@@ -201,37 +200,35 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
 ---
 
 ### 4.2 Implementasi Antarmuka Sistem
-* **Paragraf Pengantar Subbab 4.2:** Rancangan visual diterjemahkan menjadi halaman web fungsional bergaya *Neo-Brutalism* yang bercirikan garis tepi tegas, kontras warna tinggi, dan tata letak responsif. Pembahasan dibagi ke dalam empat kelompok sesuai hak akses: antarmuka umum, calon penyewa, admin, serta penyewa aktif.
 
 #### 4.2.1 Implementasi Umum (1 Paragraf Pengantar dan 11 Poin Antarmuka Publik)
 * **Paragraf Pengantar:** Mencakup 11 halaman publik yang dapat diakses pengunjung tanpa perlu *login*, meliputi profil indekos, katalog kamar, fasilitas, panduan pemesanan, autentikasi akun, hingga layanan obrolan tamu.
 * **Poin 1: Implementasi Antarmuka *Home Page* (Gambar 4.7, 2 Paragraf):**
   * *Paragraf 1:* Beranda utama menjadi titik temu pertama bagi pencari hunian di kawasan Tembalang. Tata letaknya dirancang responsif agar informasi tipe kamar, fasilitas unggulan, dan tarif sewa tetap terbaca jelas baik melalui komputer maupun ponsel pintar.
   * *Paragraf 2:* Tampilan Gambar 4.7 memuat bilah navigasi utama di bagian atas, spanduk pengenalan indekos beserta tombol pintasan pencarian kamar di sisi kiri, dan foto fisik gedung di sisi kanan. Pada sudut kanan bawah, tersedia tombol obrolan interaktif untuk menghubungi penjaga kost secara langsung.
-* **Poin 2: Implementasi Antarmuka Fasilitas Kost (Gambar 4.8, 3 Paragraf):**
-  * *Paragraf 1:* Halaman fasilitas kost menyajikan daftar sarana penunjang hunian yang dapat digunakan bersama oleh seluruh penghuni Asri Boarding House.
-  * *Paragraf 2:* Setiap item fasilitas dilengkapi penjelasan singkat mengenai fungsi dan aturan pemakaiannya di lingkungan indekos.
-  * *Paragraf 3:* Pada Gambar 4.8, sarana umum seperti dapur bersama, area parkir, jaringan *Wi-Fi*, dan kamera pengawas (CCTV) disusun dalam kartu *grid* yang menampilkan foto dokumentasi asli, judul berhuruf tebal, serta deskripsi peruntukannya.
+* **Poin 2: Implementasi Antarmuka Fasilitas Kost (Gambar 4.8, 2 Paragraf):**
+  * *Paragraf 1:* Halaman fasilitas merangkum sarana utama di dalam kamar maupun area bersama yang tersedia bagi penghuni Asri Boarding House untuk memberi gambaran awal kelayakan hunian sebelum menentukan pilihan kamar.
+  * *Paragraf 2:* Pada Gambar 4.8, daftar fasilitas dibagi ke dalam enam kartu *grid* bergaya *Neo-Brutalism* berbingkai hitam tebal dengan ikon kotak kuning, judul kapital, dan keterangan manfaatnya: *Air Conditioner* (AC), *Wi-Fi High Speed*, *Free* Listrik, Kamar Mandi Dalam, Kamar Mandi Luar (Bersama), dan Lemari Pakaian, disertai tombol mengambang obrolan tamu dan WhatsApp pengelola di pojok kanan bawah.
 * **Poin 3: Implementasi Antarmuka Tipe Kamar Kost (Gambar 4.9, 2 Paragraf):**
-  * *Paragraf 1:* Katalog tipe kamar memaparkan spesifikasi ruang, luas kamar, fasilitas kamar mandi dalam, serta harga sewa bulanan agar calon penghuni dapat menyesuaikan pilihan unit dengan anggaran mereka.
-  * *Paragraf 2:* Kartu katalog pada Gambar 4.9 menampilkan foto kamar, nominal tarif bulanan, lencana sisa unit kosong, daftar inventaris kamar (kasur, meja belajar, lemari, AC, dan *water heater*), serta tombol pemesanan yang mengarahkan pengunjung langsung ke pengajuan reservasi.
+  * *Paragraf 1:* Katalog unit kamar memfasilitasi calon penyewa meninjau ukuran ruang, kelengkapan fasilitas, dan tarif sewa bulanan melalui susunan kartu seragam yang mudah dibandingkan sebelum memesan.
+  * *Paragraf 2:* Bagian atas Gambar 4.9 menyediakan tombol *filter* tipe kamar (Semua Tipe, VIP, Deluxe, dan Standar) serta kolom pencarian nomor kamar. Di bawahnya tampil kartu katalog unit tipe Standar Lantai 1 seluas 12 m² (Kamar 105–107) lengkap dengan foto ruang, label fasilitas (*Wi-Fi High Speed*, *Free* Listrik, Kamar Mandi Luar), dan tarif Rp 750.000 per bulan. Kamar berlabel kuning "Tersedia" dilengkapi tombol hitam "Pesan Unit", sedangkan kamar berlabel hitam "Terisi" menyediakan tombol hijau "Tanya WA / Ketersediaan".
 * **Poin 4: Implementasi Antarmuka Galeri Kost (Gambar 4.10, 3 Paragraf):**
   * *Paragraf 1:* Halaman galeri menghimpun dokumentasi foto fisik bangunan, lorong kamar, area parkir, dan ruang komunal untuk memberikan gambaran nyata bagi calon penyewa dari luar kota.
   * *Paragraf 2:* Seluruh foto ditata dalam susunan kisi proporsional yang dapat diperbesar saat diklik.
   * *Paragraf 3:* Melalui Gambar 4.10, pengunjung dapat mengamati potret fasad gedung, lahan parkir, koridor lantai satu dan dua, hingga dapur bersama yang dilengkapi efek transisi halus saat kursor diarahkan ke gambar.
 * **Poin 5: Implementasi Antarmuka Alur Cara Reservasi (Gambar 4.11, 2 Paragraf):**
   * *Paragraf 1:* Halaman panduan ini menguraikan tahapan menyewa kamar secara daring dari awal hingga akhir agar pengunjung baru dapat menyiapkan dokumen identitas sebelum mengisi formulir pemesanan.
-  * *Paragraf 2:* Tampilan Gambar 4.11 memvisualisasikan lima langkah berurutan, yaitu registrasi akun, pemilihan unit kamar, pengisian kelengkapan profil, pembayaran uang muka melalui Midtrans, dan penerimaan bukti reservasi dengan penanda nomor urut berbingkai tebal.
+  * *Paragraf 2:* Tampilan Gambar 4.11 memvisualisasikan empat langkah pemesanan kamar, meliputi pemilihan dan pengecekan kamar, pengisian data diri, pembayaran instan via Midtrans, serta penerimaan nota digital dengan penanda nomor urut berbingkai tebal.
 * **Poin 6: Implementasi Antarmuka Testimoni Penyewa Kost (Gambar 4.12, 2 Paragraf):**
   * *Paragraf 1:* Bagian testimoni memuat ulasan dan penilaian langsung dari penghuni mengenai kebersihan, keamanan gedung, serta kesigapan pengelola sebagai bahan pertimbangan calon penyewa baru.
-  * *Paragraf 2:* Antarmuka pada Gambar 4.12 menyusun ulasan penghuni ke dalam deretan kartu geser (*carousel*) yang berisi kutipan pengalaman, foto profil, nama samaran, tipe kamar, dan lima ikon bintang kepuasan.
+  * *Paragraf 2:* Antarmuka pada Gambar 4.12 menyusun ulasan penghuni ke dalam deretan kartu geser (*carousel*) yang berisi kutipan pengalaman, foto profil, inisial nama penghuni, kategori kamar, dan lima ikon bintang kepuasan.
 * **Poin 7: Implementasi Antarmuka FAQ (Gambar 4.13, 3 Paragraf):**
   * *Paragraf 1:* Halaman *Frequently Asked Questions* (FAQ) merangkum pertanyaan yang paling sering diajukan terkait batas jam malam, aturan tamu menginap, ketentuan uang muka, dan prosedur perpanjangan sewa.
   * *Paragraf 2:* Penyediaan daftar tanya-jawab mandiri ini turut meringankan pekerjaan penjaga kost dalam menanggapi pertanyaan dasar yang berulang.
   * *Paragraf 3:* Sebagaimana terlihat pada Gambar 4.13, daftar pertanyaan dikemas dalam komponen panel lipat (*accordion*) yang dapat dibuka atau ditutup cukup dengan menekan ikon panah di ujung kanan baris.
 * **Poin 8: Implementasi Antarmuka Tentang Kami (Gambar 4.14, 2 Paragraf):**
-  * *Paragraf 1:* Halaman Tentang Kami memperkenalkan profil usaha, komitmen layanan, koordinat lokasi di kawasan Tembalang, serta saluran komunikasi resmi pengelola.
-  * *Paragraf 2:* Pada Gambar 4.14, kartu profil latar belakang Asri Boarding House disandingkan dengan peta interaktif *Google Maps*, dilengkapi informasi nomor telepon, alamat *email* resmi, dan jam layanan administrasi di bagian bawah.
+  * *Paragraf 1:* Halaman Tentang Kami memperkenalkan profil singkat Asri Boarding House sebagai hunian bagi mahasiswa dan pekerja muda di kawasan Semarang beserta arah layanan dan standar pengelolaannya.
+  * *Paragraf 2:* Bagian atas Gambar 4.14 memuat kartu pengenalan komitmen hunian yang nyaman, aman, dan didukung transaksi digital. Di bawah garis pemisah horizontal, tersusun dua kartu sejajar yaitu Visi Kami (target penyediaan hunian modern terintegrasi) dan Misi Kami (empat fokus operasional: kebersihan lingkungan, penyediaan fasilitas modern, administrasi reservasi *real-time*, serta suasana kekeluargaan antar-penghuni).
 * **Poin 9: Implementasi Antarmuka *Login User* (Gambar 4.15, 3 Paragraf):**
   * *Paragraf 1:* Halaman *login user* menjadi pintu autentikasi bagi calon penyewa maupun penghuni aktif dengan mencocokkan kredensial akun terhadap data terenkripsi di MySQL.
   * *Paragraf 2:* Pengguna yang lupa kata sandi dapat memanfaatkan tautan pemulihan akses yang terhubung ke surat elektronik terdaftar.
@@ -239,38 +236,35 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
 * **Poin 10: Implementasi Antarmuka *Register User* (Gambar 4.16, 2 Paragraf):**
   * *Paragraf 1:* Calon penyewa baru diwajibkan mendaftarkan akun melalui halaman *register user* dengan mengisi nama lengkap, nomor WhatsApp aktif, alamat *email*, dan kata sandi yang langsung divalidasi keunikannya oleh sistem.
   * *Paragraf 2:* Kartu formulir "Buat Akun Baru" pada Gambar 4.16 menampilkan kolom isian identitas beserta indikator peringatan format masukan dan tombol biru "Daftar Akun" yang mengarahkan pengguna ke tahap pelengkapan profil.
-* **Poin 11: Implementasi Antarmuka *Chat Real Time Guest* (Gambar 4.17, 3 Paragraf):**
+* **Poin 11: Implementasi Fitur *Chat Real Time Guest* (Gambar 4.17, 3 Paragraf):**
   * *Paragraf 1:* Fitur *chat real-time guest* memungkinkan pengunjung situs bertanya langsung kepada penjaga kost seputar sisa kamar atau janji survei lokasi tanpa harus memiliki akun terlebih dahulu.
   * *Paragraf 2:* Setiap pesan yang dikirim melalui jendela obrolan ini langsung diteruskan ke dasbor pengelola agar segera mendapat balasan.
   * *Paragraf 3:* Pada Gambar 4.17, *widget* percakapan tampil mengambang di pojok kanan bawah layar dengan kepala jendela kuning cerah, tombol *minimize*, ruang riwayat balasan beserta waktu kirim, serta kolom pengetikan pesan di bagian bawah.
 
 #### 4.2.2 Implementasi Calon Penyewa (1 Paragraf Pengantar dan 7 Poin Antarmuka & Integrasi)
-* **Paragraf Pengantar:** Menguraikan 7 antarmuka dan layanan integrasi yang diakses calon penyewa setelah registrasi akun, mulai dari pengisian identitas kependudukan, pemantauan dasbor reservasi, simulasi biaya, pembayaran 5 tahap, hingga integrasi Midtrans, WhatsApp Fonnte, dan *email* SMTP.
-* **Poin 1: Implementasi Antarmuka Lengkapi Profil (Gambar 4.18, 3 Paragraf):**
-  * *Paragraf 1:* Sebelum memilih dan mengunci kamar, calon penyewa wajib melengkapi NIK, nama serta nomor telepon kerabat darurat, asal kampus atau instansi, dan unggahan foto KTP asli demi keamanan lingkungan indekos.
-  * *Paragraf 2:* Berkas identitas tersebut disimpan di dalam direktori khusus yang hanya dapat dibuka oleh administrator saat proses verifikasi.
-  * *Paragraf 3:* Halaman pada Gambar 4.18 menampilkan kolom isian nomor KTP, kontak darurat keluarga, nomor penjamin, area unggah foto KTP lengkap dengan pratinjau gambar dan batas ukuran berkas, serta tombol hijau "Simpan Profil".
+* **Paragraf Pengantar:** Menguraikan 7 antarmuka dan layanan integrasi yang diakses calon penyewa setelah registrasi akun, mulai dari pengisian biodata kependudukan, pemantauan dasbor reservasi, simulasi biaya, pembayaran 5 tahap, hingga integrasi Midtrans, WhatsApp Fonnte, dan *email* SMTP.
+* **Poin 1: Implementasi Antarmuka Lengkapi Profil (Gambar 4.18, 2 Paragraf):**
+  * *Paragraf 1:* Sebelum melanjutkan transaksi atau membuka dasbor, calon penyewa wajib melengkapi data diri dasar berupa nomor WhatsApp aktif, NIK, dan kontak wali agar notifikasi tagihan terkirim lancar sekaligus menyediakan nomor darurat keluarga bagi pengelola.
+  * *Paragraf 2:* Formulir pada Gambar 4.18 diawali kotak pemberitahuan kuning pucat mengenai kewajiban mengisi nomor WhatsApp aktif, diikuti empat kolom isian (Nomor WhatsApp Aktif, NIK Calon Penyewa 16 digit, Nama Wali/Orang Tua, dan No HP Wali/Orang Tua) serta tombol kuning "Simpan & Lanjutkan".
 * **Poin 2: Implementasi Antarmuka *Dashboard* Reservasi (Gambar 4.19, 2 Paragraf):**
   * *Paragraf 1:* Halaman *dashboard* reservasi memudahkan calon penyewa memantau status pengajuan sewa, nomor tagihan uang muka, serta riwayat reservasi yang pernah dibuat.
   * *Paragraf 2:* Tampilan Gambar 4.19 menyajikan sapaan pengguna dan kartu ringkasan pesanan di bagian atas, bilah indikator tahapan proses reservasi di bagian tengah, serta tombol "Bayar Uang Muka" dan tautan unduh tanda terima di panel kanan.
-* **Poin 3: Implementasi Antarmuka Simulasi Biaya Kamar (Gambar 4.20, 3 Paragraf):**
-  * *Paragraf 1:* Kalkulator simulasi biaya kamar membantu calon penghuni menghitung akumulasi tarif sewa pokok, uang jaminan (*deposit*), dan potongan harga sewa jangka panjang secara transparan.
-  * *Paragraf 2:* Pengguna dapat mengganti opsi durasi sewa mulai dari bulanan, tiga bulanan, hingga tahunan untuk membandingkan total tagihan yang perlu disiapkan.
-  * *Paragraf 3:* Pada Gambar 4.20, kartu kalkulator di sisi kiri memuat menu *dropdown* durasi sewa dan fasilitas tambahan, sedangkan tabel di sisi kanan langsung memperbarui rincian biaya secara dinamis tanpa memuat ulang halaman, dilengkapi tombol biru "Lanjutkan Pemesanan".
+* **Poin 3: Implementasi Antarmuka Simulasi Biaya Kamar (Gambar 4.20, 2 Paragraf):**
+  * *Paragraf 1:* Fitur simulasi biaya membantu calon penyewa menghitung perkiraan anggaran tinggal secara terbuka sejak awal, meliputi besaran harga pokok, estimasi total sewa, serta nilai uang muka minimal langsung dari halaman detail kamar.
+  * *Paragraf 2:* Tata letak Gambar 4.20 terbagi menjadi dua kolom: sisi kiri menampilkan foto Kamar 105 beserta kartu spesifikasi fisik (tipe Standar, Lantai 1, luas 12 m²), sedangkan sisi kanan memuat panel "Simulasi & Reservasi" (pengaturan tipe sewa, durasi tinggal, tanggal masuk kost, dan opsi pembayaran) yang memperbarui kotak rincian harga pokok Rp 750.000/bulan, estimasi total, serta DP minimal 30% sebesar Rp 225.000, ditutup tombol kuning "Pesan Kamar Sekarang".
 * **Poin 4: Implementasi Antarmuka Pembayaran 5 Tahap Reservasi (Gambar 4.21, 2 Paragraf):**
   * *Paragraf 1:* Penyelesaian reservasi dibagi ke dalam lima tahap terstruktur (konfirmasi rincian sewa, pemilihan metode bayar, pemeriksaan tagihan, pelunasan via *payment gateway*, dan penerbitan nota tanda jadi) yang menjaga kamar tidak diambil pengguna lain selama masa tunggu pembayaran.
   * *Paragraf 2:* Antarmuka pada Gambar 4.21 memperlihatkan bilah langkah berlingkaran hijau di bagian atas, rincian spesifikasi kamar, nominal uang muka, hitung mundur batas waktu bayar, tombol pemicu transaksi digital, dan catatan pengingat di bagian bawah.
 * **Poin 5: Implementasi *Payment Gateway* Midtrans (Gambar 4.22, 3 Paragraf):**
-  * *Paragraf 1:* Pelunasan uang muka reservasi maupun sewa bulanan ditangani melalui integrasi Midtrans Snap yang mendukung saluran pembayaran non-tunai seperti *Virtual Account* perbankan, dompet digital, dan QRIS.
+  * *Paragraf 1:* Pelunasan uang muka reservasi maupun pembayaran penuh diproses melalui integrasi Midtrans Snap yang mendukung saluran pembayaran nontunai seperti *Virtual Account* perbankan, dompet digital (*e-wallet*), kode QRIS, hingga gerai ritel modern.
   * *Paragraf 2:* Begitu dana ditransfer, sinyal *webhook callback* dari *server* Midtrans langsung memperbarui status pesanan di basis data tanpa menunggu pemeriksaan mutasi manual oleh penjaga kost.
-  * *Paragraf 3:* Gambar 4.22 menampilkan jendela *pop-up* Midtrans Snap di tengah layar yang memuat total tagihan, batas waktu pelunasan, nomor *Virtual Account* beserta panduan langkah pembayaran, dan perlindungan validasi kriptografi.
+  * *Paragraf 3:* Gambar 4.22 menampilkan jendela *pop-up* Midtrans Snap di tengah layar yang memuat total tagihan, batas waktu pelunasan, serta daftar kanal transaksi (GoPay, QRIS, dan *Virtual Account* BCA, BNI, Mandiri) lengkap dengan panduan pembayaran yang diamankan melalui validasi kriptografi *server* Midtrans.
 * **Poin 6: Implementasi *WhatsApp Gateway* Fonnte (Gambar 4.23, 2 Paragraf):**
-  * *Paragraf 1:* Sesaat setelah uang muka dinyatakan lunas oleh Midtrans, sistem mengirim pesan otomatis ke nomor ponsel pemohon melalui API Fonnte yang berisi nomor referensi, tipe dan nomor kamar, nominal setoran, serta tanggal *check-in*.
-  * *Paragraf 2:* Tangkapan layar pada Gambar 4.23 menunjukkan pesan WhatsApp resmi Asri Boarding House yang memuat ucapan konfirmasi, rincian kamar yang dikunci, status lunas, dan tautan unduh nota digital sebagai bukti sah saat mengambil kunci.
-* **Poin 7: Implementasi *Email Gateway* SMTP (Gambar 4.24, 3 Paragraf):**
-  * *Paragraf 1:* Aplikasi juga mengirimkan bukti pembayaran resmi dan ketentuan sewa ke alamat surel calon penyewa melalui protokol SMTP sebagai arsip administrasi formal yang mudah disimpan atau dicetak ulang.
-  * *Paragraf 2:* Pesan dikirim menggunakan templat HTML beridentitas resmi Asri Boarding House beserta lampiran kuitansi digital.
-  * *Paragraf 3:* Pada Gambar 4.24, surat elektronik bertajuk "Bukti Pembayaran Reservasi Kamar Kost" menyajikan tabel rincian transaksi, jadwal *check-in*, ringkasan tata tertib penghuni, serta lampiran berkas nota PDF.
+  * *Paragraf 1:* Setelah pengelola mengaktifkan status hunian penyewa baru, sistem langsung mengirimkan pesan pemberitahuan ke nomor WhatsApp penghuni melalui integrasi API Fonnte agar penyewa segera mengetahui akses kamarnya telah aktif.
+  * *Paragraf 2:* Tangkapan layar pada Gambar 4.23 menampilkan pesan otomatis Fonnte bertajuk "Selamat Datang Penyewa Baru" yang menyapa nama penghuni (Nur Haliza), mengonfirmasi bahwa unit Kamar 101 telah resmi aktif, serta mengarahkan penghuni memanfaatkan portal penyewa selama masa tinggal.
+* **Poin 7: Implementasi *Email Gateway* SMTP (Gambar 4.24, 2 Paragraf):**
+  * *Paragraf 1:* Selain pesan WhatsApp, aplikasi mengirimkan pemberitahuan aktivasi resmi berformat HTML ke alamat *email* penghuni melalui protokol SMTP sebagai arsip digital permanen yang merangkum informasi dasar hunian dan akses cepat ke portal penyewa.
+  * *Paragraf 2:* Pada Gambar 4.24, *email* resmi dari Asri Boarding House bertajuk kuning "Selamat Datang Penyewa Baru!" memuat sapaan personal (Halo, Tyas), kotak rincian Nomor Kamar (No. 104), Harga Sewa (Rp 950.000/bulan), lencana hijau berstatus "Aktif", serta tombol kuning "Buka Portal Penyewa".
 
 #### 4.2.3 Implementasi Admin (1 Paragraf Pengantar dan 11 Poin Antarmuka Pengelola)
 * **Paragraf Pengantar:** Merangkum 11 antarmuka kendali operasional khusus penjaga kost untuk mengawasi keterisian 32 unit kamar, memverifikasi reservasi masuk, mengelola tagihan sewa bulanan, mencatat pengeluaran kas, mengekspor laporan keuangan, hingga menangani keluhan fasilitas dan obrolan pengunjung.
@@ -339,12 +333,11 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
 * **Poin 7: Implementasi Nota PDF (Gambar 4.42, 3 Paragraf):**
   * *Paragraf 1:* Setiap pembayaran uang muka maupun tagihan sewa bulanan yang terverifikasi lunas otomatis menerbitkan tanda terima resmi berupa nota PDF yang mencantumkan nomor faktur, identitas penyewa, nomor kamar, rincian nominal, dan cap lunas digital.
   * *Paragraf 2:* Ukuran dan tata letak dokumen diatur proporsional agar siap dicetak kapan saja tanpa ada bagian teks yang terpotong.
-  * *Paragraf 3:* Kuitansi digital pada Gambar 4.42 menampilkan kepala surat resmi Asri Boarding House Tembalang, nomor referensi nota, tanggal pelunasan, nomor unit kamar, nama penyewa yang disamarkan sebagian, nilai transaksi Rp1.700.000 berstempel "LUNAS", serta keterangan verifikasi otomatis di kaki dokumen.
+  * *Paragraf 3:* Kuitansi digital pada Gambar 4.42 menampilkan kepala surat resmi Asri Boarding House Tembalang, nomor referensi nota, tanggal pelunasan, nomor unit kamar (Kamar 105, tipe Standar, periode October 2026), nama penyewa yang disamarkan sebagian, nilai transaksi Rp 750.000 berstempel "LUNAS", serta keterangan verifikasi otomatis di kaki dokumen.
 
 ---
 
 ### 4.3 Implementasi Kode Program
-* **Paragraf Pengantar Subbab 4.3:** Rancangan arsitektur dan aturan bisnis diterjemahkan ke dalam kode PHP pada *framework* Laravel 11 dengan memisahkan logika layanan (*Service Layer*). Pembahasan dibagi menjadi empat sub-bab tematik: autentikasi dan hak akses, pemesanan kamar, *payment gateway*, serta penjadwalan dan notifikasi.
 
 #### 4.3.1 Implementasi Autentikasi dan Hak Akses (1 Paragraf Pengantar dan 2 Poin)
 * **Paragraf Pengantar:** Modul autentikasi mengatur keamanan sesi masuk dan mengarahkan setiap pengguna (calon penyewa, penjaga kost, penyewa aktif) ke portal kerjanya masing-masing guna mencegah pelanggaran hak akses pada rute privat.
@@ -401,7 +394,7 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
   5. **Domain V: Administrator & Manajemen Operasional (Skenario 42 sampai 54):**
      - Menguji kartu ringkasan operasional di dasbor admin, penambahan unit kamar baru, pembaruan tarif dan spesifikasi kamar, pencegahan hapus kamar yang sedang dihuni, pengelolaan master fasilitas kost, konfirmasi aktivasi reservasi masuk, pencatatan pelunasan tagihan secara tunai, penonaktifan status hunian (*check-out*), pembaruan status kamar pasca-inspeksi kebersihan menjadi "Tersedia", tindak lanjut tiket keluhan ("Diproses"), membalas pesan *Guest Chat*, pencatatan pengeluaran operasional kost, serta ekspor laporan keuangan ke PDF dan Excel. Seluruh 13 skenario **Berhasil**.
   6. **Domain VI: Otomasi *Task Scheduler*, Denda & API Eksternal (Skenario 55 sampai 60):**
-     - Menguji penerbitan tagihan sewa otomatis setiap tanggal 1 (`tagihan:generate-bulanan`), pencegahan duplikasi tagihan pada periode bulan yang sama, pemeriksaan masa tenggang setelah tanggal 10 dan penerapan denda *flat* 5% satu kali saat melintasi pergantian bulan, pengujian sifat idempoten perhitungan denda saat dijalankan berulang di hari yang sama, pengiriman pengingat tagihan via API WhatsApp Fonnte, serta pengiriman dokumen tagihan via *Email* SMTP melalui antrean *server*. Seluruh 6 skenario **Berhasil**.
+     - Menguji penerbitan tagihan sewa otomatis setiap tanggal 1 (`tagihan:generate-bulanan`), pencegahan duplikasi tagihan pada periode bulan yang sama, penerapan masa tenggang dan denda keterlambatan lintas bulan melalui perintah konsol `tagihan:proses-keterlambatan` (tagihan yang melewati tanggal 10 di bulan berjalan ditandai masuk masa tenggang tanpa tambahan denda, sedangkan tagihan yang menyeberang ke bulan berikutnya otomatis dikenakan denda *flat* 5% satu kali), pengujian sifat idempoten perhitungan denda saat dijalankan berulang di hari yang sama, pengiriman pengingat tagihan via API WhatsApp Fonnte, serta pengiriman dokumen tagihan via *Email* SMTP melalui antrean *server*. Seluruh 6 skenario **Berhasil**.
 * **Paragraf Penutup Subbab 4.4:** Hasil pengujian pada Tabel 4.1 membuktikan bahwa seluruh 60 skenario fungsional berjalan 100% sesuai spesifikasi kebutuhan tanpa kendala teknis, baik pada validasi formulir, penguncian transaksi kamar berprinsip ACID, maupun pertukaran data dengan Midtrans, Fonnte, dan SMTP.
 
 ---
@@ -431,8 +424,8 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
 
 * **Poin 3: Hasil Wawancara dengan Farrel, Mahasiswa USM (Paragraf Pengantar, Tabel 4.4, dan Paragraf Analisis):**
   * *Paragraf Pengantar:* Menyoroti pengalaman mahasiswa perantau luar kota yang berkuliah di USM saat mengakses sistem reservasi dan portal hunian melalui ponsel Android.
-  * *Tabel 4.4 (10 Aspek Pengujian Farrel):* Responden mengapresiasi katalog daring yang memudahkan perantau mengecek sudut kamar dan tarif tanpa harus datang ke Semarang; formulir bertahap tampil responsif di layar ponsel; nominal tagihan jelas di awal; pembuatan kode *Virtual Account* cepat dan mudah disalin ke aplikasi bank ponsel; verifikasi lunas otomatis menghemat waktu tanpa menunggu balasan penjaga kost; berkas kuitansi PDF A5 langsung tersimpan aman di memori ponsel; penghuni tidak perlu lagi mengantre tarik uang tunai di ATM pada malam hari; namun responden memberi catatan bahwa layar peramban ponsel perlu digeser sedikit saat mencari tombol riwayat bayar serta belum adanya fitur kontrak sewa digital; sehingga memberikan **skor 7,0 dari 10** dengan saran menghadirkan **aplikasi *mobile* khusus Android dan fitur kontrak sewa digital (*e-contract*)**.
-  * *Paragraf Analisis Tabel 4.4:* Merangkum skor **7,0 dari 10** dari Farrel atas kemudahan akses Android bagi perantau luar kota, praktisnya pelunasan tanpa antre ATM malam hari, serta masukan pengembangan aplikasi *mobile* dan fitur kontrak sewa digital (*e-contract*).
+  * *Tabel 4.4 (10 Aspek Pengujian Farrel):* Responden mengapresiasi katalog daring yang memudahkan perantau mengecek sudut kamar dan tarif tanpa harus datang ke Semarang; formulir bertahap tampil responsif di layar ponsel; nominal tagihan jelas di awal; pembuatan kode BCA *Virtual Account* cepat, namun karena sehari-hari tidak menggunakan rekening BCA dan lebih sering memakai *e-wallet*, responden harus melakukan transfer antar-bank; verifikasi lunas otomatis menghemat waktu tanpa menunggu balasan penjaga kost; berkas kuitansi PDF A5 langsung tersimpan aman di memori ponsel; saat awal *login* layar perlu digeser sedikit ke samping untuk mencari tombol riwayat pembayaran dan unduh kuitansi; pengingat WhatsApp awal bulan berfungsi layaknya alarm pengeluaran bulanan; penghuni tidak perlu lagi mengantre tarik uang tunai di ATM pada malam hari; serta memberikan **skor 7,0 dari 10** karena metode pembayaran saat ini masih berfokus pada transfer *Virtual Account* bank, disertai masukan untuk **mengaktifkan opsi pembayaran QRIS atau dompet digital (*e-wallet* seperti GoPay)** agar mahasiswa yang tidak memiliki rekening BCA dapat membayar lebih leluasa.
+  * *Paragraf Analisis Tabel 4.4:* Merangkum skor **7,0 dari 10** dari Farrel atas kemudahan memeriksa rincian kamar dari luar kota melalui ponsel Android, praktisnya pelunasan tanpa antre ATM malam hari, serta saran pengaktifan metode pembayaran QRIS atau dompet digital seperti GoPay bagi mahasiswa non-rekening BCA.
 
 * **Poin 4: Hasil Wawancara dengan Iman, Mahasiswa UDINUS (Paragraf Pengantar, Tabel 4.5, dan Paragraf Analisis):**
   * *Paragraf Pengantar:* Membedah keandalan pencatatan pembayaran digital pada portal penghuni dan transparansi riwayat mutasi bulanan melalui pengujian di layar laptop bersama mahasiswa tingkat akhir UDINUS.
@@ -446,11 +439,11 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
 
 * **Poin 6: Hasil Wawancara dengan Sindhu, Mahasiswa UI (Paragraf Pengantar, Tabel 4.7, dan Paragraf Analisis):**
   * *Paragraf Pengantar:* Menguji kenyamanan navigasi dasbor portal hunian dan kecepatan verifikasi pembayaran instan bersama penghuni kost berstatus mahasiswa UI.
-  * *Tabel 4.7 (10 Aspek Pengujian Sindhu):* Responden menilai foto katalog kamar sesuai dengan kondisi fisik di lapangan; deteksi otomatis nomor telepon dan NIK mencegah salah ketik; rincian tarif terbuka untuk mengatur bujet bulanan; pembayaran BCA *Virtual Account* praktis disalin dan dilunasi lewat *m-Banking*; verifikasi lunas *real-time* tanpa jeda menghilangkan rasa waswas; kuitansi digital A5 berstempel jauh lebih rapi dibanding nota kertas; pelunasan mandiri via web menghapus rasa canggung bertemu langsung pemilik kost; namun responden sempat membutuhkan beberapa menit saat pertama kali *login* untuk mengenali letak menu kuitansi dan pelaporan keluhan; sehingga memberikan **skor 8,0 dari 10** dengan saran penambahan **panduan visual singkat atau tur panduan (*onboarding tour*)** bagi pengguna baru.
-  * *Paragraf Analisis Tabel 4.7:* Merangkum skor **8,0 dari 10** dari Sindhu atas kesesuaian visual katalog dengan kondisi asli kamar, keterbukaan rincian biaya, hilangnya rasa canggung saat membayar sewa, serta saran penambahan tur panduan visual singkat saat pertama kali masuk ke portal.
+  * *Tabel 4.7 (10 Aspek Pengujian Sindhu):* Responden menilai foto katalog kamar sesuai dengan kondisi fisik di lapangan; deteksi otomatis nomor telepon dan NIK mencegah salah ketik; rincian tarif terbuka untuk mengatur bujet bulanan; pembayaran BCA *Virtual Account* praktis tanpa pusing mencari uang tunai pas, disertai saran penambahan opsi **QRIS atau *e-wallet*** ke depannya agar lebih fleksibel bagi mahasiswa yang tidak memakai rekening BCA; verifikasi lunas *real-time* tanpa jeda menghilangkan rasa waswas; kuitansi digital A5 berstempel jauh lebih rapi dibanding nota kertas; pelunasan mandiri via web menghapus keharusan bertemu langsung pemilik kost; namun responden sempat membutuhkan beberapa menit saat pertama kali *login* untuk mengenali letak menu kuitansi dan pelaporan keluhan; sehingga memberikan **skor 8,0 dari 10** dengan saran penambahan **panduan visual singkat atau tur panduan (*onboarding tour*)** bagi pengguna baru.
+  * *Paragraf Analisis Tabel 4.7:* Merangkum skor **8,0 dari 10** dari Sindhu atas kesesuaian visual katalog dengan kondisi asli kamar, keterbukaan rincian biaya, kepraktisan pelunasan mandiri via portal web, serta saran penambahan tur panduan visual singkat saat pertama kali masuk ke portal.
 
-* **Paragraf Penutup / Sintesis Subbab 4.5:**  
-  Secara keseluruhan, evaluasi wawancara pada skala 10 mencatat **skor kepuasan 9,5 dari penjaga kost** dan **rata-rata 8,0 dari lima mahasiswa penghuni** (`(8,5 + 7,0 + 9,0 + 7,5 + 8,0) / 5 = 8,0`). Pekerjaan tutup buku bulanan pengelola kini selesai dalam hitungan detik tanpa selisih kas fisik, sementara penghuni dapat memesan kamar jarak jauh dan melunasi sewa via *Virtual Account* Midtrans yang terverifikasi otomatis lengkap dengan kuitansi PDF resmi. Masukan responden terkait penambahan pengingat H-3 disertai tautan bayar langsung di WhatsApp, aplikasi *mobile* dengan panduan singkat pengguna baru, serta fitur kontrak sewa digital turut dicatat sebagai bahan pengembangan selanjutnya.
+* **Paragraf Penutup / Kesimpulan Wawancara Subbab 4.5:**  
+  Diawali label **Kesimpulan Wawancara:** yang merangkum bahwa secara akumulatif evaluasi wawancara pada skala 10 mencatat **skor kepuasan 9,5 dari penjaga kost** dan **rata-rata 8,0 dari lima mahasiswa penghuni** (`(8,5 + 7,0 + 9,0 + 7,5 + 8,0) / 5 = 8,0`). Pekerjaan tutup buku bulanan pengelola kini selesai dalam hitungan detik tanpa selisih kas fisik, sementara penghuni dapat memesan kamar jarak jauh dan melunasi sewa via *Virtual Account* Midtrans yang terverifikasi otomatis lengkap dengan kuitansi PDF resmi. Masukan responden terkait penambahan pengingat H-3 disertai tautan bayar langsung di WhatsApp, aplikasi *mobile* berfitur tur panduan awal, serta fitur kontrak sewa digital turut dicatat sebagai bahan pengembangan selanjutnya.
 
 ---
 
