@@ -64,7 +64,7 @@
 <div align="center">
   <img src="images/metode_sdlc_waterfall.png" alt="Waterfall System Development Model" width="95%">
   <br>
-  <sub><strong>Figure 1.</strong> Sequential stages of the Waterfall software development model.</sub>
+  <sub><strong>Figure 1.</strong> WATERFALL SYSTEM DEVELOPMENT MODEL</sub>
 </div>
 
 <p align="justify">
@@ -82,17 +82,17 @@
 <div align="center">
   <img src="images/gambar_4_2_a_erd_modul_inti_en.png" alt="Core Residency and Financial 3NF Entity Relationship Diagram" width="95%">
   <br>
-  <sub><strong>Figure 2.</strong> Core residency and financial 3NF Entity Relationship Diagram.</sub>
+  <sub><strong>Figure 2.</strong> CORE RESIDENCY AND FINANCIAL 3NF ENTITY RELATIONSHIP DIAGRAM</sub>
 </div>
 
 <p align="justify">
-  When an applicant selects a vacant room and uploads a 16-digit national identity card (Figure 3), the reservation service wraps the submission inside an ACID database transaction. Calling <em>lockForUpdate()</em> on the target room row alongside date-overlap queries blocks simultaneous requests for the same unit. Once transfer completes, Midtrans posts an HTTP notification to the Laravel webhook controller, which verifies the SHA-512 signature via <em>hash_equals()</em> and validates the gross amount before marking the reservation paid to lock the unit and dispatch WhatsApp and SMTP email receipts. The applicant becomes an official tenant only at check-in. When the student arrives, the caretaker checks the physical ID card first and hands over the room key. Throughout each active lease, <em>withoutOverlapping()</em> cron jobs create rent invoices on the first day of the month (00:05 UTC+7) due on the 10th and send penalty-free reminders after that deadline. If a bill stays unpaid into the next month, that scheduler runs a zero-fine check under <em>lockForUpdate()</em> and adds one idempotent 5% cross-month fine.
+  When an applicant selects a vacant room and uploads a 16-digit national identity card (Figure 3), the reservation service wraps the submission inside an ACID database transaction. Calling <em>lockForUpdate()</em> on the target room row alongside date-overlap queries blocks simultaneous requests for the same unit. Once transfer completes, Midtrans posts an HTTP notification to the Laravel webhook controller, which verifies the SHA-512 signature via <em>hash_equals()</em> and validates the gross amount before marking the reservation paid to lock the unit and dispatch WhatsApp and SMTP email receipts. Account activation into an official tenant occurs only after the caretaker inspects the physical ID card upon arrival and hands over the room key. During active leases, <em>withoutOverlapping()</em> cron jobs issue invoices on the first day of each month (00:05 UTC+7) due on the 10th, sending penalty-free overdue reminders past that date before charging one idempotent 5% cross-month fine guarded by a zero-fine check under <em>lockForUpdate()</em>.
 </p>
 
 <div align="center">
-  <img src="images/gambar_4_6_flowchart_sistem_en.png" alt="Room Reservation Submission and Tenant Placement Flowchart" width="95%">
+  <img src="images/gambar_4_6_flowchart_sistem_en.png" alt="End-to-End Reservation, Payment Gateway Webhook, and Billing Flowchart" width="95%">
   <br>
-  <sub><strong>Figure 3.</strong> Room reservation submission and tenant placement flowchart.</sub>
+  <sub><strong>Figure 3.</strong> END-TO-END RESERVATION, PAYMENT GATEWAY WEBHOOK, AND BILLING FLOWCHART</sub>
 </div>
 
 <p align="justify">
@@ -102,21 +102,21 @@
 <div align="center">
   <img src="images/gambar_4_21_pembayaran_5_tahap_reservasi_en.png" alt="Five-Step Reservation Workspace" width="95%">
   <br>
-  <img src="images/gambar_4_22_payment_gateway_midtrans.png" alt="Midtrans Snap Virtual Account Payment Window" width="75%">
+  <img src="images/gambar_4_22_payment_gateway_midtrans.png" alt="Midtrans Snap Virtual Account Modal" width="75%">
   <br>
-  <sub><strong>Figure 4.</strong> Online booking interface: (a) five-step reservation workspace and (b) Midtrans Snap Virtual Account payment window.</sub>
+  <sub><strong>Figure 4.</strong> ONLINE BOOKING WORKFLOW: (a) FIVE-STEP RESERVATION WORKSPACE; (b) MIDTRANS SNAP VIRTUAL ACCOUNT MODAL</sub>
 </div>
 
 <p align="justify">
-  On the admin dashboard (Figure 5a), the caretaker checks room occupancy and incoming bookings. Four financial cards on that same screen display monthly revenue, operational expenses, net profit, and unpaid invoices, while a 12-month cash-flow chart and a room-status donut graph sit right underneath. In the financial report module (Figure 5b), the system matches paid Midtrans transfers and cash payments against logged utility and maintenance expenses. The caretaker exports any filtered month to PDF or Excel. Active tenants log into the resident portal to check their billing history and download an official A5 landscape PDF receipt stamped <em>PAID</em> with the verified Midtrans transaction ID.
+  On the admin dashboard (Figure 5a), the caretaker checks room occupancy and incoming bookings. Four financial cards on that same screen display monthly revenue, operational expenses, net profit, and unpaid invoices, while a 12-month cash-flow chart and a room-status donut graph sit right underneath. In the financial report module (Figure 5b), the system matches paid Midtrans transfers and cash payments against logged utility and maintenance expenses. The caretaker exports any filtered month to PDF or Excel. Active tenants log into the resident portal to check their billing history and download an official A5 landscape PDF receipt stamped PAID with the verified Midtrans transaction ID.
 </p>
 
 <div align="center">
-  <img src="images/gambar_4_26_dashboard_admin_en.png" alt="Operational Summary Dashboard" width="95%">
+  <img src="images/gambar_4_26_dashboard_admin_en.png" alt="Live Executive Dashboard" width="95%">
   <br>
-  <img src="images/gambar_4_33_manajemen_laporan_pemasukan_en.png" alt="Monthly Billing and Financial Report Module" width="95%">
+  <img src="images/gambar_4_33_manajemen_laporan_pemasukan_en.png" alt="Financial Reconciliation and Export Module" width="95%">
   <br>
-  <sub><strong>Figure 5.</strong> Administrator portal: (a) operational summary dashboard and (b) monthly billing and financial report module.</sub>
+  <sub><strong>Figure 5.</strong> ADMINISTRATOR PORTAL: (a) LIVE EXECUTIVE DASHBOARD; (b) FINANCIAL RECONCILIATION AND EXPORT MODULE</sub>
 </div>
 
 <p align="justify">
@@ -134,7 +134,7 @@
 </p>
 
 <p align="justify">
-  Authors of earlier boarding house websites built online room catalogs and booking forms [1], [2] or web rent logs [3], [20], but tenants still uploaded bank transfer screenshots and the database had no row locks. Under simultaneous traffic, unguarded room status columns remain vulnerable to duplicate reservations. Typical online shops with Midtrans checkout also stop once a buyer pays for a single cart [10], [19]. A boarding house caretaker, by contrast, has to hold booked rooms, send rent bills every month, apply cross-month late fines, and prepare empty units between leases. Executing <em>lockForUpdate()</em> inside ACID transactions alongside post-checkout quarantine closes that concurrency gap across all 32 units, while connecting <em>hash_equals()</em> SHA-512 webhook verification and <em>withoutOverlapping()</em> cron schedulers to Fonnte WhatsApp alerts and queued SMTP emails automates the full multi-month tenancy lifecycle.
+  Authors of earlier boarding house websites built online room catalogs and booking forms or web rent logs but tenants still uploaded bank transfer screenshots and the database had no row locks. Under simultaneous traffic, unguarded room status columns remain vulnerable to duplicate reservations. Typical online shops with Midtrans checkout also stop once a buyer pays for a single cart. A boarding house caretaker, by contrast, has to hold booked rooms, send rent bills every month, apply cross-month late fines, and prepare empty units between leases. Executing <em>lockForUpdate()</em> inside ACID transactions alongside post-checkout quarantine closes that concurrency gap across all 32 units, while connecting <em>hash_equals()</em> SHA-512 webhook verification and <em>withoutOverlapping()</em> cron schedulers to Fonnte WhatsApp alerts and queued SMTP emails automates the full multi-month tenancy lifecycle.
 </p>
 
 ### **IV. CONCLUSION**
@@ -160,7 +160,7 @@
 ### **REFERENCES**
 
 <p align="justify">
-  <sub>[1] A. Cornellya and H. Afriyadi, “Perancangan Sistem Informasi Pemesanan pada Kost Tya Berbasis Web Menggunakan Framework Laravel,” <em>PESHUM J. Pendidik., Sos. dan Hum.</em>, vol. 4, no. 6, pp. 10360–10369, 2025, doi: 10.56799/peshum.v4i6.11777.</sub><br>
+  <sub>[1] A. Cornellya and H. Afriyadi, “Perancangan Sistem Informasi Pemesanan pada Kost Tya Berbasis Web Menggunakan Framework Laravel,” <em>PESHUM J. Pendidikan, Sos. dan Hum.</em>, vol. 4, no. 6, pp. 10360–10369, 2025, doi: 10.56799/peshum.v4i6.11777.</sub><br>
   <sub>[2] C. Nizar, “Rancang Bangun Sistem Informasi Sewa Rumah Kost (E-Kost) Berbasis Website,” <em>J. Sist. Inf. dan Sains Teknol.</em>, vol. 3, no. 1, pp. 1–10, 2021, doi: 10.31326/sistek.v3i1.852.</sub><br>
   <sub>[3] E. J. Malaikosa and P. Mokola, “Sistem Informasi Monitoring Rumah Kos dan Pembayarannya Berbasis Web Menggunakan Metode Rapid Application Development,” <em>JSiI (Jurnal Sist. Informasi)</em>, vol. 11, no. 1, pp. 21–26, 2024, doi: 10.30656/jsii.v11i1.8222.</sub><br>
   <sub>[4] R. Sutisna and F. Aziz, “Perancangan Sistem Penyewaan Alat Event Berbasis Website Menggunakan Midtrans sebagai Integrasi Payment Gateway pada PT. Bangbewe Production,” <em>REMIK Ris. dan E-Jurnal Manaj. Inform. Komput.</em>, vol. 9, no. 1, pp. 317–325, 2025, doi: 10.33395/remik.v9i1.14498.</sub><br>
@@ -169,15 +169,15 @@
   <sub>[7] A. R. Setiawan, M. Asfi, A. Sevtiana, S. Pranata, and W. E. Septian, “Design System pada Perancangan Antarmuka Perangkat Lunak Sistem Akses Digital,” <em>J. Teknol. Terpadu</em>, vol. 9, no. 1, pp. 56–64, 2023, doi: 10.54914/jtt.v9i1.619.</sub><br>
   <sub>[8] L. Rahmawati and Sumarsono, “Desain Pengembangan Website dengan Arsitektur Model View Controller pada Framework Laravel,” <em>J. Teknol. dan Sist. Inf. Bisnis</em>, vol. 6, no. 4, pp. 785–790, 2024, doi: 10.47233/jteksis.v6i4.1497.</sub><br>
   <sub>[9] D. F. M. Dina, “Normalisasi Database Rancangan Sistem Penyewaan Buku Berbayar,” <em>Comput. Insight J. Comput. Sci.</em>, vol. 4, no. 1, pp. 56–61, 2024, doi: 10.30651/comp_insight.v4i1.15814.</sub><br>
-  <sub>[10] M. Nurhayati and R. Setiawan, “Implementasi Payment Gateway Midtrans Pada Aplikasi Toko Mas Berbasis Web,” <em>J. Algoritma</em>, vol. 21, no. 2, pp. 366–377, 2024, doi: 10.33364/algoritma/v.21-2.1686.</sub><br>
+  <sub>[10] M. Nurhayati and R. Setiawan, “Implementasi Payment Gateway Midtrans Pada Aplikasi Toko Mas Berbasis Web,” <em>J. Algoritm.</em>, vol. 21, no. 2, pp. 366–377, 2024, doi: 10.33364/algoritma/v.21-2.1686.</sub><br>
   <sub>[11] A. Wibowo, A. Fathimah, D. Waskito, and R. A. Aprilianto, “Cron Job Implementation for Automated Data Processing and Transfer in Cloud Infrastructure,” <em>Sainteknol J. Sains dan Teknol.</em>, vol. 23, no. 1, pp. 11–20, 2025, doi: 10.15294/sainteknol.v23i1.22649.</sub><br>
-  <sub>[12] I. M. B. Waton, A. N. Weking, and B. Deta, “Penerapan API WhatsApp Fonnte Untuk Sistem Pengingat Jadwal Bimbingan Tugas Akhir Mahasiswa Berbasis Web,” <em>J. Tek. Mesin, Elektro dan Ilmu Komput.</em>, vol. 5, no. 2, pp. 229–241, 2025, doi: 10.55606/teknik.v5i2.7614.</sub><br>
-  <sub>[13] M. A. Syahputra and R. A. Putri, “Sistem Informasi Monitoring Pembelajaran dengan Fitur Notifikasi Email Berbasis Web,” <em>Decode: J. Pendidik. Teknol. Inf.</em>, vol. 5, no. 2, pp. 505–515, 2025, doi: 10.51454/decode.v5i2.1206.</sub><br>
+  <sub>[12] I. M. B. Waton, A. N. Weking, and B. Deta, “Penerapan Api Whatsapp Fonnte Untuk Sistem Pengingat Jadwal Bimbingan Tugas Akhir Mahasiswa Berbasis Web,” <em>J. Tek. Mesin, Elektro dan Ilmu Komput.</em>, vol. 5, no. 2, pp. 229–241, 2025, doi: 10.55606/teknik.v5i2.7614.</sub><br>
+  <sub>[13] M. A. Syahputra and R. A. Putri, “Sistem Informasi Monitoring Pembelajaran dengan Fitur Notifikasi Email Berbasis Web,” <em>Decod. J. Pendidik. Teknol. Inf.</em>, vol. 5, no. 2, pp. 505–515, 2025, doi: 10.51454/decode.v5i2.1206.</sub><br>
   <sub>[14] M. W. Mauludy and Fathahillah, “Pengembangan Sistem Informasi Pengarsipan File Menggunakan Metode R&amp;D,” <em>J. Informatics Manag. Inf. Technol.</em>, vol. 5, no. 2, pp. 118–125, 2025, doi: 10.47065/jimat.v5i2.484.</sub><br>
-  <sub>[15] Sugiyono, <em>Metode Penelitian Kuantitatif, Kualitatif, dan R&amp;D</em>. Bandung, Indonesia: Alfabeta, 2022.</sub><br>
+  <sub>[15] Sugiyono, <em>Metode Penelitian Kuantitatif, Kualitatif, dan R&amp;D</em>. Bandung: Alfabeta, 2022.</sub><br>
   <sub>[16] E. Rahmi, E. Yumami, and N. Hidayasari, “Analisis Metode Pengembangan Sistem Informasi Berbasis Website: Systematic Literature Review,” <em>REMIK Ris. dan E-Jurnal Manaj. Inform. Komput.</em>, vol. 7, no. 1, pp. 821–834, 2023, doi: 10.33395/remik.v7i1.12177.</sub><br>
   <sub>[17] Y. Adisa and M. I. P. Nasution, “Konsep Dan Peran Sistem Manajemen Basis Data Relasional Pada Sistem Informasi Manajemen,” <em>MASIP J. Manaj. Adm. Bisnis dan Publik Terap.</em>, vol. 1, no. 3, pp. 76–83, 2023, doi: 10.59061/masip.v1i3.314.</sub><br>
-  <sub>[18] J. V. Dachi and J. Suhada, “Implementasi Basis Data Sederhana Menggunakan MySQL/PostgreSQL,” <em>Router J. Tek. Inform. dan Terap.</em>, vol. 3, no. 1, pp. 49–59, 2025, doi: 10.62951/router.v3i1.621.</sub><br>
+  <sub>[18] J. V Dachi and J. Suhada, “Implementasi Basis Data Sederhana Menggunakan MySQL/PostgreSQL,” <em>Router J. Tek. Inform. dan Ter.</em>, vol. 3, no. 1, pp. 49–59, 2025, doi: 10.62951/router.v3i1.621.</sub><br>
   <sub>[19] R. C. Buwono, R. Kartadie, and M. K. Ramadhan, “Perancangan dan Implementasi Sistem Payment Gateway MIDTRANS untuk UMKM Batik Lurik,” <em>INFOTECH J. Inform. dan Teknol.</em>, vol. 5, no. 2, pp. 228–238, 2024, doi: 10.37373/infotech.v5i2.1334.</sub><br>
   <sub>[20] J. K. Aditya and A. T. Hidayat, “Sistem Informasi Manajemen Kos Berbasis Web Menggunakan Metode Blackbox: (Studi Kasus: Kos Putri Humba),” <em>JUSIM (Jurnal Sist. Inf. Musirawas)</em>, vol. 10, no. 2, pp. 229–241, 2025, doi: 10.32767/jusim.v10i2.2782.</sub>
 </p>
