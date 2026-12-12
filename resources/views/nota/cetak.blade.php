@@ -115,6 +115,7 @@
          * ==================================================== */
         .header-table {
             width: 100%;
+            table-layout: fixed;
             border-collapse: collapse;
             margin-bottom: 16px;
             border: 3px solid #000000;
@@ -122,6 +123,7 @@
             box-shadow: 4px 4px 0px 0px #000000;
         }
         .header-table td { vertical-align: middle; padding: 10px 14px; }
+        .header-table td:first-child { width: 46%; }
         .brand-title {
             font-size: 17px;
             font-weight: 900;
@@ -137,12 +139,12 @@
             margin: 2px 0 0 0;
             text-transform: uppercase;
         }
-        .header-right { text-align: right; font-size: 8px; color: #000000; font-weight: bold; }
+        .header-right { width: 54%; text-align: right; font-size: 8px; color: #000000; font-weight: bold; overflow-wrap: break-word; word-break: break-word; }
 
         /* ====================================================
          * META TABLE (Info Penyewa + Info Pembayaran)
          * ==================================================== */
-        .meta-table { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+        .meta-table { width: 100%; table-layout: fixed; border-collapse: collapse; margin-bottom: 16px; }
         .meta-table td { width: 50%; vertical-align: top; }
         .section-title {
             font-size: 10px;
@@ -163,6 +165,7 @@
             margin-right: 6px;
             min-height: 72px;
             box-shadow: 3px 3px 0px 0px #000000;
+            overflow-wrap: break-word;
         }
         .info-card.right { margin-right: 0; margin-left: 6px; }
         .info-item { margin-bottom: 4px; }
@@ -174,13 +177,14 @@
             width: 65px;
             font-size: 7.5px;
         }
-        .info-value { font-weight: 900; color: #000000; }
+        .info-value { font-weight: 900; color: #000000; overflow-wrap: break-word; }
 
         /* ====================================================
          * DETAILS TABLE (Rincian Tagihan)
          * ==================================================== */
         .details-table {
             width: 100%;
+            table-layout: fixed;
             border-collapse: collapse;
             margin-bottom: 18px;
             border: 3px solid #000000;
@@ -202,8 +206,9 @@
             font-size: 8.5px;
             background-color: #ffffff;
             color: #000000;
+            overflow-wrap: break-word;
         }
-        .details-table td.amount { text-align: right; font-weight: 900; }
+        .details-table td.amount { text-align: right; font-weight: 900; white-space: nowrap; }
         .details-table tr.total-row td {
             font-weight: 900;
             background-color: #facc15;
@@ -217,13 +222,13 @@
          * ==================================================== */
         .footer-table {
             width: 100%;
+            table-layout: fixed;
             border-collapse: collapse;
             margin-top: 22px;
             border-top: 2px solid #000000;
-            padding-top: 8px;
         }
-        .footer-left { vertical-align: top; }
-        .footer-right { text-align: right; vertical-align: top; }
+        .footer-left { vertical-align: top; padding-top: 10px; }
+        .footer-right { text-align: right; vertical-align: top; padding-top: 10px; }
         .stamp {
             border: 3px solid #000000;
             color: #000000;
@@ -238,7 +243,8 @@
             box-shadow: 2px 2px 0px 0px #000000;
         }
         .signature-area {
-            display: inline-block;
+            display: block;
+            margin-left: auto;
             text-align: center;
             width: 130px;
             background-color: #ffffff;
@@ -437,7 +443,37 @@
                 margin:      [5, 5, 5, 5],
                 filename:    filename,
                 image:       { type: 'jpeg', quality: 0.98 },
-                html2canvas: { scale: 2, useCORS: true, logging: false },
+                html2canvas: {
+                    scale: 2,
+                    useCORS: true,
+                    logging: false,
+                    scrollX: 0,
+                    scrollY: 0,
+                    x: 0,
+                    y: 0,
+                    windowWidth: 800,
+                    onclone: function(clonedDoc) {
+                        var overlay = clonedDoc.querySelector('.html2pdf__overlay');
+                        if (overlay) {
+                            overlay.style.width = '800px';
+                            overlay.style.overflow = 'visible';
+                        }
+                        var container = clonedDoc.querySelector('.html2pdf__container');
+                        if (container) {
+                            container.style.left = '0';
+                            container.style.right = 'auto';
+                            container.style.top = '0';
+                            container.style.margin = '0';
+                        }
+                        var clonedNota = clonedDoc.getElementById('nota-container');
+                        if (clonedNota) {
+                            clonedNota.style.width = '100%';
+                            clonedNota.style.maxWidth = '100%';
+                            clonedNota.style.margin = '0';
+                            clonedNota.style.boxShadow = 'none';
+                        }
+                    }
+                },
                 jsPDF:       { unit: 'mm', format: 'a5', orientation: 'portrait' }
             };
 
