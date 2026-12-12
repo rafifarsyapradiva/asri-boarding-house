@@ -80,8 +80,8 @@
 <br><br>
 
 Diajukan oleh :<br>
-**RAFIF ARSYA PRADIVA**<br>
-**22.N4.0014**
+RAFIF ARSYA PRADIVA<br>
+22.N4.0014
 
 <br><br>
 
@@ -90,20 +90,21 @@ Oleh
 
 <br><br>
 
-| Dosen Pembimbing 1, | Dosen Pembimbing 2, |
+| **DOSBING1**<br>**TTD** | **DOSBING2**<br>**TTD** |
 | :---: | :---: |
 | <br><br><br><br> | <br><br><br><br> |
-| **Ir. Andre Kurniawan Pamudji, S.Kom., M.Ling.** | **Erdhi Widyarto Nugroho, S.T., M.T.** |
+| **<u>Ir. Andre Kurniawan Pamudji S.KOM., M.LING</u>** | **<u>Erdhi Widyarto Nugroho S.T., M.T.</u>** |
 | NPP 058.1.1994.161 | NPP 058.1.2002.254 |
 
 <br><br>
 
 Mengetahui / menyetujui<br>
-Kaprodi Sistem Informasi,
+Kaprodi Sistem Informasi,<br>
+TTD
 
-<br><br><br><br>
+<br><br><br>
 
-**Dr. Albertus Dwiyoga Widiantoro, S.Kom., M.Kom.**
+**Dr. Albertus Dwiyoga Widiantoro S.Kom., M.Kom**
 
 </div>
 
@@ -123,7 +124,7 @@ Yang bertanda tangan di bawah ini :
 
 Nama &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Rafif Arsya Pradiva<br><br>
 NIM &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: 22.N4.0014<br><br>
-Progdi / Konsentrasi &nbsp;: Sistem Informasi / E-Commerce<br><br>
+Progdi/konsentrasi &nbsp;&nbsp;: Sistem Informasi / E-Commerce<br><br>
 Fakultas &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Ilmu Komputer
 
 <br><br>
@@ -137,14 +138,9 @@ Dengan ini menyatakan bahwa laporan skripsi dengan judul **SISTEM INFORMASI MANA
 Semarang, 14 Nov 2026<br>
 Yang menyatakan,
 
-<br><br>
+<br><br><br><br>
 
-*Meterai Rp10.000*<br>
-*(tanda tangan)*
-
-<br><br>
-
-**Rafif Arsya Pradiva**
+Rafif Arsya Pradiva
 
 </div>
 
@@ -158,7 +154,7 @@ Yang menyatakan,
 
 <br>
 
-Sebagai sivitas akademik Universitas Katolik Soegijapranata, saya yang bertanda tangan di bawah ini:
+Sebagai sivitas akademik Universitas Katolik Soegijapranata, Saya yang bertanda tangan dibawah ini:
 
 <br>
 
@@ -169,7 +165,7 @@ Jenis Karya &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n
 
 <br><br>
 
-Demi pengembangan ilmu pengetahuan, menyetujui untuk memberikan kepada Universitas Katolik Soegijapranata Hak Bebas Royalti Non-eksklusif atas karya ilmiah saya yang berjudul **SISTEM INFORMASI MANAJEMEN KOST TERINTEGRASI PAYMENT GATEWAY PADA ASRI BOARDING HOUSE**. Dengan Hak Bebas Royalti Non-eksklusif ini Universitas Katolik Soegijapranata berhak menyimpan, mengalih media/formatkan, mengelola dalam bentuk pangkalan data (database), merawat, dan memublikasikan skripsi saya selama tetap mencantumkan nama saya sebagai penulis/pencipta dan sebagai pemilik Hak Cipta.
+Demi pengembangan ilmu pengetahuan, menyetujui untuk memberikan kepada Universitas Katolik Soegijapranata Hak Bebas Royalti Non-eksklusif atas karya ilmiah saya yang berjudul **SISTEM INFORMASI MANAJEMEN KOST TERINTEGRASI PAYMENT GATEWAY PADA ASRI BOARDING HOUSE** Dengan Hak Bebas Royalti Non-eksklusif ini Universitas Katolik Soegijapranata berhak menyimpan, mengalih media/formatkan, mengelola dalam bentuk pangkalan data (database), merawat, dan memublikasikan Skripsi saya selama tetap mencantumkan nama saya sebagai penulis/pencipta dan sebagai pemilik Hak Cipta.
 
 <br>
 
@@ -181,15 +177,11 @@ Demikian pernyataan ini saya buat dengan sebenarnya.
 
 Dibuat di &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Semarang<br>
 Pada tanggal &nbsp;&nbsp;: 14 Nov 2026<br><br>
-Yang menyatakan,
+Yang menyatakan
 
-<br><br><br>
+<br><br><br><br>
 
-*(tanda tangan)*
-
-<br><br>
-
-**Rafif Arsya Pradiva**
+Rafif Arsya Pradiva
 
 </div>
 
@@ -213,9 +205,6 @@ Dalam proses penyusunan skripsi ini, penulis menyadari bahwa banyak hambatan dan
 4. Bapak Erdhi Widyarto Nugroho S.T., M.T. selaku dosen pembimbing 2, atas segala masukan, perhatian, serta pendampingan selama proses penulisan skripsi ini.
 5. Bapak/Ibu dosen dan staff di lingkungan Fakultas Ilmu Komputer, khususnya Program Studi Sistem Informasi yang telah banyak membantu penulis dalam menyelesaikan masa studi.
 6. Terkhusus Kedua orang tua beserta keluarga tercinta, atas doa yang tiada putus, dukungan moral, serta dorongan semangat kepada penulis hingga penyelesaian studi ini.
-
-<div style="page-break-after: always;"></div>
-
 7. Rekan-rekan mahasiswa di Universitas Katolik Soegijapranata, atas kebersamaan serta diskusi yang membantu penulis selama pengembangan aplikasi dan penyusunan skripsi.
 8. Dan yang terakhir, Segenap pihak, termasuk penjaga kost serta penghuni Asri Boarding House, atas kesediaan meluangkan waktu selama proses pengumpulan data dan pengujian sistem di lokasi penelitian.
 
@@ -229,11 +218,7 @@ Semarang, 14 Nov 2026
 
 <br><br><br><br>
 
-*(tanda tangan)*
-
-<br><br>
-
-**Rafif Arsya Pradiva**
+Rafif Arsya Pradiva
 
 </div>
 
@@ -304,17 +289,17 @@ DAFTAR TABEL &emsp; xiv
 
 **BAB 2 TINJAUAN PUSTAKA** &emsp; **4**  
 2.1 Sistem Informasi Manajemen &emsp; 4  
-2.2 E-Commerce B2C &emsp; 4  
-2.3 Web Application &emsp; 4  
-2.4 UI & UX &emsp; 5  
+2.2 *E-Commerce* B2C &emsp; 4  
+2.3 *Web Application* &emsp; 4  
+2.4 *UI & UX* &emsp; 5  
 2.5 Laravel &emsp; 5  
 2.6 RDBMS &emsp; 6  
 2.7 MySQL Database &emsp; 6  
-2.8 Payment Gateway &emsp; 7  
-2.9 WhatsApp Gateway API &emsp; 7  
-2.10 Email Gateway API &emsp; 8  
-2.11 Cronjob &emsp; 8  
-2.12 Metode Waterfall &emsp; 8  
+2.8 *Payment Gateway* &emsp; 7  
+2.9 Whatsapp Gateway API &emsp; 7  
+2.10 *Email Gateway* API &emsp; 8  
+2.11 *Cronjob* &emsp; 8  
+2.12 Metode *Waterfall* &emsp; 8  
 
 <br>
 
@@ -484,21 +469,21 @@ Pada operasional indekos, SIM menyatukan daftar inventaris kamar, biodata penghu
 
 <br>
 
-## 2.2 E-Commerce B2C
+## 2.2 *E-Commerce* B2C
 Model perdagangan elektronik *Business-to-Consumer* (B2C) menghubungkan penyedia layanan langsung dengan pelanggan akhir melalui jaringan internet tanpa perantara distribusi berlapis. Skema ini memudahkan konsumen menelusuri katalog layanan secara mandiri setiap saat. Kejelasan rincian tarif serta ringkasnya alur pemesanan mandiri mendorong percepatan transaksi digital sehingga model B2C banyak diterapkan pelaku usaha lokal guna memperluas pemasaran [8].
 
 Penerapan model B2C mempertemukan pengelola indekos langsung dengan calon penyewa kamar. Ketiadaan perantara agen membuat pemasukan diterima utuh oleh pemilik usaha, sedangkan calon penyewa dapat memeriksa sisa unit dari luar kota, mengajukan reservasi daring, dan menerima tagihan rutin [9].
 
 <br>
 
-## 2.3 Web Application
+## 2.3 *Web Application*
 Aplikasi berbasis web beroperasi di atas arsitektur *client-server* yang memanfaatkan protokol HTTP atau HTTPS sebagai jalur komunikasi data. Peramban pada komputer maupun ponsel pintar berperan sebagai *thin client* penampil antarmuka, sedangkan *web server* mengeksekusi logika bisnis beserta kueri basis data. Pola komputasi terpusat ini meniadakan pemasangan program tambahan pada perangkat pengguna [10].
 
 Pembaruan informasi secara *real-time* mendukung kelancaran koordinasi operasional harian indekos. Pemeliharaan sistem juga menjadi lebih efisien karena perbaikan celah keamanan maupun penambahan fitur baru cukup diterapkan terpusat pada *server* utama tanpa menyentuh perangkat pengguna satu per satu. Selain itu, pemisahan lapisan tampilan dari pemrosesan logika bisnis menjaga kestabilan waktu respons ketika beban transaksi meningkat [11].
 
 <br>
 
-## 2.4 UI & UX
+## 2.4 *UI & UX*
 Antarmuka pengguna (*User Interface* atau UI) menjembatani interaksi manusia dan aplikasi. Salah satu pendekatan visual modern pada aplikasi web adalah gaya *Neo-Brutalism*, yang menonjolkan garis tepi hitam tebal, bayangan padat berkontras tinggi, serta bidang geometris lugas. Karakter visual tersebut memperjelas posisi tombol aksi, penanda status transaksi, dan kolom formulir agar mudah dikenali pengguna sejak halaman pertama kali dimuat [12].
 
 Sementara itu, perancangan pengalaman pengguna (*User Experience* atau UX) berfokus pada kemudahan dan ketepatan alur interaksi di dalam aplikasi. Penyusunan hierarki menu yang mengikuti urutan kerja operasional serta penyajian informasi secara bertingkat membantu pengguna menyelesaikan transaksi maupun memantau laporan harian melalui tahapan yang ringkas [13].
@@ -526,7 +511,7 @@ Keamanan pemrosesan transaksi konkuren pada MySQL ditopang oleh mesin penyimpana
 
 <br>
 
-## 2.8 Payment Gateway
+## 2.8 *Payment Gateway*
 Layanan gerbang pembayaran (*payment gateway*) menjembatani aplikasi berbasis web secara langsung dengan jaringan perbankan dan penyelenggara dompet digital. Melalui penyedia layanan seperti Midtrans, satu integrasi sistem telah memfasilitasi pembayaran melalui *Virtual Account* lintas bank, kode QRIS, *e-wallet*, hingga kartu kredit tanpa pembukaan rekening terpisah di tiap bank. Keberagaman kanal ini memudahkan pelunasan sewa tanpa unggahan resi transfer manual [20].
 
 Layanan *payment gateway* memisahkan ruang simulasi *Sandbox* dari lingkungan operasional *Production*. Pengembang dapat menguji skenario pelunasan, penolakan perbankan, hingga kedaluwarsa tagihan tanpa dana transaksi riil sebelum beralih ke mode produksi melalui pembaruan kunci konfigurasi pada berkas *environment variable*.
@@ -535,21 +520,21 @@ Sinkronisasi status pembayaran berjalan otomatis melalui API dan mekanisme *webh
 
 <br>
 
-## 2.9 WhatsApp Gateway API
+## 2.9 Whatsapp Gateway API
 API *WhatsApp Gateway* mengirimkan pesan otomatis langsung ke ponsel pengguna. Saluran pesan instan tanpa pengoperasian ponsel fisik ini banyak dimanfaatkan pada sistem informasi layanan karena tingkat keterbacaan pesannya (*open rate*) maupun kecepatan respons penerima melampaui pengiriman SMS dan *email* [22].
 
 Pertukaran data antar-*server* pada gerbang pesan instan tersebut dijalankan melalui permintaan *HTTP POST request* yang diamankan menggunakan token autentikasi khusus. Pengiriman pesan secara terprogram membebaskan pengelola dari pengetikan pengingat satu per satu sekaligus memastikan rincian tagihan diterima pengguna tepat pada jadwal yang ditetapkan [23].
 
 <br>
 
-## 2.10 Email Gateway API
+## 2.10 *Email Gateway* API
 Pertukaran *email* internet beroperasi menggunakan protokol SMTP berenkripsi keamanan TLS. Aplikasi berbasis web memanfaatkan standar *Simple Mail Transfer Protocol* tersebut untuk mendistribusikan dokumen administrasi resmi yang tersimpan permanen di kotak pesan pengguna sebagai bukti sah transaksi pembayaran [24].
 
 Pada tingkat kerangka kerja web, pengiriman kuitansi pembayaran, faktur tagihan digital, hingga tautan pemulihan kata sandi disalurkan melalui layanan *mail relay* terenkripsi. Reputasi pengirim yang terverifikasi menjaga surat resmi tersebut tetap masuk ke kotak pesan utama tanpa tersaring ke folder *spam* sehingga melengkapi fungsi notifikasi instan WhatsApp [25].
 
 <br>
 
-## 2.11 Cronjob
+## 2.11 *Cronjob*
 *Cron job* menjalankan perintah terjadwal secara otomatis pada sistem operasi Unix. Penjadwal tugas berbasis waktu (*time-based job scheduler*) di latar belakang *server* ini mengeksekusi pemeliharaan data maupun perhitungan denda keterlambatan secara presisi sesuai kalender kerja tanpa intervensi operator [26].
 
 Pada pengelolaan pengingat tagihan, konfigurasi *cron job* memanggil perintah konsol aplikasi secara berkala untuk memeriksa tanggal jatuh tempo *invoice* pada basis data. Rincian faktur yang mendekati batas waktu pembayaran langsung diteruskan secara otomatis menuju layanan gerbang WhatsApp dan *email* [27].
@@ -558,7 +543,7 @@ Kerangka kerja web modern menyederhanakan penjadwalan tersebut melalui fitur *ta
 
 <br>
 
-## 2.12 Metode Waterfall
+## 2.12 Metode *Waterfall*
 Model *Waterfall* menata siklus pengembangan perangkat lunak secara berurutan hingga tuntas. Setiap fase pengerjaan wajib diselesaikan secara penuh sebelum beralih ke fase berikutnya, meliputi analisis kebutuhan, perancangan arsitektur, penulisan kode program, pengujian fungsional, serta pemeliharaan pascarilis [28].
 
 Pendekatan sekuensial ini sesuai diterapkan pada pembangunan sistem informasi yang memiliki spesifikasi aturan bisnis terdefinisi jelas sejak awal. Kelengkapan dokumentasi teknis di setiap peralihan tahap memandu penerjemahan skema basis data dan rancangan antarmuka menjadi kode aplikasi secara terarah sekaligus menekan perubahan spesifikasi mendadak.
@@ -592,8 +577,8 @@ Sumber data yang digunakan dalam penelitian ini terdiri atas data primer dan dat
 
 1. Data Primer  
 Data primer diperoleh secara langsung dari pelaku operasional di Asri Boarding House melalui wawancara tatap muka bersama:
-* **Penjaga kost**, untuk menggali prosedur operasional harian, mekanisme pencatatan kontrak kamar, serta kendala selisih pembukuan pada buku besar manual.
-* **Penghuni kost**, untuk menghimpun pengalaman pemesanan unit kamar, kendala pelunasan tagihan sewa bulanan, serta kebutuhan bukti pembayaran resmi.
+* Penjaga kost, untuk menggali prosedur operasional harian, mekanisme pencatatan kontrak kamar, serta kendala selisih pembukuan pada buku besar manual.
+* Penghuni kost, untuk menghimpun pengalaman pemesanan unit kamar, kendala pelunasan tagihan sewa bulanan, serta kebutuhan bukti pembayaran resmi.
 
 2. Data Sekunder  
 Data sekunder dihimpun melalui penelusuran dokumen internal objek penelitian dan pustaka ilmiah pendukung yang meliputi:
@@ -607,8 +592,8 @@ Data sekunder dihimpun melalui penelusuran dokumen internal objek penelitian dan
 Pengumpulan data lapangan dilaksanakan secara kualitatif melalui teknik wawancara mendalam di lingkungan Asri Boarding House [30]. Teknik tersebut memungkinkan peneliti menelusuri kendala pembukuan konvensional secara rinci pada sisi pengelola sekaligus menjaring tanggapan pengguna setelah mengoperasikan aplikasi web yang dibangun.
 
 Setiap sesi tanya jawab dilangsungkan secara tatap muka dengan bantuan alat perekam suara. Rekaman audio tersebut kemudian disalin ke dalam naskah transkripsi tertulis agar seluruh keterangan narasumber terdokumentasi utuh saat dianalisis pada tahap perancangan maupun evaluasi sistem bersama:
-* **Penjaga kost**, yang mengevaluasi perbandingan beban rekapitulasi kas, pemantauan keterisian 32 unit kamar, kepraktisan pengingat tagihan terjadwal, serta efisiensi kerja setelah beralih dari buku besar fisik.
-* **Penghuni kost**, yang menilai kemudahan reservasi kamar daring, kejelasan komponen tagihan sewa bulanan, kelancaran pelunasan melalui *payment gateway*, serta manfaat kuitansi digital resmi.
+* Penjaga Kost, yang mengevaluasi perbandingan beban rekapitulasi kas, pemantauan keterisian 32 unit kamar, kepraktisan pengingat tagihan terjadwal, serta efisiensi kerja setelah beralih dari buku besar fisik.
+* Penghuni Kost, yang menilai kemudahan reservasi kamar daring, kejelasan komponen tagihan sewa bulanan, kelancaran pelunasan melalui *payment gateway*, serta manfaat kuitansi digital resmi.
 
 <br>
 
@@ -938,7 +923,7 @@ Bagian atas pada Gambar 4.14 memuat kartu pengenalan singkat mengenai komitmen A
 
 <br>
 
-9. Implementasi Antarmuka *Login User*  
+9. Implementasi Antarmuka Login User  
 Halaman *login user* berfungsi sebagai pintu autentikasi bagi calon penyewa terdaftar maupun penghuni aktif untuk mengakses ruang akun masing-masing. Modul ini mencocokkan masukan alamat *email* dan kata sandi pengguna terhadap rekaman kredensial terenkripsi pada basis data MySQL.
 
 Tautan pemulihan kata sandi via *email* turut tersedia pada Gambar 4.15.
@@ -951,11 +936,11 @@ Tautan pemulihan kata sandi via *email* turut tersedia pada Gambar 4.15.
 
 </div>
 
-Formulir autentikasi pada Gambar 4.15 dirancang menggunakan kartu bergaya *Neo-Brutalism* bergaris tepi hitam tebal di atas latar kuning cerah. Kartu tersebut memuat kolom input alamat *email*, kolom kata sandi berikon penampil karakter, kotak centang **"Ingat Saya"**, tombol biru **"Masuk ke Akun"**, serta tautan menuju halaman pendaftaran akun baru.
+Formulir autentikasi pada Gambar 4.15 dirancang menggunakan kartu bergaya *Neo-Brutalism* bergaris tepi hitam tebal di atas latar kuning cerah. Kartu tersebut memuat kolom input alamat *email*, kolom kata sandi berikon penampil karakter, kotak centang "Ingat Saya", tombol biru "Masuk ke Akun", serta tautan menuju halaman pendaftaran akun baru.
 
 <br>
 
-10. Implementasi Antarmuka *Register User*  
+10. Implementasi Antarmuka Register User  
 Calon penyewa baru wajib mendaftarkan akun pada halaman *register user*. Sistem memvalidasi keunikan alamat *email* serta kesesuaian konfirmasi kata sandi beserta nama lengkap dan nomor WhatsApp aktif sebelum menyimpan data pengguna, sebagaimana ditampilkan melalui formulir pada Gambar 4.16.
 
 <div align="center">
@@ -966,11 +951,11 @@ Calon penyewa baru wajib mendaftarkan akun pada halaman *register user*. Sistem 
 
 </div>
 
-Kartu formulir **"Buat Akun Baru"** dalam Gambar 4.16 memuat kolom nama lengkap, nomor WhatsApp, alamat *email*, kata sandi, dan konfirmasi kata sandi berindikator validasi. Penekanan tombol biru **"Daftar Akun"** langsung menyimpan identitas pengguna ke basis data serta mengarahkannya ke halaman pelengkapan profil.
+Kartu formulir "Buat Akun Baru" dalam Gambar 4.16 memuat kolom nama lengkap, nomor WhatsApp, alamat *email*, kata sandi, dan konfirmasi kata sandi berindikator validasi. Penekanan tombol biru "Daftar Akun" langsung menyimpan identitas pengguna ke basis data serta mengarahkannya ke halaman pelengkapan profil.
 
 <br>
 
-11. Implementasi Antarmuka *Chat Real Time Guest*  
+11. Implementasi Fitur Chat Real Time Guest  
 Pengunjung situs web yang ingin menanyakan ketersediaan unit kamar atau menjadwalkan kunjungan survei lokasi dapat menghubungi penjaga kost melalui fitur *chat real-time guest*. Layanan ini tidak mewajibkan akun sehingga tamu cukup mengisi nama dan kontak.
 
 Setiap pesan tamu langsung diteruskan ke dasbor pengelola melalui *widget* Gambar 4.17.
@@ -1016,11 +1001,11 @@ Perkembangan status pengajuan sewa kamar dipantau secara terpusat oleh pemohon m
 
 </div>
 
-Bagian atas layar pada Gambar 4.19 memuat sapaan akun bersama kartu ringkasan kode reservasi dan nomor unit kamar pilihan, diikuti bilah indikator tahapan proses di area tengah. Panel sebelah kanan menyediakan tombol **"Bayar Uang Muka"** yang otomatis beralih menjadi tautan unduh tanda terima setelah pembayaran terverifikasi lunas.
+Bagian atas layar pada Gambar 4.19 memuat sapaan akun bersama kartu ringkasan kode reservasi dan nomor unit kamar pilihan, diikuti bilah indikator tahapan proses di area tengah. Panel sebelah kanan menyediakan tombol "Bayar Uang Muka" yang otomatis beralih menjadi tautan unduh tanda terima setelah pembayaran terverifikasi lunas.
 
 <br>
 
-3. Implementasi Antarmuka Simulasi Biaya Kamar  
+3. Implementasi Antarmuka Simulasi Biaya kamar  
 Fitur simulasi biaya membantu calon penyewa menghitung perkiraan anggaran tinggal secara terbuka sejak awal. Besaran harga pokok, estimasi total sewa, serta nilai uang muka minimal dapat dicek langsung dari halaman detail kamar pada Gambar 4.20.
 
 <div align="center">
@@ -1067,7 +1052,7 @@ Jendela *pop-up* Midtrans Snap pada Gambar 4.22 menampilkan total tagihan besert
 
 <br>
 
-6. Implementasi *WhatsApp Gateway* Fonnte  
+6. Implementasi Whatsapp Gateway Fonnte  
 Setelah pengelola mengaktifkan status hunian penyewa baru, sistem langsung mengirimkan pesan pemberitahuan ke nomor WhatsApp penghuni melalui integrasi API Fonnte. Pengiriman otomatis ini memastikan penyewa segera mengetahui bahwa akses kamarnya sudah aktif tanpa menunggu kabar manual dari penjaga kost, seperti terlihat pada Gambar 4.23.
 
 <div align="center">
@@ -1100,7 +1085,7 @@ Kotak masuk pada Gambar 4.24 memperlihatkan *email* resmi dari Asri Boarding Hou
 ### 4.2.3 Implementasi Admin
 Sebelas antarmuka kendali operasional pada subbab ini dirancang khusus untuk menunjang pekerjaan harian penjaga kost Asri Boarding House. Melalui satu ruang kerja terpusat, pengelola memantau keterisian 32 unit kamar, memverifikasi reservasi masuk, mengatur tagihan bulanan, mencatat pengeluaran kas, mengekspor laporan keuangan, hingga menanggapi keluhan serta obrolan pengunjung.
 
-1. Implementasi Antarmuka *Admin Login*  
+1. Implementasi Antarmuka Admin Login  
 Jalur masuk menuju panel pengelola dipisahkan secara ketat melalui halaman *admin login* agar data inventaris kamar, pembukuan kas, dan dokumen identitas penghuni tidak dapat diakses publik. Sistem juga membatasi jumlah percobaan masuk yang gagal secara beruntun guna mencegah upaya peretasan akun sebagaimana diperlihatkan pada Gambar 4.25.
 
 <div align="center">
@@ -1111,11 +1096,11 @@ Jalur masuk menuju panel pengelola dipisahkan secara ketat melalui halaman *admi
 
 </div>
 
-Kartu autentikasi pada Gambar 4.25 mengusung gaya *Neo-Brutalism* bergaris tepi hitam pekat dengan tajuk **"Masuk Portal Admin"**. Penjaga kost cukup memasukkan alamat *email* administrator serta kata sandi pada kolom masukan yang disamarkan, lalu menekan tombol hitam **"Masuk Dasbor"** untuk membuka panel kendali utama.
+Kartu autentikasi pada Gambar 4.25 mengusung gaya *Neo-Brutalism* bergaris tepi hitam pekat dengan tajuk "Masuk Portal Admin". Penjaga kost cukup memasukkan alamat *email* administrator serta kata sandi pada kolom masukan yang disamarkan, lalu menekan tombol hitam "Masuk Dasbor" untuk membuka panel kendali utama.
 
 <br>
 
-2. Implementasi Antarmuka *Dashboard Admin*  
+2. Implementasi Antarmuka *Dashboard* Admin  
 Setelah kredensial pengelola tervalidasi, sistem menampilkan halaman dasbor admin yang memadukan indikator hunian dan posisi keuangan Asri Boarding House. Tingkat keterisian dari 32 unit kamar, akumulasi kas masuk bulan berjalan, jumlah penghuni aktif, serta daftar keluhan fasilitas yang menunggu penanganan dapat dipantau dalam satu layar.
 
 Grafik tren bulanan turut disertakan untuk memantau pendapatan harian pada Gambar 4.26.
@@ -1133,7 +1118,9 @@ Deretan kartu indikator di bagian atas Gambar 4.26 merangkum persentase okupansi
 <br>
 
 3. Implementasi Antarmuka Manajemen Kamar  
-Pengelolaan inventaris seluruh 32 unit kamar sewa Asri Boarding House dipusatkan pada halaman manajemen kamar. Penjaga kost berwenang menambahkan data unit baru, memperbarui status ketersediaan ruang, serta menyesuaikan tarif sewa dan rincian perabot pada tiap kategori kamar. Pemusatan status kamar pada Gambar 4.27 ini menutup celah terjadinya benturan pesanan ganda (*double booking*).
+Pengelolaan inventaris seluruh 32 unit kamar sewa Asri Boarding House dipusatkan pada halaman manajemen kamar. Penjaga kost berwenang menambahkan data unit baru, memperbarui status ketersediaan ruang, serta menyesuaikan tarif sewa dan rincian perabot pada tiap kategori kamar.
+
+Pemusatan status kamar pada Gambar 4.27 ini menutup celah terjadinya benturan pesanan ganda (*double booking*).
 
 <div align="center">
 
@@ -1143,7 +1130,7 @@ Pengelolaan inventaris seluruh 32 unit kamar sewa Asri Boarding House dipusatkan
 
 </div>
 
-Tabel inventaris dalam Gambar 4.27 memuat nomor unit kamar, kategori tipe kamar (VIP, Deluxe, atau Standar), posisi lantai, tarif sewa bulanan, serta lencana ketersediaan unit. Bagian atas tabel menyediakan tombol kuning **"Tambah Kamar Baru"** bersama kolom pencarian dan penyaring unit kosong, sedangkan ujung kanan setiap baris menampilkan tombol **"Edit"** dan **"Hapus"**.
+Tabel inventaris dalam Gambar 4.27 memuat nomor unit kamar, kategori tipe kamar (VIP, Deluxe, atau Standar), posisi lantai, tarif sewa bulanan, serta lencana ketersediaan unit. Bagian atas tabel menyediakan tombol kuning "Tambah Kamar Baru" bersama kolom pencarian dan penyaring unit kosong, sedangkan ujung kanan setiap baris menampilkan tombol "Edit" dan "Hapus".
 
 <br>
 
@@ -1160,7 +1147,7 @@ Pengelola juga dapat mengatur urutan tampil kartu fasilitas melalui halaman Gamb
 
 </div>
 
-Daftar sarana pada Gambar 4.28 menyajikan nama fasilitas umum, uraian fungsi ruang, ikon kategori, serta pratinjau foto dokumentasinya dalam bentuk tabel. Bagian kepala tabel dilengkapi tombol **"Tambah Fasilitas"** beserta kolom pencarian kata kunci. Apabila suatu fasilitas sedang menjalani perbaikan fisik, admin dapat menonaktifkan status tampilnya melalui kolom aksi di sisi kanan tabel.
+Daftar sarana pada Gambar 4.28 menyajikan nama fasilitas umum, uraian fungsi ruang, ikon kategori, serta pratinjau foto dokumentasinya dalam bentuk tabel. Bagian kepala tabel dilengkapi tombol "Tambah Fasilitas" beserta kolom pencarian kata kunci. Apabila suatu fasilitas sedang menjalani perbaikan fisik, admin dapat menonaktifkan status tampilnya melalui kolom aksi di sisi kanan tabel.
 
 <br>
 
@@ -1175,7 +1162,7 @@ Seluruh biodata penghuni yang sedang aktif menempati kamar di Asri Boarding Hous
 
 </div>
 
-Tabel daftar penghuni dalam Gambar 4.29 menampilkan nama lengkap penyewa, nomor WhatsApp aktif, unit kamar yang dihuni, tanggal mulai masuk, serta lencana berstatus **"Aktif"**. Pencarian data penghuni tertentu dipermudah melalui kolom kata kunci dan penyaring lantai di atas tabel, sedangkan tombol **"Detail"** pada sisi kanan membuka arsip foto KTP beserta riwayat pembayaran sewanya.
+Tabel daftar penghuni dalam Gambar 4.29 menampilkan nama lengkap penyewa, nomor WhatsApp aktif, unit kamar yang dihuni, tanggal mulai masuk, serta lencana berstatus "Aktif". Pencarian data penghuni tertentu dipermudah melalui kolom kata kunci dan penyaring lantai di atas tabel, sedangkan tombol "Detail" pada sisi kanan membuka arsip foto KTP beserta riwayat pembayaran sewanya.
 
 <br>
 
@@ -1192,7 +1179,7 @@ Pesanan kedaluwarsa dapat dibatalkan melalui modul verifikasi reservasi pada Gam
 
 </div>
 
-Rekapitulasi pengajuan pada Gambar 4.30 mencantumkan kode unik reservasi, nama pemohon, tipe kamar pilihan, rencana tanggal masuk, dan status pelunasan uang muka. Deretan tombol penyaring di atas tabel mengelompokkan pesanan berdasarkan status **"Menunggu Pembayaran"**, **"Terverifikasi"**, atau **"Dibatalkan"**, disertai tombol **"Konfirmasi"** di kolom kanan untuk mengaktifkan status penghuni setelah pemeriksaan fisik selesai.
+Rekapitulasi pengajuan pada Gambar 4.30 mencantumkan kode unik reservasi, nama pemohon, tipe kamar pilihan, rencana tanggal masuk, dan status pelunasan uang muka. Deretan tombol penyaring di atas tabel mengelompokkan pesanan berdasarkan status "Menunggu Pembayaran", "Terverifikasi", atau "Dibatalkan", disertai tombol "Konfirmasi" di kolom kanan untuk mengaktifkan status penghuni setelah pemeriksaan fisik selesai.
 
 <br>
 
@@ -1207,7 +1194,7 @@ Siklus penerbitan faktur sewa bulanan dan perhitungan denda keterlambatan dikend
 
 </div>
 
-Kartu **"Daftar Tagihan Bulanan Penyewa"** dalam Gambar 4.31 menampilkan nomor *invoice*, nama penghuni, nomor unit kamar, nominal tagihan beserta denda, tanggal jatuh tempo, dan lencana status pembayaran. Bagian atas tabel menyediakan tombol sinkronisasi tagihan serta kotak pencarian cepat, sedangkan tombol **"Detail"** pada tiap baris digunakan memeriksa komponen biaya atau mengirim ulang pengingat tagihan.
+Kartu "Daftar Tagihan Bulanan Penyewa" dalam Gambar 4.31 menampilkan nomor *invoice*, nama penghuni, nomor unit kamar, nominal tagihan beserta denda, tanggal jatuh tempo, dan lencana status pembayaran. Bagian atas tabel menyediakan tombol sinkronisasi tagihan serta kotak pencarian cepat, sedangkan tombol "Detail" pada tiap baris digunakan memeriksa komponen biaya atau mengirim ulang pengingat tagihan.
 
 <br>
 
@@ -1224,7 +1211,7 @@ Setiap kas keluar mencatat peruntukan dana dan staf pencatat pada Gambar 4.32.
 
 </div>
 
-Halaman pencatatan pada Gambar 4.32 memadukan kartu akumulasi pengeluaran bulan berjalan di bagian atas dengan tabel riwayat kas keluar di bagian bawah. Tabel tersebut merinci tanggal transaksi, kategori biaya, uraian penggunaan dana, nominal pengeluaran, serta staf pencatat, dilengkapi tombol **"Tambah Biaya Operasional"** untuk membukukan nota belanja baru.
+Halaman pencatatan pada Gambar 4.32 memadukan kartu akumulasi pengeluaran bulan berjalan di bagian atas dengan tabel riwayat kas keluar di bagian bawah. Tabel tersebut merinci tanggal transaksi, kategori biaya, uraian penggunaan dana, nominal pengeluaran, serta staf pencatat, dilengkapi tombol "Tambah Biaya Operasional" untuk membukukan nota belanja baru.
 
 <br>
 
@@ -1239,7 +1226,7 @@ Modul laporan pemasukan mengolah seluruh aliran dana sewa dari Midtrans maupun s
 
 </div>
 
-Tiga kartu metrik di bagian atas Gambar 4.33 menyandingkan pendapatan kotor, biaya operasional, dan laba bersih. Area bawah halaman menampilkan grafik tren pendapatan bulanan dan tabel mutasi kas berpenyaring tanggal, dilengkapi tombol **"Ekspor Excel"** serta **"Unduh PDF"** untuk pencetakan arsip.
+Tiga kartu metrik di bagian atas Gambar 4.33 menyandingkan pendapatan kotor, biaya operasional, dan laba bersih. Area bawah halaman menampilkan grafik tren pendapatan bulanan dan tabel mutasi kas berpenyaring tanggal, dilengkapi tombol "Ekspor Excel" serta "Unduh PDF" untuk pencetakan arsip.
 
 <br>
 
@@ -1256,11 +1243,11 @@ Perubahan status pengerjaan admin langsung tampil di akun pelapor melalui Gambar
 
 </div>
 
-Tabel tiket aduan dalam Gambar 4.34 merangkum nama penghuni pelapor, nomor unit kamar, kategori kerusakan sarana, tanggal pengajuan, dan lencana progres penanganan. Panel penyaring di atas tabel membantu pemilahan laporan berstatus baru masuk, sedangkan tombol aksi di sisi kanan membuka lampiran foto kerusakan sekaligus memperbarui status tiket menjadi **"Diproses"** atau **"Selesai"**.
+Tabel tiket aduan dalam Gambar 4.34 merangkum nama penghuni pelapor, nomor unit kamar, kategori kerusakan sarana, tanggal pengajuan, dan lencana progres penanganan. Panel penyaring di atas tabel membantu pemilahan laporan berstatus baru masuk, sedangkan tombol aksi di sisi kanan membuka lampiran foto kerusakan sekaligus memperbarui status tiket menjadi "Diproses" atau "Selesai".
 
 <br>
 
-11. Implementasi Antarmuka Manajemen Fitur *Chat Guest*  
+11. Implementasi Antarmuka Manajemen Fitur Chat Guest  
 Pertanyaan calon penyewa yang dikirimkan melalui *widget* obrolan di halaman publik diteruskan ke antarmuka manajemen fitur *chat guest* pada dasbor pengelola. Ruang pesan dua arah pada Gambar 4.35 ini memudahkan penjaga kost menanggapi pertanyaan ketersediaan kamar maupun jadwal survei lokasi tanpa berpindah perangkat.
 
 <div align="center">
@@ -1278,7 +1265,7 @@ Layar pengelolaan pada Gambar 4.35 terbagi menjadi daftar antrean pesan pengunju
 ### 4.2.4 Implementasi Penyewa Aktif
 Tujuh antarmuka layanan mandiri pada subbab penutup ini dirancang khusus bagi penghuni resmi Asri Boarding House selama masa kontraknya berlangsung. Melalui portal tersebut, penghuni dapat memantau sisa masa sewa, melunasi tagihan bulanan via Midtrans, memperbarui kontak profil, memeriksa riwayat transaksi, mengajukan keluhan fasilitas berfoto, serta mengunduh kuitansi PDF resmi.
 
-1. Implementasi Antarmuka *Login* Penyewa Aktif  
+1. Implementasi Antarmuka Login Penyewa Aktif  
 Penghuni yang telah resmi menempati unit kamar mengakses portal layanan mandiri melalui halaman *login* penyewa aktif. Pemisahan jalur autentikasi ini mengarahkan penghuni langsung menuju ruang pengelolaan tagihan bulanan tanpa melewati alur reservasi awal lagi.
 
 Enkripsi sesi melindungi kerahasiaan tagihan dan biodata penghuni pada Gambar 4.36.
@@ -1291,11 +1278,11 @@ Enkripsi sesi melindungi kerahasiaan tagihan dan biodata penghuni pada Gambar 4.
 
 </div>
 
-Formulir autentikasi dalam Gambar 4.36 tampil menggunakan kartu *Neo-Brutalism* berlatar kuning cerah dengan tajuk **"Masuk Portal Penghuni Aktif"**. Penghuni cukup mengisi kolom alamat *email* beserta kata sandi terdaftar, mencentang opsi pengingat sesi apabila diperlukan, lalu menekan tombol biru **"Masuk ke Portal"** untuk membuka dasbor hunian.
+Formulir autentikasi dalam Gambar 4.36 tampil menggunakan kartu *Neo-Brutalism* berlatar kuning cerah dengan tajuk "Masuk Portal Penghuni Aktif". Penghuni cukup mengisi kolom alamat *email* beserta kata sandi terdaftar, mencentang opsi pengingat sesi apabila diperlukan, lalu menekan tombol biru "Masuk ke Portal" untuk membuka dasbor hunian.
 
 <br>
 
-2. Implementasi Antarmuka *Dashboard* Penyewa  
+2. Implementasi Antarmuka Dashboard Penyewa  
 Ringkasan informasi hunian dan status kewajiban sewa bagi masing-masing penghuni disajikan secara terpusat pada halaman dasbor penyewa. Nomor unit kamar yang ditempati, sisa masa kontrak, nominal tagihan bulan berjalan, hingga papan pengumuman pengelola ditata ke dalam pintasan kartu pada Gambar 4.37.
 
 <div align="center">
@@ -1306,7 +1293,7 @@ Ringkasan informasi hunian dan status kewajiban sewa bagi masing-masing penghuni
 
 </div>
 
-Baris teratas pada Gambar 4.37 menampilkan sapaan nama penghuni berdampingan dengan kartu nomor unit kamar, kategori kamar, dan tanggal jatuh tempo berikutnya. Kartu pemberitahuan tagihan berwarna kuning di bagian tengah dilengkapi tombol **"Bayar Tagihan Sekarang"**, sedangkan area bawahnya memuat pintasan pengajuan keluhan sarana, arsip kuitansi PDF, serta pengumuman indekos.
+Baris teratas pada Gambar 4.37 menampilkan sapaan nama penghuni berdampingan dengan kartu nomor unit kamar, kategori kamar, dan tanggal jatuh tempo berikutnya. Kartu pemberitahuan tagihan berwarna kuning di bagian tengah dilengkapi tombol "Bayar Tagihan Sekarang", sedangkan area bawahnya memuat pintasan pengajuan keluhan sarana, arsip kuitansi PDF, serta pengumuman indekos.
 
 <br>
 
@@ -1323,7 +1310,7 @@ Tombol pembayaran halaman ini terhubung langsung ke Midtrans Snap pada Gambar 4.
 
 </div>
 
-Kartu tagihan dalam Gambar 4.38 memuat nomor *invoice*, periode bulan penagihan, total kewajiban bayar, tanggal jatuh tempo, serta lencana kuning **"Belum Dibayar"** bagi faktur aktif. Penekanan tombol hijau **"Bayar Tagihan"** di bagian bawah kartu langsung menampilkan jendela *pop-up* Midtrans Snap guna menyelesaikan transfer bank atau pembayaran dompet digital.
+Kartu tagihan dalam Gambar 4.38 memuat nomor *invoice*, periode bulan penagihan, total kewajiban bayar, tanggal jatuh tempo, serta lencana kuning "Belum Dibayar" bagi faktur aktif. Penekanan tombol hijau "Bayar Tagihan" di bagian bawah kartu langsung menampilkan jendela *pop-up* Midtrans Snap guna menyelesaikan transfer bank atau pembayaran dompet digital.
 
 <br>
 
@@ -1338,7 +1325,7 @@ Pembaruan nomor kontak pribadi maupun pengaturan keamanan kata sandi akun dapat 
 
 </div>
 
-Tata letak pada Gambar 4.39 membagi halaman menjadi kartu biodata penghuni di sisi kiri dan formulir pengaturan keamanan di sisi kanan. Kartu biodata menampilkan foto profil, nama lengkap, NIK, nomor WhatsApp, serta kontak darurat wali yang sebagian digitnya disamarkan demi privasi. Adapun panel kanan menyediakan kolom pembaruan kata sandi bertombol kuning **"Simpan Perubahan"**.
+Tata letak pada Gambar 4.39 membagi halaman menjadi kartu biodata penghuni di sisi kiri dan formulir pengaturan keamanan di sisi kanan. Kartu biodata menampilkan foto profil, nama lengkap, NIK, nomor WhatsApp, serta kontak darurat wali yang sebagian digitnya disamarkan demi privasi. Adapun panel kanan menyediakan kolom pembaruan kata sandi bertombol kuning "Simpan Perubahan".
 
 <br>
 
@@ -1355,7 +1342,7 @@ Arsip mutasi pada Gambar 4.40 memudahkan pengunduhan ulang kuitansi kapan saja.
 
 </div>
 
-Tabel riwayat dalam Gambar 4.40 mencantumkan tanggal pelunasan, kode pesanan, saluran *Virtual Account* atau dompet digital yang digunakan, nominal transaksi, serta lencana hijau **"Berhasil"** pada setiap barisnya. Bagian ujung kanan masing-masing baris menyediakan tombol biru **"Cetak Nota"** untuk mengunduh salinan kuitansi resmi berformat PDF.
+Tabel riwayat dalam Gambar 4.40 mencantumkan tanggal pelunasan, kode pesanan, saluran *Virtual Account* atau dompet digital yang digunakan, nominal transaksi, serta lencana hijau "Berhasil" pada setiap barisnya. Bagian ujung kanan masing-masing baris menyediakan tombol biru "Cetak Nota" untuk mengunduh salinan kuitansi resmi berformat PDF.
 
 <br>
 
@@ -1370,7 +1357,7 @@ Kerusakan fasilitas di dalam kamar maupun area bersama dapat dilaporkan langsung
 
 </div>
 
-Formulir **"Tambah Laporan Keluhan"** pada bagian atas Gambar 4.41 menyediakan pilihan kategori sarana, kolom uraian masalah, dan bidang unggah foto bukti kerusakan. Bagian bawah halaman menyajikan tabel riwayat aduan yang pernah dikirimkan penghuni lengkap dengan lencana status tindak lanjut perbaikan dari pihak pengelola.
+Formulir "Tambah Laporan Keluhan" pada bagian atas Gambar 4.41 menyediakan pilihan kategori sarana, kolom uraian masalah, dan bidang unggah foto bukti kerusakan. Bagian bawah halaman menyajikan tabel riwayat aduan yang pernah dikirimkan penghuni lengkap dengan lencana status tindak lanjut perbaikan dari pihak pengelola.
 
 <br>
 
@@ -1387,7 +1374,7 @@ Ukuran proporsional nota pada Gambar 4.42 mencegah teks terpotong saat dicetak.
 
 </div>
 
-Dokumen kuitansi digital dalam Gambar 4.42 memuat kepala surat resmi Asri Boarding House beserta alamat lengkapnya di kawasan Tembalang. Bagian isi nota mencantumkan nomor referensi transaksi, tanggal pembayaran, nomor unit kamar, nama penyewa yang disamarkan sebagian, serta nominal Rp 750.000 berstempel **"LUNAS"** di bagian tengah. Kaki halaman turut menyertakan keterangan verifikasi otomatis beserta kode unik keabsahan transaksi.
+Dokumen kuitansi digital dalam Gambar 4.42 memuat kepala surat resmi Asri Boarding House beserta alamat lengkapnya di kawasan Tembalang. Bagian isi nota mencantumkan nomor referensi transaksi, tanggal pembayaran, nomor unit kamar, nama penyewa yang disamarkan sebagian, serta nominal Rp 750.000 berstempel "LUNAS" di bagian tengah. Kaki halaman turut menyertakan keterangan verifikasi otomatis beserta kode unik keabsahan transaksi.
 
 <br>
 
@@ -1440,7 +1427,7 @@ Persaingan akses tulis data saat dua pemohon memilih kamar yang sama pada detik 
 
 </div>
 
-Seluruh tahapan pembuatan reservasi baru dibungkus dalam satu blok transaksi basis data pada Gambar 4.45. Metode *lockForUpdate()* menahan baris kamar terpilih dari akses tulis sesi lain hingga validasi jadwal selesai dieksekusi. Apabila kamar tersebut terbukti telah terisi lebih dahulu, sistem langsung membatalkan transaksi disertai pesan peringatan.
+Seluruh tahapan pembuatan reservasi baru dibungkus dalam satu blok transaksi basis data pada Gambar 4.45. Metode `lockForUpdate()` menahan baris kamar terpilih dari akses tulis sesi lain hingga validasi jadwal selesai dieksekusi. Apabila kamar tersebut terbukti telah terisi lebih dahulu, sistem langsung membatalkan transaksi disertai pesan peringatan.
 
 <br>
 
@@ -1455,7 +1442,7 @@ Status ketersediaan fisik ke-32 unit kamar diuji ulang melalui algoritma pendete
 
 </div>
 
-Dua kueri penyaring pada Gambar 4.46 bekerja secara berurutan memeriksa irisan jadwal sewa unit kamar terkait. Apabila ditemukan tumpang tindih tanggal pada tabel reservasi aktif maupun tabel kontrak penghuni, fungsi langsung mengembalikan nilai logika *true* untuk menolak pengajuan sewa baru.
+Dua kueri penyaring pada Gambar 4.46 bekerja secara berurutan memeriksa irisan jadwal sewa unit kamar terkait. Apabila ditemukan tumpang tindih tanggal pada tabel reservasi aktif maupun tabel kontrak penghuni, fungsi langsung mengembalikan nilai logika `true` untuk menolak pengajuan sewa baru.
 
 <br>
 
@@ -1488,7 +1475,7 @@ Pengendali *webhook callback* Midtrans memperbarui status pelunasan tagihan seca
 
 </div>
 
-Pemeriksaan keaslian tanda tangan digital dalam Gambar 4.48 menggunakan fungsi *hash_equals()* untuk menutup celah serangan *timing attack*. Sistem selanjutnya memeriksa status faktur terdahulu guna menjaga sifat idempoten dari pencatatan ganda sebelum memperbarui status tagihan menjadi lunas di basis data lokal.
+Pemeriksaan keaslian tanda tangan digital dalam Gambar 4.48 menggunakan fungsi `hash_equals()` untuk menutup celah serangan *timing attack*. Sistem selanjutnya memeriksa status faktur terdahulu guna menjaga sifat idempoten dari pencatatan ganda sebelum memperbarui status tagihan menjadi lunas di basis data lokal.
 
 <br>
 
@@ -1506,7 +1493,7 @@ Penerbitan tagihan rutin tanggal 10 serta pembersihan pesanan kedaluwarsa dikend
 
 </div>
 
-Konfigurasi pada Gambar 4.49 menjadwalkan perintah penerbitan faktur sewa bulanan setiap tanggal 1 pukul 00:05 WIB. Pemeriksaan tunggakan dijalankan setiap pukul 01:00 WIB untuk menandai masa tenggang setelah tanggal 10 dan mengenakan denda *flat* 5% satu kali saat melintasi pergantian bulan. Rantai metode *withoutOverlapping()* turut diterapkan agar eksekusi penjadwal tidak berjalan tumpang tindih.
+Konfigurasi pada Gambar 4.49 menjadwalkan perintah penerbitan faktur sewa bulanan setiap tanggal 1 pukul 00:05 WIB. Pemeriksaan tunggakan dijalankan setiap pukul 01:00 WIB untuk menandai masa tenggang setelah tanggal 10 dan mengenakan denda *flat* 5% satu kali saat melintasi pergantian bulan. Rantai metode `withoutOverlapping()` turut diterapkan agar eksekusi penjadwal tidak berjalan tumpang tindih.
 
 <br>
 
@@ -1536,7 +1523,7 @@ Dokumen faktur sewa resmi beserta rincian kuitansi digital dikirimkan ke alamat 
 
 </div>
 
-Kelas pengirim surat pada Gambar 4.51 mengimplementasikan antarmuka *ShouldQueue* agar pengiriman berkas ditangani secara asinkron oleh pekerja antrean *server*. Metode *envelope()* merakit subjek surat resmi bernomor faktur penghuni, sedangkan metode *content()* memadukan rincian sewa pokok, biaya denda, dan tautan portal ke dalam templat tampilan *email*.
+Kelas pengirim surat pada Gambar 4.51 mengimplementasikan antarmuka `ShouldQueue` agar pengiriman berkas ditangani secara asinkron oleh pekerja antrean *server*. Metode `envelope()` merakit subjek surat resmi bernomor faktur penghuni, sedangkan metode `content()` memadukan rincian sewa pokok, biaya denda, dan tautan portal ke dalam templat tampilan *email*.
 
 <br>
 
@@ -1793,7 +1780,7 @@ Pengujian bersama Sindhu dalam Tabel 4.7 menghasilkan skor kepuasan 8,0 dari ska
 
 <br>
 
-**Kesimpulan Wawancara:** Secara akumulatif, evaluasi wawancara dari keenam narasumber menghasilkan skor kepuasan 9,5 pada penjaga kost dan rata-rata 8,0 pada kelima penghuni dari skala maksimal 10. Pekerjaan penutupan buku bulanan pengelola kini selesai dalam hitungan detik tanpa selisih kas fisik, sedangkan mahasiswa penghuni terbantu oleh kemudahan reservasi jarak jauh dan pembayaran *Virtual Account* Midtrans berkuitansi PDF resmi. Sejumlah masukan pengembangan turut dihimpun dari evaluasi ini, meliputi pengingat WhatsApp H-3 bertautan bayar langsung, aplikasi *mobile* berfitur tur panduan awal, serta kontrak sewa digital.
+Kesimpulan Wawancara: Secara akumulatif, evaluasi wawancara dari keenam narasumber menghasilkan skor kepuasan 9,5 pada penjaga kost dan rata-rata 8,0 pada kelima penghuni dari skala maksimal 10. Pekerjaan penutupan buku bulanan pengelola kini selesai dalam hitungan detik tanpa selisih kas fisik, sedangkan mahasiswa penghuni terbantu oleh kemudahan reservasi jarak jauh dan pembayaran *Virtual Account* Midtrans berkuitansi PDF resmi. Sejumlah masukan pengembangan turut dihimpun dari evaluasi ini, meliputi pengingat WhatsApp H-3 bertautan bayar langsung, aplikasi *mobile* berfitur tur panduan awal, serta kontrak sewa digital.
 
 <br>
 
@@ -1836,62 +1823,62 @@ Berdasarkan hasil pengujian fungsional dan evaluasi pengguna di lapangan, pengem
 
 <br>
 
-[1] A. Cornellya and H. Afriyadi, “Perancangan Sistem Informasi Pemesanan pada Kost Tya Berbasis Web Menggunakan Framework Laravel,” *PESHUM J. Pendidikan, Sos. dan Hum.*, vol. 4, no. 6, pp. 10360-10369, 2025, doi: [10.56799/peshum.v4i6.11777](https://doi.org/10.56799/peshum.v4i6.11777).
+[1] A. Cornellya and H. Afriyadi, “Perancangan Sistem Informasi Pemesanan pada Kost Tya Berbasis Web Menggunakan Framework Laravel,” *PESHUM J. Pendidikan, Sos. dan Hum.*, vol. 4, no. 6, pp. 10360–10369, 2025, doi: 10.56799/peshum.v4i6.11777.
 
-[2] C. Nizar, “Rancang Bangun Sistem Informasi Sewa Rumah Kost (E-Kost) Berbasis Website,” *J. Sist. Inf. dan Sains Teknol.*, vol. 3, no. 1, pp. 1-10, 2021, doi: [10.31326/sistek.v3i1.852](https://doi.org/10.31326/sistek.v3i1.852).
+[2] C. Nizar, “Rancang Bangun Sistem Informasi Sewa Rumah Kost (E-Kost) Berbasis Website,” *J. Sist. Inf. dan Sains Teknol.*, vol. 3, no. 1, pp. 1–10, 2021, doi: 10.31326/sistek.v3i1.852.
 
-[3] E. J. Malaikosa and P. Mokola, “Sistem Informasi Monitoring Rumah Kos dan Pembayarannya Berbasis Web Menggunakan Metode Rapid Application Development,” *JSiI (Jurnal Sist. Informasi)*, vol. 11, no. 1, pp. 21-26, 2024, doi: [10.30656/jsii.v11i1.8222](https://doi.org/10.30656/jsii.v11i1.8222).
+[3] E. J. Malaikosa and P. Mokola, “Sistem Informasi Monitoring Rumah Kos dan Pembayarannya Berbasis Web Menggunakan Metode Rapid Application Development,” *JSiI (Jurnal Sist. Informasi)*, vol. 11, no. 1, pp. 21–26, 2024, doi: 10.30656/jsii.v11i1.8222.
 
-[4] R. Sutisna and F. Aziz, “Perancangan Sistem Penyewaan Alat Event Berbasis Website Menggunakan Midtrans sebagai Integrasi Payment Gateway pada PT. Bangbewe Production,” *REMIK Ris. dan E-Jurnal Manaj. Inform. Komput.*, vol. 9, no. 1, pp. 317-325, 2025, doi: [10.33395/remik.v9i1.14498](https://doi.org/10.33395/remik.v9i1.14498).
+[4] R. Sutisna and F. Aziz, “Perancangan Sistem Penyewaan Alat Event Berbasis Website Menggunakan Midtrans sebagai Integrasi Payment Gateway pada PT. Bangbewe Production,” *REMIK Ris. dan E-Jurnal Manaj. Inform. Komput.*, vol. 9, no. 1, pp. 317–325, 2025, doi: 10.33395/remik.v9i1.14498.
 
-[5] L. Hakim, S. P. Kristanto, M. N. Shodiq, and E. Amaliyah, “Aplikasi Penerimaan dan Pengeluaran Kas Berbasis Web dan WhatsApp Gateway,” *J. Tekno Kompak*, vol. 15, no. 1, pp. 13-24, 2021, doi: [10.33365/jtk.v15i1.900](https://doi.org/10.33365/jtk.v15i1.900).
+[5] L. Hakim, S. P. Kristanto, M. N. Shodiq, and E. Amaliyah, “Aplikasi Penerimaan dan Pengeluaran Kas Berbasis Web dan WhatsApp Gateway,” *J. Tekno Kompak*, vol. 15, no. 1, pp. 13–24, 2021, doi: 10.33365/jtk.v15i1.900.
 
-[6] A. Syahputra, R. Wiranti, and W. Astita, “Peran Sistem Informasi Manajemen Organisasi Dalam Pengambilan Keputusan,” *J. Manaj. Sist. Inf.*, vol. 1, no. 1, pp. 26-31, 2022, doi: [10.35870/jmasif.v1i1.67](https://doi.org/10.35870/jmasif.v1i1.67).
+[6] A. Syahputra, R. Wiranti, and W. Astita, “Peran Sistem Informasi Manajemen Organisasi Dalam Pengambilan Keputusan,” *J. Manaj. Sist. Inf.*, vol. 1, no. 1, pp. 26–31, 2022, doi: 10.35870/jmasif.v1i1.67.
 
-[7] J. K. Aditya and A. T. Hidayat, “Sistem Informasi Manajemen Kos Berbasis Web Menggunakan Metode Blackbox: (Studi Kasus: Kos Putri Humba),” *JUSIM (Jurnal Sist. Inf. Musirawas)*, vol. 10, no. 2, pp. 229-241, 2025, doi: [10.32767/jusim.v10i2.2782](https://doi.org/10.32767/jusim.v10i2.2782).
+[7] J. K. Aditya and A. T. Hidayat, “Sistem Informasi Manajemen Kos Berbasis Web Menggunakan Metode Blackbox: (Studi Kasus: Kos Putri Humba),” *JUSIM (Jurnal Sist. Inf. Musirawas)*, vol. 10, no. 2, pp. 229–241, 2025, doi: 10.32767/jusim.v10i2.2782.
 
-[8] I. A. Nurhasanah, M. Brilliant, K. Reni, and A. Mulyanto, “Analisis Perancangan E-Business B2C (Business to Consumer) Upaya Digitalisasi Pengembangan UMKM (Studi Kasus : Kabupaten Pesawaran, Indonesia),” *J. Nas. Pendidik. Tek. Inform. JANAPATI*, vol. 11, no. 3, pp. 236–248, 2022, doi: [10.23887/janapati.v11i3.49787](https://doi.org/10.23887/janapati.v11i3.49787).
+[8] I. A. Nurhasanah, M. Brilliant, K. Reni, and A. Mulyanto, “Analisis Perancangan E-Business B2C (Business to Consumer) Upaya Digitalisasi Pengembangan UMKM (Studi Kasus : Kabupaten Pesawaran, Indonesia),” *J. Nas. Pendidik. Tek. Inform. JANAPATI*, vol. 11, no. 3, pp. 236–248, 2022, doi: 10.23887/janapati.v11i3.49787.
 
-[9] E. Y. Sutrisno, A. C. Hidayat, and A. Sutanto, “Pemanfaatan E-Commerce dan Property Management System Dalam Kegiatan Bisnis Perhotelan di Era Revolusi Industri 4.0,” *J. Kepariwisataan Indones.*, vol. 17, no. 1, pp. 85–98, 2023, doi: [10.47608/jki.v17i12023.85-98](https://doi.org/10.47608/jki.v17i12023.85-98).
+[9] E. Y. Sutrisno, A. C. Hidayat, and A. Sutanto, “Pemanfaatan E-Commerce dan Property Management System Dalam Kegiatan Bisnis Perhotelan di Era Revolusi Industri 4.0,” *J. Kepariwisataan Indones.*, vol. 17, no. 1, pp. 85–98, 2023, doi: 10.47608/jki.v17i12023.85-98.
 
-[10] W. Wahyudin and S. Bela, “Rancang Bangun Sistem Informasi Inventory Stock Barang Berbasis Web,” *J. Tek. Komput.*, vol. 7, no. 2, pp. 208–214, 2021, doi: [10.31294/jtk.v7i2.10683](https://doi.org/10.31294/jtk.v7i2.10683).
+[10] W. Wahyudin and S. Bela, “Rancang Bangun Sistem Informasi Inventory Stock Barang Berbasis Web,” *J. Tek. Komput.*, vol. 7, no. 2, pp. 208–214, 2021, doi: 10.31294/jtk.v7i2.10683.
 
-[11] Y. Anggraini, D. Pasha, D. Damayanti, and A. Setiawan, “Sistem Informasi Penjualan Sepeda Berbasis Web Menggunakan Framework CodeIgniter,” *J. Teknol. dan Sist. Inf.*, vol. 1, no. 2, pp. 64–70, 2020, doi: [10.33365/jtsi.v1i2.236](https://doi.org/10.33365/jtsi.v1i2.236).
+[11] Y. Anggraini, D. Pasha, D. Damayanti, and A. Setiawan, “Sistem Informasi Penjualan Sepeda Berbasis Web Menggunakan Framework CodeIgniter,” *J. Teknol. dan Sist. Inf.*, vol. 1, no. 2, pp. 64–70, 2020, doi: 10.33365/jtsi.v1i2.236.
 
-[12] A. R. Setiawan, M. Asfi, A. Sevtiana, S. Pranata, and W. E. Septian, “Design System pada Perancangan Antarmuka Perangkat Lunak Sistem Akses Digital,” *J. Teknol. Terpadu*, vol. 9, no. 1, pp. 56–64, 2023, doi: [10.54914/jtt.v9i1.619](https://doi.org/10.54914/jtt.v9i1.619).
+[12] A. R. Setiawan, M. Asfi, A. Sevtiana, S. Pranata, and W. E. Septian, “Design System pada Perancangan Antarmuka Perangkat Lunak Sistem Akses Digital,” *J. Teknol. Terpadu*, vol. 9, no. 1, pp. 56–64, 2023, doi: 10.54914/jtt.v9i1.619.
 
-[13] O. N. Faizah, N. R. Oktadini, B. W. Putra, P. E. Sevtiyuni, P. Putra, and A. Meiriza, “UI/UX Design of Web-based Software License Management System using User-Centered Design and System Usability Scale,” *J. Nas. Teknol. dan Sist. Inf.*, vol. 9, no. 3, pp. 255–263, 2023, doi: [10.25077/TEKNOSI.v9i3.2023.255-263](https://doi.org/10.25077/TEKNOSI.v9i3.2023.255-263).
+[13] O. N. Faizah, N. R. Oktadini, B. W. Putra, P. E. Sevtiyuni, P. Putra, and A. Meiriza, “UI/UX Design of Web-based Software License Management System using User-Centered Design and System Usability Scale,” *J. Nas. Teknol. dan Sist. Inf.*, vol. 9, no. 3, pp. 255–263, 2023, doi: 10.25077/TEKNOSI.v9i3.2023.255-263.
 
-[14] L. Rahmawati and Sumarsono, “Desain Pengembangan Website dengan Arsitektur Model View Controller pada Framework Laravel,” *J. Teknol. dan Sist. Inf. Bisnis*, vol. 6, no. 4, pp. 785–790, 2024, doi: [10.47233/jteksis.v6i4.1497](https://doi.org/10.47233/jteksis.v6i4.1497).
+[14] L. Rahmawati and Sumarsono, “Desain Pengembangan Website dengan Arsitektur Model View Controller pada Framework Laravel,” *J. Teknol. dan Sist. Inf. Bisnis*, vol. 6, no. 4, pp. 785–790, 2024, doi: 10.47233/jteksis.v6i4.1497.
 
-[15] A. Prakarsya, L. Rahmadi, and M. S. Nurfatih, “Implementasi Konsep Model View Controller Pada Pengembangan Aplikasi Web Menggunakan Framework Laravel,” *SISKOMTI J. Sist. Inf. Komput. dan Teknol. Inf.*, vol. 5, no. 1, pp. 8–15, 2023, doi: [10.54342/agyr3903](https://doi.org/10.54342/agyr3903).
+[15] A. Prakarsya, L. Rahmadi, and M. S. Nurfatih, “Implementasi Konsep Model View Controller Pada Pengembangan Aplikasi Web Menggunakan Framework Laravel,” *SISKOMTI J. Sist. Inf. Komput. dan Teknol. Inf.*, vol. 5, no. 1, pp. 8–15, 2023, doi: 10.54342/agyr3903.
 
-[16] Y. Adisa and M. I. P. Nasution, “Konsep Dan Peran Sistem Manajemen Basis Data Relasional Pada Sistem Informasi Manajemen,” *MASIP J. Manaj. Adm. Bisnis dan Publik Terapan*, vol. 1, no. 3, pp. 76–83, 2023, doi: [10.59061/masip.v1i3.314](https://doi.org/10.59061/masip.v1i3.314).
+[16] Y. Adisa and M. I. P. Nasution, “Konsep Dan Peran Sistem Manajemen Basis Data Relasional Pada Sistem Informasi Manajemen,” *MASIP J. Manaj. Adm. Bisnis dan Publik Terap.*, vol. 1, no. 3, pp. 76–83, 2023, doi: 10.59061/masip.v1i3.314.
 
-[17] D. F. M. Dina, “Normalisasi Database Rancangan Sistem Penyewaan Buku Berbayar,” *Computing Insight J. Comput. Sci.*, vol. 4, no. 1, pp. 56–61, 2024, doi: [10.30651/comp_insight.v4i1.15814](https://doi.org/10.30651/comp_insight.v4i1.15814).
+[17] D. F. M. Dina, “Normalisasi Database Rancangan Sistem Penyewaan Buku Berbayar,” *Comput. Insight J. Comput. Sci.*, vol. 4, no. 1, pp. 56–61, 2024, doi: 10.30651/comp_insight.v4i1.15814.
 
-[18] J. V. Dachi and J. Suhada, “Implementasi Basis Data Sederhana Menggunakan MySQL/PostgreSQL,” *Router J. Tek. Inform. dan Terap.*, vol. 3, no. 1, pp. 49–59, 2025, doi: [10.62951/router.v3i1.621](https://doi.org/10.62951/router.v3i1.621).
+[18] J. V Dachi and J. Suhada, “Implementasi Basis Data Sederhana Menggunakan MySQL/PostgreSQL,” *Router J. Tek. Inform. dan Ter.*, vol. 3, no. 1, pp. 49–59, 2025, doi: 10.62951/router.v3i1.621.
 
-[19] I. Thoib, B. P. Candra, N. Sururi, and D. S. Nugraha, “Perbandingan Performa Pencarian Data Berbasis Teks dengan Dan Tanpa Full-text Index pada Basis Data MySQL,” *INSOLOGI J. Sains dan Teknol.*, vol. 3, no. 6, pp. 663–673, 2024, doi: [10.55123/insologi.v3i6.4596](https://doi.org/10.55123/insologi.v3i6.4596).
+[19] I. Thoib, B. P. Candra, N. Sururi, and D. S. Nugraha, “Perbandingan Performa Pencarian Data Berbasis Teks dengan Dan Tanpa Full-text Index pada Basis Data MySQL,” *INSOLOGI J. Sains dan Teknol.*, vol. 3, no. 6, pp. 663–673, 2024, doi: 10.55123/insologi.v3i6.4596.
 
-[20] M. Nurhayati and R. Setiawan, “Implementasi Payment Gateway Midtrans Pada Aplikasi Toko Mas Berbasis Web,” *J. Algoritma*, vol. 21, no. 2, pp. 366–377, 2024, doi: [10.33364/algoritma/v.21-2.1686](https://doi.org/10.33364/algoritma/v.21-2.1686).
+[20] M. Nurhayati and R. Setiawan, “Implementasi Payment Gateway Midtrans Pada Aplikasi Toko Mas Berbasis Web,” *J. Algoritm.*, vol. 21, no. 2, pp. 366–377, 2024, doi: 10.33364/algoritma/v.21-2.1686.
 
-[21] R. C. Buwono, R. Kartadie, and M. K. Ramadhan, “Perancangan dan Implementasi Sistem Payment Gateway MIDTRANS untuk UMKM Batik Lurik,” *INFOTECH J. Inform. dan Teknol.*, vol. 5, no. 2, pp. 228–238, 2024, doi: [10.37373/infotech.v5i2.1334](https://doi.org/10.37373/infotech.v5i2.1334).
+[21] R. C. Buwono, R. Kartadie, and M. K. Ramadhan, “Perancangan dan Implementasi Sistem Payment Gateway MIDTRANS untuk UMKM Batik Lurik,” *INFOTECH J. Inform. dan Teknol.*, vol. 5, no. 2, pp. 228–238, 2024, doi: 10.37373/infotech.v5i2.1334.
 
-[22] I. M. B. Waton, A. N. Weking, and B. Deta, “Penerapan Api Whatsapp Fonnte Untuk Sistem Pengingat Jadwal Bimbingan Tugas Akhir Mahasiswa Berbasis Web,” *J. Tek. Mesin, Elektro dan Ilmu Komput.*, vol. 5, no. 2, pp. 229–241, 2025, doi: [10.55606/teknik.v5i2.7614](https://doi.org/10.55606/teknik.v5i2.7614).
+[22] I. M. B. Waton, A. N. Weking, and B. Deta, “Penerapan Api Whatsapp Fonnte Untuk Sistem Pengingat Jadwal Bimbingan Tugas Akhir Mahasiswa Berbasis Web,” *J. Tek. Mesin, Elektro dan Ilmu Komput.*, vol. 5, no. 2, pp. 229–241, 2025, doi: 10.55606/teknik.v5i2.7614.
 
-[23] A. R. Manik, D. Kiswanto, M. B. Akbar, and J. Purba, “Academic Portal with MFA (WhatsApp OTP via Fonnte), Role-Based Access Control, and Logging System for Network Monitoring,” *J. Ilm. Sist. Inf.*, vol. 4, no. 3, pp. 674–687, 2025, doi: [10.51903/qwz6pt87](https://doi.org/10.51903/qwz6pt87).
+[23] A. R. Manik, D. Kiswanto, M. B. Akbar, and J. Purba, “Academic Portal with MFA (WhatsApp OTP via Fonnte), Role-Based Access Control, and Logging System for Network Monitoring,” *J. Ilm. Sist. Inf.*, vol. 4, no. 3, pp. 674–687, 2025, doi: 10.51903/qwz6pt87.
 
-[24] A. Harbani and A. Sidiyantoro, “Implementasi Simple Mail Transfer Protocol Relay Pada Mail Gateway Untuk Menentukan Konten Email Spam,” *TeknoIS J. Ilm. Teknol. Inf. dan Sains*, vol. 12, no. 1, pp. 57–66, 2022, doi: [10.36350/jbs.v12i1.130](https://doi.org/10.36350/jbs.v12i1.130).
+[24] A. Harbani and A. Sidiyantoro, “Implementasi Simple Mail Transfer Protocol Relay Pada Mail Gateway Untuk Menentukan Konten Email Spam,” *TeknoIS J. Ilm. Teknol. Inf. dan Sains*, vol. 12, no. 1, pp. 57–66, 2022, doi: 10.36350/jbs.v12i1.130.
 
-[25] M. A. Syahputra and R. A. Putri, “Sistem Informasi Monitoring Pembelajaran dengan Fitur Notifikasi Email Berbasis Web,” *Decode J. Pendidik. Teknol. Inf.*, vol. 5, no. 2, pp. 505–515, 2025, doi: [10.51454/decode.v5i2.1206](https://doi.org/10.51454/decode.v5i2.1206).
+[25] M. A. Syahputra and R. A. Putri, “Sistem Informasi Monitoring Pembelajaran dengan Fitur Notifikasi Email Berbasis Web,” *Decod. J. Pendidik. Teknol. Inf.*, vol. 5, no. 2, pp. 505–515, 2025, doi: 10.51454/decode.v5i2.1206.
 
-[26] A. Wibowo, A. Fathimah, D. Waskito, and R. A. Aprilianto, “Cron Job Implementation for Automated Data Processing and Transfer in Cloud Infrastructure,” *Sainteknol J. Sains dan Teknol.*, vol. 23, no. 1, pp. 11–20, 2025, doi: [10.15294/sainteknol.v23i1.22649](https://doi.org/10.15294/sainteknol.v23i1.22649).
+[26] A. Wibowo, A. Fathimah, D. Waskito, and R. A. Aprilianto, “Cron Job Implementation for Automated Data Processing and Transfer in Cloud Infrastructure,” *Sainteknol J. Sains dan Teknol.*, vol. 23, no. 1, pp. 11–20, 2025, doi: 10.15294/sainteknol.v23i1.22649.
 
-[27] Iqbal, W. Nugraha, and R. Sa'adah, “Optimasi Notifikasi Agenda Kegiatan Pemerintahan Berbasis Web Menggunakan Firebase Cloud Messaging dan WhatsApp Gateway,” *JSITIK J. Sist. Inf. dan Teknol. Inf. Komput.*, vol. 5, no. 1, pp. 29–38, 2026, doi: [10.53624/jsitik.v5i1.951](https://doi.org/10.53624/jsitik.v5i1.951).
+[27] Iqbal, W. Nugraha, and R. Sa’adah, “Optimasi Notifikasi Agenda Kegiatan Pemerintahan Berbasis Web Menggunakan Firebase Cloud Messaging dan WhatsApp Gateway,” *JSITIK J. Sist. Inf. dan Teknol. Inf. Komput.*, vol. 5, no. 1, pp. 29–38, 2026, doi: 10.53624/jsitik.v5i1.951.
 
-[28] E. Rahmi, E. Yumami, and N. Hidayasari, “Analisis Metode Pengembangan Sistem Informasi Berbasis Website: Systematic Literature Review,” *REMIK Ris. dan E-Jurnal Manaj. Inform. Komput.*, vol. 7, no. 1, pp. 821–834, 2023, doi: [10.33395/remik.v7i1.12177](https://doi.org/10.33395/remik.v7i1.12177).
+[28] E. Rahmi, E. Yumami, and N. Hidayasari, “Analisis Metode Pengembangan Sistem Informasi Berbasis Website: Systematic Literature Review,” *REMIK Ris. dan E-Jurnal Manaj. Inform. Komput.*, vol. 7, no. 1, pp. 821–834, 2023, doi: 10.33395/remik.v7i1.12177.
 
-[29] M. W. Mauludy and Fathahillah, “Pengembangan Sistem Informasi Pengarsipan File Menggunakan Metode R&D,” *J. Informatics Manag. Inf. Technol.*, vol. 5, no. 2, pp. 118–125, 2025, doi: [10.47065/jimat.v5i2.484](https://doi.org/10.47065/jimat.v5i2.484).
+[29] M. W. Mauludy and Fathahillah, “Pengembangan Sistem Informasi Pengarsipan File Menggunakan Metode R&D,” *J. Informatics Manag. Inf. Technol.*, vol. 5, no. 2, pp. 118–125, 2025, doi: 10.47065/jimat.v5i2.484.
 
 [30] Sugiyono, *Metode Penelitian Kuantitatif, Kualitatif, dan R&D*. Bandung: Alfabeta, 2022.

@@ -4,24 +4,108 @@
 **NIM:** 22.N4.0014  
 **Program Studi / Konsentrasi:** Sistem Informasi / E-Commerce  
 **Fakultas / Universitas:** Fakultas Ilmu Komputer / Universitas Katolik Soegijapranata Semarang (2026)  
-**Dosen Pembimbing 1:** Ir. Andre Kurniawan Pamudji, S.Kom., M.Ling. (NPP 058.1.1994.161)  
-**Dosen Pembimbing 2:** Erdhi Widyarto Nugroho, S.T., M.T. (NPP 058.1.2002.254)  
+**Dekan Fakultas Ilmu Komputer:** Prof. Dr. Ridwan Sanjaya S.E., S.Kom., MS.IEC  
+**Ketua Program Studi Sistem Informasi:** Dr. Albertus Dwiyoga Widiantoro S.Kom., M.Kom  
+**Dosen Pembimbing 1:** Ir. Andre Kurniawan Pamudji S.KOM., M.LING (NPP 058.1.1994.161)  
+**Dosen Pembimbing 2:** Erdhi Widyarto Nugroho S.T., M.T. (NPP 058.1.2002.254)  
+**Single Source of Truth:** `Skripsi Final Fix_Rafif Arsya Pradiva_22.N4.0014.docx` (103 halaman) & `Skripsi/skripsi_v2_Rafif_Arsya_Pradiva_22.N4.0014.md` (sinkron 100%)
+
+---
+
+## STATISTIK KESELURUHAN NASKAH
+
+Naskah Word final terdiri atas **103 halaman cetak** (14 halaman Bagian Awal termasuk 1 halaman pemisah kosong pada halaman 7, diikuti 89 halaman isi utama & Daftar Pustaka bernomor `1` sampai `89`) dengan total **18.266 kata** (teks tampil terverifikasi programatik), **54 gambar bernomor**, **7 tabel**, dan **30 referensi IEEE**.
+
+### Rekapitulasi Halaman, Jumlah Kata, Gambar, Tabel, dan Sitasi per Bagian
+
+| Bagian / Bab | Rentang Halaman Word (Nomor Cetak) | Jumlah Kata | Jumlah Gambar | Jumlah Tabel | Sebaran Sitasi |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **Bagian Awal — Sampul s.d. Kata Pengantar** | Hal. 1–7 *(Hal. 7 kosong pemisah)* | 682 | *(2 logo sampul)* | 0 | 0 |
+| **Bagian Awal — Abstrak (Bahasa Indonesia)** | Hal. 8 *(viii)* | 171 *(isi 155)* | 0 | 0 | 0 |
+| **Bagian Awal — Abstract (Bahasa Inggris)** | Hal. 9 *(ix)* | 169 *(isi 154)* | 0 | 0 | 0 |
+| **Bagian Awal — Daftar Isi, Gambar & Tabel** | Hal. 10–14 *(x–xiv)* | 556 | 0 | 0 | 0 |
+| **Subtotal Bagian Awal** | **Hal. 1–14** | **1.578** | **0 gambar konten** | **0** | **0** |
+| **BAB 1: PENDAHULUAN** (`1.1`–`1.3`) | Hal. 15–17 *(isi 1–3)* | 500 | 0 | 0 | `[1]`–`[5]` *(5 sitasi)* |
+| **BAB 2: TINJAUAN PUSTAKA** (`2.1`–`2.12`) | Hal. 18–23 *(isi 4–9)* | 1.306 | 0 | 0 | `[6]`–`[28]` *(23 sitasi)* |
+| **BAB 3: METODE PENELITIAN** (`3.1`–`3.6`) | Hal. 24–27 *(isi 10–13)* | 764 | 2 (`Gambar 3.1`–`3.2`) | 0 | `[29]`–`[30]` *(2 sitasi)* |
+| **BAB 4: HASIL DAN PEMBAHASAN** (`4.1`–`4.5`) | Hal. 28–98 *(isi 14–84)* | 12.767 | 52 (`Gambar 4.1`–`4.52`) | 7 (`Tabel 4.1`–`4.7`) | **0 (bebas sitasi)** |
+| &emsp;• Judul Bab 4 (`BAB 4 HASIL DAN PEMBAHASAN`) | Hal. 28 *(isi 14)* | 5 | — | — | — |
+| &emsp;• `4.1` Perancangan Aplikasi | Hal. 28–35 *(isi 14–21)* | 1.150 | 6 (`Gambar 4.1`–`4.6`)* | 0 | 0 |
+| &emsp;• `4.2` Implementasi Antarmuka Sistem | Hal. 35–63 *(isi 21–49)* | 4.086 | 36 (`Gambar 4.7`–`4.42`) | 0 | 0 |
+| &emsp;• `4.3` Implementasi Kode Program | Hal. 64–72 *(isi 50–58)* | 996 | 9 (`Gambar 4.43`–`4.51`) | 0 | 0 |
+| &emsp;• `4.4` Pengujian Sistem (*Black Box Testing*) | Hal. 72–83 *(isi 58–69)* | 2.081 | 0 | 1 (`Tabel 4.1`, 60 uji) | 0 |
+| &emsp;• `4.5` Hasil Wawancara (UAT 6 Narasumber) | Hal. 83–98 *(isi 69–84)* | 4.449 | 1 (`Gambar 4.52`) | 6 (`Tabel 4.2`–`4.7`) | 0 |
+| **BAB 5: KESIMPULAN DAN SARAN** (`5.1`–`5.2`) | Hal. 99–100 *(isi 85–86)* | 330 | 0 | 0 | **0 (bebas sitasi)** |
+| **Subtotal Isi Utama (BAB 1–BAB 5)** | **Hal. 15–100 *(isi 1–86)*** | **15.667** | **54** | **7** | **30 (`[1]`–`[30]`)** |
+| **DAFTAR PUSTAKA** (`[1]`–`[30]`) | Hal. 101–103 *(isi 87–89)* | 1.021 | 0 | 0 | 30 entri IEEE |
+| **TOTAL KESELURUHAN NASKAH** | **103 halaman** | **18.266** | **54 gambar** | **7 tabel** | **30 referensi** |
+
+*\*Catatan Inventaris Gambar:* `Gambar 4.2 Entity Relationship Diagram` tersusun atas 2 subdiagram terpisah — `(a) Modul Pengelolaan Kamar, Pengguna, Reservasi, Pembayaran` dan `(b) Modul Layanan Keluhan, Operasional Kost, Komunikasi, Informasi` — sehingga **54 nomor gambar** (`2` di Bab 3 + `52` di Bab 4) memuat **55 berkas gambar konten** ditambah **2 logo UNIKA** pada Sampul Luar & Dalam (total **57 elemen `<img>`** di naskah Markdown).
+
+---
+
+## PETA SEBARAN SITASI (`[1]` SAMPAI `[30]`)
+
+Seluruh 30 referensi ilmiah berformat IEEE dirujuk **tepat satu kali secara berurutan ketat** mulai dari `[1]` hingga `[30]` tanpa lompatan maupun pengulangan mundur:
+* **Bab 1 (5 sitasi):** `[1]`–`[5]` seluruhnya tersebar satu sitasi per paragraf pada `1.1 Latar Belakang`.
+* **Bab 2 (23 sitasi):** `[6]`–`[28]` menopang seluruh 12 subbab tinjauan pustaka (`2.1` sampai `2.12`).
+* **Bab 3 (2 sitasi):** `[29]` pada `3.2 Jenis Penelitian` dan `[30]` pada `3.4 Teknik Pengumpulan Data`.
+* **Bab 4 & Bab 5 (0 sitasi):** Bebas sitasi sepenuhnya karena menyajikan hasil rekayasa, pengujian, evaluasi lapangan, dan simpulan penelitian sendiri.
+
+| No | Penulis & Tahun | Publikasi / Sumber (Sesuai Word Final) | Bab & Subbab | Paragraf | Peran Argumen dalam Naskah |
+| :---: | :--- | :--- | :--- | :---: | :--- |
+| `[1]` | A. Cornellya & H. Afriyadi (2025) | *PESHUM J. Pendidikan, Sos. dan Hum.* | Bab 1 — `1.1 Latar Belakang` | Par. 1 | Reservasi kost berbasis web mengatasi jarak geografis & menertibkan pencatatan awal. |
+| `[2]` | C. Nizar (2021) | *J. Sist. Inf. dan Sains Teknol.* | Bab 1 — `1.1 Latar Belakang` | Par. 2 | Pencatatan buku besar manual memicu benturan pemesanan ganda (*double booking*). |
+| `[3]` | E. J. Malaikosa & P. Mokola (2024) | *JSiI (Jurnal Sist. Informasi)* | Bab 1 — `1.1 Latar Belakang` | Par. 3 | Penjadwalan otomatis mendisiplinkan penagihan sewa bulanan & menekan tunggakan. |
+| `[4]` | R. Sutisna & F. Aziz (2025) | *REMIK Ris. dan E-Jurnal Manaj. Inform. Komput.* | Bab 1 — `1.1 Latar Belakang` | Par. 4 | Integrasi *payment gateway* memangkas rekonsiliasi manual & mencegah selisih kas fisik. |
+| `[5]` | L. Hakim et al. (2021) | *J. Tekno Kompak* | Bab 1 — `1.1 Latar Belakang` | Par. 5 | Notifikasi otomatis WhatsApp & *email* menghadirkan rincian tagihan *real-time* & transparan. |
+| `[6]` | A. Syahputra, R. Wiranti, & W. Astita (2022) | *J. Manaj. Sist. Inf.* | Bab 2 — `2.1 Sistem Informasi Manajemen` | Par. 1 | Konsep SIM terpusat pengolah transaksi mentah pendukung keputusan manajerial. |
+| `[7]` | J. K. Aditya & A. T. Hidayat (2025) | *JUSIM (Jurnal Sist. Inf. Musirawas)* | Bab 2 — `2.1 Sistem Informasi Manajemen` | Par. 2 | SIM indekos berbasis web menyatukan inventaris kamar, kontrak, dan rekap keuangan. |
+| `[8]` | I. A. Nurhasanah et al. (2022) | *J. Nas. Pendidik. Tek. Inform. JANAPATI* | Bab 2 — `2.2 E-Commerce B2C` | Par. 1 | Model B2C menghubungkan penyedia layanan langsung ke konsumen akhir dengan tarif jelas. |
+| `[9]` | E. Y. Sutrisno, A. C. Hidayat, & A. Sutanto (2023) | *J. Kepariwisataan Indones.* | Bab 2 — `2.2 E-Commerce B2C` | Par. 2 | Penerapan B2C & *Property Management* tanpa komisi agen untuk reservasi jarak jauh. |
+| `[10]` | W. Wahyudin & S. Bela (2021) | *J. Tek. Komput.* | Bab 2 — `2.3 Web Application` | Par. 1 | Arsitektur *client-server* HTTP/HTTPS dan *thin client* peramban tanpa instalasi lokal. |
+| `[11]` | Y. Anggraini et al. (2020) | *J. Teknol. dan Sist. Inf.* | Bab 2 — `2.3 Web Application` | Par. 2 | Pembaruan *real-time*, pemeliharaan terpusat di *server*, dan stabilitas waktu respons. |
+| `[12]` | A. R. Setiawan et al. (2023) | *J. Teknol. Terpadu* | Bab 2 — `2.4 UI & UX` | Par. 1 | *Design system* & pendekatan visual berkontras tegas (*Neo-Brutalism*) memperjelas aksi UI. |
+| `[13]` | O. N. Faizah et al. (2023) | *J. Nas. Teknol. dan Sist. Inf.* | Bab 2 — `2.4 UI & UX` | Par. 2 | Perancangan UX berhierarki operasional mempercepat penyelesaian transaksi pengguna. |
+| `[14]` | L. Rahmawati & Sumarsono (2024) | *J. Teknol. dan Sist. Inf. Bisnis* | Bab 2 — `2.5 Laravel` | Par. 1 | Arsitektur MVC Laravel, *Eloquent ORM*, templat *Blade*, proteksi CSRF & injeksi SQL. |
+| `[15]` | A. Prakarsya, L. Rahmadi, & M. S. Nurfatih (2023) | *SISKOMTI J. Sist. Inf. Komput. dan Teknol. Inf.* | Bab 2 — `2.5 Laravel` | Par. 2 | Pemisahan logika transaksi kompleks ke *Service Layer* menjaga modularitas & pengujian. |
+| `[16]` | Y. Adisa & M. I. P. Nasution (2023) | *MASIP J. Manaj. Adm. Bisnis dan Publik Terap.* | Bab 2 — `2.6 RDBMS` | Par. 1 | Peran RDBMS, *primary/foreign key*, integritas referensial, dan prinsip transaksi ACID. |
+| `[17]` | D. F. M. Dina (2024) | *Comput. Insight J. Comput. Sci.* | Bab 2 — `2.6 RDBMS` | Par. 2 | Normalisasi skema basis data hingga Bentuk Normal Ketiga (3NF) mencegah anomali data. |
+| `[18]` | J. V Dachi & J. Suhada (2025) | *Router J. Tek. Inform. dan Ter.* | Bab 2 — `2.7 MySQL Database` | Par. 1 | Karakteristik MySQL *open-source*, *client-server multithread*, dan stabilitas CRUD. |
+| `[19]` | I. Thoib et al. (2024) | *INSOLOGI J. Sains dan Teknol.* | Bab 2 — `2.7 MySQL Database` | Par. 2 | InnoDB *row-level locking*, *indexing*, dan *foreign key constraints* pada transaksi konkuren. |
+| `[20]` | M. Nurhayati & R. Setiawan (2024) | *J. Algoritm.* | Bab 2 — `2.8 Payment Gateway` | Par. 1 | Midtrans menyatukan kanal *Virtual Account*, QRIS, *e-wallet*, dan kartu kredit tanpa unggah resi. |
+| `[21]` | R. C. Buwono, R. Kartadie, & M. K. Ramadhan (2024) | *INFOTECH J. Inform. dan Teknol.* | Bab 2 — `2.8 Payment Gateway` | Par. 3 | Sinkronisasi *webhook callback* & validasi *signature key* SHA-512 meniadakan cek mutasi manual. |
+| `[22]` | I. M. B. Waton, A. N. Weking, & B. Deta (2025) | *J. Tek. Mesin, Elektro dan Ilmu Komput.* | Bab 2 — `2.9 Whatsapp Gateway API` | Par. 1 | WhatsApp Gateway Fonnte unggul pada *open rate* & kecepatan respons dibanding SMS/*email*. |
+| `[23]` | A. R. Manik et al. (2025) | *J. Ilm. Sist. Inf.* | Bab 2 — `2.9 Whatsapp Gateway API` | Par. 2 | Pertukaran data antar-*server* via *HTTP POST request* bertoken otentikasi terprogram. |
+| `[24]` | A. Harbani & A. Sidiyantoro (2022) | *TeknoIS J. Ilm. Teknol. Inf. dan Sains* | Bab 2 — `2.10 Email Gateway API` | Par. 1 | Protokol SMTP berenkripsi TLS untuk distribusi dokumen transaksi resmi yang permanen. |
+| `[25]` | M. A. Syahputra & R. A. Putri (2025) | *Decod. J. Pendidik. Teknol. Inf.* | Bab 2 — `2.10 Email Gateway API` | Par. 2 | Layanan *mail relay* terverifikasi menjaga kuitansi & faktur masuk kotak utama (bukan *spam*). |
+| `[26]` | A. Wibowo et al. (2025) | *Sainteknol J. Sains dan Teknol.* | Bab 2 — `2.11 Cronjob` | Par. 1 | Penjadwal berbasis waktu (*time-based job scheduler*) Unix mengeksekusi tugas latar belakang. |
+| `[27]` | Iqbal, W. Nugraha, & R. Sa’adah (2026) | *JSITIK J. Sist. Inf. dan Teknol. Inf. Komput.* | Bab 2 — `2.11 Cronjob` | Par. 2 | *Cron job* memicu pemeriksaan jatuh tempo *invoice* & meneruskan pengingat WA/*email*. |
+| `[28]` | E. Rahmi, E. Yumami, & N. Hidayasari (2023) | *REMIK Ris. dan E-Jurnal Manaj. Inform. Komput.* | Bab 2 — `2.12 Metode Waterfall` | Par. 1 | Model *Waterfall* sekuensial dari analisis kebutuhan hingga pemeliharaan pascarilis. |
+| `[29]` | M. W. Mauludy & Fathahillah (2025) | *J. Informatics Manag. Inf. Technol.* | Bab 3 — `3.2 Jenis Penelitian` | Par. 1 | Metode *Research and Development* (R&D) rekayasa perangkat lunak berbasis kebutuhan lapangan. |
+| `[30]` | Sugiyono (2022) | *Metode Penelitian Kuantitatif, Kualitatif, dan R&D* (Alfabeta) | Bab 3 — `3.4 Teknik Pengumpulan Data` | Par. 1 | Teknik wawancara mendalam kualitatif untuk menggali kendala operasional & evaluasi pengguna. |
 
 ---
 
 ## RINGKASAN BAGIAN AWAL (PRA-BAB)
-Bagian pembuka sebelum Bab 1 memuat kelengkapan administratif dan intisari penelitian:
-1. **Halaman Sampul dan Judul:** Menampilkan judul penelitian, identitas penulis (`Rafif Arsya Pradiva, NIM 22.N4.0014`), serta nama institusi.
-2. **Halaman Pengesahan (14 Nov 2026):** Memuat tanda tangan persetujuan Dosen Pembimbing 1 (`NPP 058.1.1994.161`), Dosen Pembimbing 2 (`NPP 058.1.2002.254`), dan Ketua Program Studi Sistem Informasi (`Dr. Albertus Dwiyoga Widiantoro, S.Kom., M.Kom.`).
-3. **Halaman Pernyataan Keaslian dan Persetujuan Publikasi (14 Nov 2026):** Berisi pernyataan bebas plagiasi di atas meterai serta penyerahan Hak Bebas Royalti Non-eksklusif kepada Unika Soegijapranata untuk keperluan repositori kampus.
-4. **Kata Pengantar (14 Nov 2026):**
+Bagian pembuka sebelum Bab 1 (`14 halaman Word`, `1.578 kata`) memuat kelengkapan administratif, intisari penelitian, dan daftar navigasi dokumen:
+1. **Halaman Sampul Luar dan Sampul Dalam (Hal. 1–2):** Menampilkan judul *SISTEM INFORMASI MANAJEMEN KOST TERINTEGRASI PAYMENT GATEWAY PADA ASRI BOARDING HOUSE*, logo UNIKA Soegijapranata, identitas penulis (`RAFIF ARSYA PRADIVA`, NIM `22.N4.0014`), keterangan pemenuhan syarat gelar Sarjana Komputer (Hal. 2), serta institusi (*Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Katolik Soegijapranata, Semarang, 2026*).
+2. **Halaman Pengesahan (Hal. 3, disetujui `14 Nov 2026`):** Memuat kolom persetujuan `DOSBING1` (**Ir. Andre Kurniawan Pamudji S.KOM., M.LING**, `NPP 058.1.1994.161`), `DOSBING2` (**Erdhi Widyarto Nugroho S.T., M.T.**, `NPP 058.1.2002.254`), dan mengetahui/menyetujui Kaprodi Sistem Informasi (**Dr. Albertus Dwiyoga Widiantoro S.Kom., M.Kom**).
+3. **Halaman Pernyataan Keaslian dan Persetujuan Publikasi (Hal. 4–5, `14 Nov 2026`):** Memuat identitas penulis (`Progdi/konsentrasi: Sistem Informasi / E-Commerce`), pernyataan bebas plagiasi, serta penyerahan Hak Bebas Royalti Non-eksklusif kepada Universitas Katolik Soegijapranata untuk repositori kampus (disediakan ruang tanda tangan tanpa teks placeholder tercetak).
+4. **Kata Pengantar (Hal. 6, `14 Nov 2026`, diikuti Hal. 7 kosong pemisah):**
    - **Paragraf 1:** Penulis menyampaikan rasa syukur atas tuntasnya laporan skripsi sebagai syarat memperoleh gelar Sarjana Komputer.
-   - **Paragraf 2 dan Daftar Poin (1 sampai 8):** Penulis menyadari berbagai hambatan selama penyusunan skripsi dapat teratasi berkat bimbingan dan dukungan berbagai pihak, diikuti ucapan terima kasih kepada Dekan Fakultas Ilmu Komputer, Kaprodi Sistem Informasi, Dosen Pembimbing 1 dan 2, Bapak/Ibu dosen dan staf, kedua orang tua beserta keluarga, rekan mahasiswa, serta penjaga kost dan penghuni Asri Boarding House.
+   - **Paragraf 2 dan Daftar Poin (1 sampai 8):** Seluruh 8 poin tersaji utuh di halaman 6 — ucapan terima kasih kepada Dekan Fakultas Ilmu Komputer (`Prof. Dr. Ridwan Sanjaya S.E., S.Kom., MS.IEC`), Kaprodi Sistem Informasi (`Dr. Albertus Dwiyoga Widiantoro S.Kom., M.Kom`), Dosen Pembimbing 1 (`Ir. Andre Kurniawan Pamudji, S.Kom., M.Ling.`), Dosen Pembimbing 2 (`Erdhi Widyarto Nugroho S.T., M.T.`), Bapak/Ibu dosen dan staff, kedua orang tua beserta keluarga, rekan mahasiswa Unika Soegijapranata, serta penjaga kost dan penghuni Asri Boarding House.
    - **Paragraf 3:** Penulis menyadari keterbatasan dalam penyusunan skripsi, membuka diri terhadap kritik serta saran yang membangun, dan berharap skripsi ini memberi manfaat nyata bagi pengembangan ilmu pengetahuan serta para pembaca.
-5. **Abstrak / Abstract:**
-   - **Paragraf 1 (Masalah dan Metode Solusi):** Pengelolaan 32 unit kamar di Asri Boarding House selama ini masih mengandalkan buku besar fisik dan pesan singkat manual. Cara lama tersebut kerap memicu benturan reservasi, keterlambatan penagihan sewa, hingga selisih kas akibat tutup buku yang memakan waktu berhari-hari. Sebagai jalan keluar, penelitian ini membangun aplikasi web dengan metode *Waterfall* berbasis Laravel dan MySQL (*pessimistic row-level locking*) yang dipadukan dengan gerbang pembayaran Midtrans Snap serta pengingat otomatis melalui WhatsApp dan surel.
-   - **Paragraf 2 (Hasil Pengujian dan Evaluasi):** Pengujian 60 skenario *black box* membuktikan seluruh modul berjalan stabil tanpa kegagalan transaksi maupun validasi data. Evaluasi bersama pengelola indekos menunjukkan waktu tutup buku bulanan terpangkas dari beberapa hari menjadi instan dan bebas selisih kas. Sementara itu, wawancara bersama mahasiswa penghuni mengonfirmasi kepuasan tinggi atas kemudahan pemesanan kamar jarak jauh, pembayaran *Virtual Account*, serta kuitansi digital yang transparan.
-   - **Kata Kunci:** Asri Boarding House, gerbang pembayaran Midtrans, Laravel, penguncian pesimis, sistem informasi manajemen kost.
+5. **Abstrak & Abstract (Hal. 8–9):**
+   - **Abstrak Bahasa Indonesia (`171 kata` total; `155 kata` isi 2 paragraf):**
+     - *Paragraf 1 (Masalah dan Metode Solusi):* Pengelolaan 32 unit kamar di Asri Boarding House selama ini bertumpu pada buku besar fisik dan pesan singkat, memicu benturan reservasi, keterlambatan penagihan bulanan, serta selisih kas akibat pencocokan bukti transfer berhari-hari. Solusi dibangun berupa sistem informasi manajemen kost berbasis web bermetode *Waterfall* dengan Laravel dan MySQL (*pessimistic row-level locking*) terintegrasi Midtrans Snap, WhatsApp, dan *email*.
+     - *Paragraf 2 (Hasil Pengujian dan Evaluasi):* Pengujian 60 skenario *black box* membuktikan stabilitas seluruh modul transaksi dan validasi data. Evaluasi bersama penjaga kost memangkas tutup buku bulanan dari beberapa hari menjadi hitungan detik tanpa selisih kas maupun benturan reservasi, sedangkan wawancara mahasiswa penghuni mengonfirmasi kemudahan pemesanan jarak jauh dan pelunasan *Virtual Account* berkuitansi digital resmi.
+     - *Kata Kunci:* Asri Boarding House, gerbang pembayaran Midtrans, Laravel, penguncian pesimis, sistem informasi manajemen kost.
+   - **Abstract Bahasa Inggris (`169 kata` total; `154 kata` isi 2 paragraf):** Padanan penuh berbahasa Inggris dengan *Keywords:* `Asri Boarding House, boarding house management system, Laravel, Midtrans payment gateway, pessimistic locking.`
+6. **Daftar Isi, Daftar Gambar, dan Daftar Tabel (Hal. 10–14, `556 kata`):**
+   - **Daftar Isi (Hal. 10–11):** Memetakan Bagian Awal (`iii`–`xiv`), Bab 1 (`1`), Bab 2 (`4`), Bab 3 (`10`), Bab 4 (`14`), Bab 5 (`85`), dan Daftar Pustaka (`87`).
+   - **Daftar Gambar (Hal. 12–13):** Memuat seluruh **54 entri gambar** mulai dari `Gambar 3.1 Tahapan Metode SDLC Waterfall` (hal. 12) hingga `Gambar 4.52 Dokumentasi Wawancara Bapak Asep` (hal. 70).
+   - **Daftar Tabel (Hal. 14):** Memuat seluruh **7 entri tabel** mulai dari `Tabel 4.1 Hasil Pengujian Fungsionalitas Sistem (Black Box Testing)` (hal. 58) hingga `Tabel 4.7 Wawancara dengan Sindhu` (hal. 82).
 
 ---
 
@@ -92,7 +176,7 @@ Bab kedua mengulas 12 landasan teori dan komponen teknologi yang menopang peranc
 * **Paragraf 2 (Lingkungan *Sandbox* dan *Production*):** Dalam pengembangannya, *payment gateway* menyediakan mode *Sandbox* untuk simulasi pengujian transaksi dan mode *Production* untuk transaksi uang asli. Peralihan antarmode tersebut cukup diatur melalui berkas konfigurasi (*environment variable*) tanpa perlu mengubah kode program utama.
 * **Paragraf 3 (Integrasi API, *Webhook Callback*, dan Validasi SHA-512):** Pertukaran data transaksi berjalan melalui API dan mekanisme *webhook callback* yang diamankan dengan *signature key* berstandar kriptografi SHA-512. Begitu bank memverifikasi pembayaran, *webhook* langsung mengubah status tagihan di basis data menjadi lunas secara otomatis tanpa pengecekan mutasi manual `[21]`.
 
-### 2.9 WhatsApp Gateway API (2 Paragraf)
+### 2.9 Whatsapp Gateway API (2 Paragraf)
 * **Paragraf 1 (Otomasi Pesan Instan dan *Open Rate* Tinggi):** API *gateway* WhatsApp memungkinkan aplikasi web mengirim pesan notifikasi otomatis ke nomor ponsel pengguna tanpa mengoperasikan perangkat fisik. Saluran ini dipilih karena tingkat keterbacaan pesannya (*open rate*) jauh lebih tinggi dan lebih cepat direspons dibandingkan SMS maupun surel `[22]`.
 * **Paragraf 2 (Pertukaran Data *HTTP POST* Terjadwal):** Pengiriman pesan berjalan melalui permintaan *HTTP POST* berautentikasi token khusus. Otomatisasi ini membebaskan pengelola dari rutinitas mengetik pesan pengingat satu per satu, sehingga informasi tagihan dan konfirmasi reservasi selalu diterima penghuni tepat waktu `[23]`.
 
@@ -142,11 +226,12 @@ Bab ketiga memaparkan lokasi penelitian, pendekatan metodologi, sumber dan cara 
 * **Paragraf 1 (Penerapan Bertahap Metode *Waterfall*):** Pembangunan sistem informasi manajemen pada Asri Boarding House menerapkan metode *Waterfall*. Seluruh pengerjaan aplikasi dilakukan bertahap sesuai urutan kerja yang telah ditetapkan sejak awal penelitian, disertai pemeriksaan pada setiap akhir tahap agar tidak ada kebutuhan fungsional yang terlewat.
 * **Paragraf 2 (Alasan Pemilihan Metode *Waterfall*):** Metode *Waterfall* dipilih karena alur operasional indekos, mulai dari pemesanan kamar hingga penagihan bulanan, sudah terpetakan jelas melalui studi lapangan. Kepastian aturan bisnis ini membuat pembuatan kode program dan integrasi *payment gateway* berjalan lebih terarah.
 * **Paragraf 3 (Uraian Gambar 3.1 Tahapan Metode SDLC *Waterfall*):** Enam tahapan rekayasa sistem pada Gambar 3.1 dijalankan secara berurutan:
-  1. *Requirement gathering and analysis:* Menghimpun kebutuhan operasional indekos melalui wawancara mendalam.
-  2. *Design:* Menyusun rancangan antarmuka visual, alur kerja sistem, dan skema basis data.
-  3. *Implementation:* Menulis kode program menggunakan *framework* Laravel dan mengintegrasikan *payment gateway* Midtrans.
-  4. *Integration & testing / Verification:* Menguji seluruh fitur dengan metode *black box testing* untuk memastikan transaksi pembayaran berjalan bebas kendala.
-  5. *Operation & maintenance:* Mengunggah aplikasi ke *server hosting*, memantau operasional harian, dan melakukan perbaikan berkala.
+  1. *Requirement gathering and analysis:* Menghimpun kebutuhan operasional indekos melalui wawancara lapangan.
+  2. *Design:* Menyusun skema basis data dan rancangan antarmuka sistem.
+  3. *Implementation:* Menerjemahkan rancangan menjadi kode aplikasi Laravel terintegrasi Midtrans.
+  4. *Integration & testing:* Menguji seluruh modul secara terpadu menggunakan metode *black box testing*.
+  5. *Verification:* Memastikan ketepatan validasi pada setiap alur transaksi sewa sebelum peluncuran.
+  6. *Operation & maintenance:* Mengunggah sistem ke *server hosting* disertai pemeliharaan berkala.
 
 ### 3.6 Kerangka Pemikiran (2 Paragraf dan Gambar 3.2)
 * **Paragraf 1 (Alur Pikir R&D):** Kerangka pemikiran disusun mengikuti pendekatan R&D untuk menghubungkan masalah operasional di lapangan dengan solusi perancangan aplikasi web secara terukur, mulai dari identifikasi masalah hingga evaluasi akhir.
@@ -249,7 +334,7 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
 * **Poin 2: Implementasi Antarmuka *Dashboard* Reservasi (Gambar 4.19, 2 Paragraf):**
   * *Paragraf 1:* Halaman *dashboard* reservasi memudahkan calon penyewa memantau status pengajuan sewa, nomor tagihan uang muka, serta riwayat reservasi yang pernah dibuat.
   * *Paragraf 2:* Tampilan Gambar 4.19 menyajikan sapaan pengguna dan kartu ringkasan pesanan di bagian atas, bilah indikator tahapan proses reservasi di bagian tengah, serta tombol "Bayar Uang Muka" dan tautan unduh tanda terima di panel kanan.
-* **Poin 3: Implementasi Antarmuka Simulasi Biaya Kamar (Gambar 4.20, 2 Paragraf):**
+* **Poin 3: Implementasi Antarmuka Simulasi Biaya kamar (Gambar 4.20, 2 Paragraf):**
   * *Paragraf 1:* Fitur simulasi biaya membantu calon penyewa menghitung perkiraan anggaran tinggal secara terbuka sejak awal, meliputi besaran harga pokok, estimasi total sewa, serta nilai uang muka minimal langsung dari halaman detail kamar.
   * *Paragraf 2:* Tata letak Gambar 4.20 terbagi menjadi dua kolom: sisi kiri menampilkan foto Kamar 105 beserta kartu spesifikasi fisik (tipe Standar, Lantai 1, luas 12 m²), sedangkan sisi kanan memuat panel "Simulasi & Reservasi" (pengaturan tipe sewa, durasi tinggal, tanggal masuk kost, dan opsi pembayaran) yang memperbarui kotak rincian harga pokok Rp 750.000/bulan, estimasi total, serta DP minimal 30% sebesar Rp 225.000, ditutup tombol kuning "Pesan Kamar Sekarang".
 * **Poin 4: Implementasi Antarmuka Pembayaran 5 Tahap Reservasi (Gambar 4.21, 2 Paragraf):**
@@ -259,7 +344,7 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
   * *Paragraf 1:* Pelunasan uang muka reservasi maupun pembayaran penuh diproses melalui integrasi Midtrans Snap yang mendukung saluran pembayaran nontunai seperti *Virtual Account* perbankan, dompet digital (*e-wallet*), kode QRIS, hingga gerai ritel modern.
   * *Paragraf 2:* Begitu dana ditransfer, sinyal *webhook callback* dari *server* Midtrans langsung memperbarui status pesanan di basis data tanpa menunggu pemeriksaan mutasi manual oleh penjaga kost.
   * *Paragraf 3:* Gambar 4.22 menampilkan jendela *pop-up* Midtrans Snap di tengah layar yang memuat total tagihan, batas waktu pelunasan, serta daftar kanal transaksi (GoPay, QRIS, dan *Virtual Account* BCA, BNI, Mandiri) lengkap dengan panduan pembayaran yang diamankan melalui validasi kriptografi *server* Midtrans.
-* **Poin 6: Implementasi *WhatsApp Gateway* Fonnte (Gambar 4.23, 2 Paragraf):**
+* **Poin 6: Implementasi Whatsapp Gateway Fonnte (Gambar 4.23, 2 Paragraf):**
   * *Paragraf 1:* Setelah pengelola mengaktifkan status hunian penyewa baru, sistem langsung mengirimkan pesan pemberitahuan ke nomor WhatsApp penghuni melalui integrasi API Fonnte agar penyewa segera mengetahui akses kamarnya telah aktif.
   * *Paragraf 2:* Tangkapan layar pada Gambar 4.23 menampilkan pesan otomatis Fonnte bertajuk "Selamat Datang Penyewa Baru" yang menyapa nama penghuni (Nur Haliza), mengonfirmasi bahwa unit Kamar 101 telah resmi aktif, serta mengarahkan penghuni memanfaatkan portal penyewa selama masa tinggal.
 * **Poin 7: Implementasi *Email Gateway* SMTP (Gambar 4.24, 2 Paragraf):**
@@ -275,9 +360,10 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
   * *Paragraf 1:* Halaman *dashboard admin* merangkum metrik operasional dan keuangan Asri Boarding House dalam satu layar, mencakup tingkat keterisian 32 unit kamar, total kas masuk bulan berjalan, jumlah penghuni aktif, dan daftar keluhan tertunda.
   * *Paragraf 2:* Penyajian ringkasan angka dan grafik tren bulanan ini mempermudah pengelola memantau perkembangan usaha indekos setiap hari.
   * *Paragraf 3:* Sebagaimana tampak pada Gambar 4.26, bagian atas layar memuat deretan kartu indikator berwarna tegas, bagian tengah menampilkan grafik batang pemasukan bulanan beserta tabel reservasi terbaru, sisi kiri menyediakan bilah navigasi vertikal antarmodul, dan sudut kanan atas menyediakan tombol pengalih tema gelap (*OLED Dark Mode*).
-* **Poin 3: Implementasi Antarmuka Manajemen Kamar (Gambar 4.27, 2 Paragraf):**
-  * *Paragraf 1:* Modul manajemen kamar memberikan wewenang kepada penjaga kost untuk menambah unit baru, memperbarui status keterisian, dan menyesuaikan tarif serta rincian fasilitas dari 32 unit kamar secara terpusat.
-  * *Paragraf 2:* Tabel pada Gambar 4.27 memuat nomor unit, kategori tipe kamar (VIP, Deluxe, atau Standar), posisi lantai, tarif bulanan, dan lencana ketersediaan, dilengkapi tombol kuning "Tambah Kamar Baru", kolom pencarian, *filter* kamar kosong, serta tombol "Edit" dan "Hapus".
+* **Poin 3: Implementasi Antarmuka Manajemen Kamar (Gambar 4.27, 3 Paragraf):**
+  * *Paragraf 1:* Modul manajemen kamar memusatkan pengelolaan inventaris seluruh 32 unit kamar sewa Asri Boarding House sehingga penjaga kost berwenang menambah data unit baru, memperbarui status ketersediaan ruang, dan menyesuaikan tarif serta rincian perabot pada tiap kategori kamar.
+  * *Paragraf 2:* Pemusatan status kamar pada Gambar 4.27 menutup celah terjadinya benturan pesanan ganda (*double booking*).
+  * *Paragraf 3:* Tabel inventaris pada Gambar 4.27 memuat nomor unit, kategori tipe kamar (VIP, Deluxe, atau Standar), posisi lantai, tarif bulanan, dan lencana ketersediaan, dilengkapi tombol kuning "Tambah Kamar Baru", kolom pencarian dan penyaring unit kosong, serta tombol "Edit" dan "Hapus".
 * **Poin 4: Implementasi Antarmuka Manajemen Fasilitas (Gambar 4.28, 3 Paragraf):**
   * *Paragraf 1:* Antarmuka manajemen fasilitas digunakan pengelola untuk memperbarui daftar sarana umum, foto dokumentasi, dan aturan pemakaian ruang bersama yang tampil di katalog publik.
   * *Paragraf 2:* Pengelola juga dapat mengatur urutan tampil setiap fasilitas agar sarana unggulan ditempatkan di posisi teratas.
@@ -297,8 +383,8 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
   * *Paragraf 2:* Setiap catatan pengeluaran dilengkapi keterangan peruntukan dana dan nama petugas penanggung jawab.
   * *Paragraf 3:* Halaman pada Gambar 4.32 memadukan kartu ringkasan total pengeluaran bulan berjalan di bagian atas dengan tabel riwayat kas keluar di bagian bawah, disertai tombol "Tambah Biaya Operasional" untuk mencatat nota belanja baru.
 * **Poin 9: Implementasi Antarmuka Manajemen Laporan Pemasukan (Gambar 4.33, 2 Paragraf):**
-  * *Paragraf 1:* Modul laporan pemasukan mengolah seluruh pembayaran sewa Midtrans dan catatan pengeluaran operasional menjadi laporan keuangan terpadu tanpa perlu mencocokkan mutasi bank dan buku kas fisik satu per satu, lengkap dengan fitur unduh Excel dan PDF.
-  * *Paragraf 2:* Pada Gambar 4.33, tiga kartu metrik utama (pendapatan kotor, beban operasional, dan laba bersih) ditampilkan di bagian atas, diikuti grafik garis tren pendapatan bulanan, tabel rincian kas masuk berfilter rentang tanggal, serta tombol hijau "Ekspor Excel" dan merah "Unduh PDF".
+  * *Paragraf 1:* Modul laporan pemasukan mengolah seluruh aliran dana sewa dari Midtrans maupun setoran tunai bersama belanja operasional menjadi laporan terpadu tanpa perlu mencocokkan mutasi bank dan buku kas secara manual, lengkap dengan fitur unduh Excel dan PDF.
+  * *Paragraf 2:* Pada Gambar 4.33, tiga kartu metrik utama (pendapatan kotor, biaya operasional, dan laba bersih) ditampilkan di bagian atas, sedangkan area bawah halaman menampilkan grafik tren pendapatan bulanan dan tabel mutasi kas berpenyaring tanggal yang dilengkapi tombol "Ekspor Excel" serta "Unduh PDF" untuk pencetakan arsip.
 * **Poin 10: Implementasi Antarmuka Manajemen Keluhan Penyewa (Gambar 4.34, 3 Paragraf):**
   * *Paragraf 1:* Laporan kerusakan fasilitas kamar maupun gangguan kenyamanan lingkungan dikelola secara terpusat melalui antarmuka manajemen keluhan penyewa untuk memetakan tingkat urgensi perbaikan.
   * *Paragraf 2:* Pembaruan status tindak lanjut oleh admin memudahkan penghuni pelapor mengetahui progres pengerjaan keluhannya.
@@ -341,49 +427,49 @@ Bab keempat menyajikan hasil perancangan teknis, implementasi 36 antarmuka pengg
 
 #### 4.3.1 Implementasi Autentikasi dan Hak Akses (1 Paragraf Pengantar dan 2 Poin)
 * **Paragraf Pengantar:** Modul autentikasi mengatur keamanan sesi masuk dan mengarahkan setiap pengguna (calon penyewa, penjaga kost, penyewa aktif) ke portal kerjanya masing-masing guna mencegah pelanggaran hak akses pada rute privat.
-* **Poin 1: Implementasi Pembatasan Hak Akses Peran Pengguna / *Role Middleware* (Gambar 4.43, 2 Paragraf):**
+* **Poin 1: Implementasi Pembatasan Hak Akses Peran Pengguna / *Role Middleware* (`RoleMiddleware.php`, Gambar 4.43, 2 Paragraf):**
   * *Paragraf 1:* Komponen *middleware* mencegat setiap permintaan halaman web sebelum mencapai fungsi *controller* utama untuk memeriksa status *login* dan kesesuaian peran pengguna.
-  * *Paragraf 2:* Pada potongan kode Gambar 4.43, baris awal memeriksa sesi *login* aktif dan mengalihkan pengguna yang belum masuk ke formulir autentikasi, sedangkan baris berikutnya memvalidasi label peran dan menghentikan eksekusi bila hak akses tidak cocok.
-* **Poin 2: Implementasi Pengalihan Portal Pasca-autentikasi / *Auth Redirect* (Gambar 4.44, 2 Paragraf):**
+  * *Paragraf 2:* Pada potongan kode Gambar 4.43 (`RoleMiddleware.php`), baris awal memeriksa sesi *login* aktif dan mengalihkan pengguna yang belum masuk ke formulir autentikasi, sedangkan baris berikutnya memvalidasi label peran dan menghentikan eksekusi bila hak akses tidak cocok.
+* **Poin 2: Implementasi Pengalihan Portal Pasca-autentikasi / *Auth Redirect* (`AuthRedirectService.php`, Gambar 4.44, 2 Paragraf):**
   * *Paragraf 1:* Setelah kredensial tervalidasi, logika pengalihan rute memeriksa kelengkapan nomor kontak, status keaktifan penyewa, hingga riwayat reservasi yang sedang berjalan untuk menentukan halaman tujuan.
-  * *Paragraf 2:* Kode pada Gambar 4.44 mengarahkan akun berstatus admin ke dasbor operasional indekos, memandu penghuni aktif ke portal penyewa, dan mengarahkan calon penyewa yang memiliki transaksi tertunda langsung ke halaman detail reservasinya.
+  * *Paragraf 2:* Kode pada Gambar 4.44 (`AuthRedirectService.php`) mengarahkan akun berstatus admin ke dasbor operasional indekos, memandu penghuni aktif ke portal penyewa, dan mengarahkan calon penyewa yang memiliki transaksi tertunda langsung ke halaman detail reservasinya.
 
 #### 4.3.2 Implementasi Pemesanan Kamar (1 Paragraf Pengantar dan 2 Poin)
 * **Paragraf Pengantar:** Modul pemesanan kamar mengendalikan penguncian inventaris 32 unit kamar secara presisi untuk mencegah benturan pesanan ganda (*double booking*) saat terjadi akses bersamaan.
-* **Poin 1: Implementasi Transaksi ACID dan Penguncian Baris Unit Kamar (Gambar 4.45, 2 Paragraf):**
+* **Poin 1: Implementasi Transaksi ACID dan Penguncian Baris Unit Kamar (`buatReservasi()`, Gambar 4.45, 2 Paragraf):**
   * *Paragraf 1:* Persaingan akses ketika dua calon penghuni memilih unit kamar yang sama pada detik bersamaan ditangani menggunakan blok transaksi ACID dan penguncian baris eksklusif di basis data.
-  * *Paragraf 2:* Sebagaimana terlihat pada Gambar 4.45, pemanggilan metode `lockForUpdate()` di dalam blok transaksi mengunci baris data kamar terpilih hingga validasi tanggal selesai dieksekusi, lalu membatalkan transaksi secara otomatis apabila kamar tersebut sudah lebih dulu terisi.
-* **Poin 2: Implementasi Algoritma Pengecekan Benturan (*Double Booking*) Kamar (Gambar 4.46, 2 Paragraf):**
+  * *Paragraf 2:* Sebagaimana terlihat pada Gambar 4.45 (`ReservasiService::buatReservasi()`), pemanggilan metode `lockForUpdate()` di dalam blok transaksi mengunci baris data kamar terpilih hingga validasi tanggal selesai dieksekusi, lalu membatalkan transaksi secara otomatis apabila kamar tersebut sudah lebih dulu terisi.
+* **Poin 2: Implementasi Algoritma Pengecekan Benturan (*Double Booking*) Kamar (`cekDoubleBooking()`, Gambar 4.46, 2 Paragraf):**
   * *Paragraf 1:* Algoritma pemeriksaan jadwal bertugas memastikan rentang tanggal mulai hingga selesai sewa yang diajukan pemohon tidak bertabrakan dengan jadwal reservasi aktif lain maupun masa kontrak penghuni yang sedang berjalan.
-  * *Paragraf 2:* Pada kode Gambar 4.46, kueri pertama memeriksa irisan tanggal pada daftar reservasi aktif di unit kamar terkait dan kueri kedua memeriksa kontrak penghuni aktif; jika ditemukan benturan jadwal, fungsi mengembalikan nilai `true` untuk menolak pengajuan sewa baru.
+  * *Paragraf 2:* Pada kode Gambar 4.46 (`ReservasiService::cekDoubleBooking()`), kueri pertama memeriksa irisan tanggal pada daftar reservasi aktif di unit kamar terkait dan kueri kedua memeriksa kontrak penghuni aktif; jika ditemukan benturan jadwal, fungsi mengembalikan nilai `true` untuk menolak pengajuan sewa baru.
 
 #### 4.3.3 Implementasi *Payment Gateway* (1 Paragraf Pengantar dan 2 Poin)
 * **Paragraf Pengantar:** Modul *payment gateway* menghubungkan aplikasi web dengan *server* perbankan melalui layanan Midtrans untuk memproses transaksi non-tunai dan memperbarui status pelunasan secara otomatis lewat *webhook*.
-* **Poin 1: Implementasi Pembuatan Transaksi dan *Snap Token* Midtrans (Gambar 4.47, 2 Paragraf):**
+* **Poin 1: Implementasi Pembuatan Transaksi dan *Snap Token* Midtrans (`createSnapToken()`, Gambar 4.47, 2 Paragraf):**
   * *Paragraf 1:* Pembayaran sewa daring diawali dengan pembentukan *Snap token* Midtrans yang merangkum nominal sewa pokok dan akumulasi denda keterlambatan dengan batas waktu pelunasan 24 jam.
-  * *Paragraf 2:* Potongan kode pada Gambar 4.47 memetakan nominal pokok dan denda ke dalam larik *item* transaksi, menetapkan kode pesanan unik berbasis *timestamp* beserta masa kedaluwarsa 24 jam, lalu mengirim permintaan *HTTP POST* terenkripsi menggunakan *server key* untuk memperoleh *Snap token* resmi.
-* **Poin 2: Implementasi Validasi *Signature Key* dan *Webhook Callback* Midtrans (Gambar 4.48, 2 Paragraf):**
+  * *Paragraf 2:* Potongan kode pada Gambar 4.47 (`MidtransService::createSnapToken()`) memetakan nominal pokok dan denda ke dalam larik *item* transaksi, menetapkan kode pesanan unik berbasis *timestamp* beserta masa kedaluwarsa 24 jam, lalu mengirim permintaan *HTTP POST* terenkripsi menggunakan *server key* untuk memperoleh *Snap token* resmi.
+* **Poin 2: Implementasi Validasi *Signature Key* dan *Webhook Callback* Midtrans (`MidtransCallbackController.php`, Gambar 4.48, 2 Paragraf):**
   * *Paragraf 1:* Setiap notifikasi pembayaran yang dikirim *server* Midtrans melalui *webhook callback* wajib melewati pemeriksaan tanda tangan digital berstandar algoritma SHA-512 agar terhindar dari manipulasi pihak luar.
-  * *Paragraf 2:* Mengacu pada Gambar 4.48, keaslian *signature key* diverifikasi menggunakan fungsi `hash_equals()` guna menangkal *timing attack*, diikuti pengecekan status transaksi terdahulu untuk menjaga sifat idempoten sebelum memperbarui status tagihan menjadi lunas di basis data lokal.
+  * *Paragraf 2:* Mengacu pada Gambar 4.48 (`MidtransCallbackController.php`), keaslian *signature key* diverifikasi menggunakan fungsi `hash_equals()` guna menangkal *timing attack*, diikuti pengecekan status transaksi terdahulu untuk menjaga sifat idempoten sebelum memperbarui status tagihan menjadi lunas di basis data lokal.
 
 #### 4.3.4 Implementasi Penjadwalan dan Notifikasi (1 Paragraf Pengantar dan 3 Poin)
 * **Paragraf Pengantar:** Otomasi operasional indekos memadukan penjadwal tugas berkala di *server* dengan pengiriman pesan WhatsApp dan surel resmi sehingga penagihan tanggal 10 dan pengiriman kuitansi berjalan tepat waktu tanpa intervensi manual.
-* **Poin 1: Implementasi Penjadwalan Tugas Otomatis / *Task Scheduler Cron Job* (Gambar 4.49, 2 Paragraf):**
+* **Poin 1: Implementasi Penjadwalan Tugas Otomatis / *Task Scheduler Cron Job* (`routes/console.php`, Gambar 4.49, 2 Paragraf):**
   * *Paragraf 1:* Penerbitan tagihan rutin dan pembersihan transaksi kedaluwarsa diotomatisasi melalui fitur penjadwal tugas Laravel dengan mengaktifkan satu layanan *cron* di tingkat *server*.
-  * *Paragraf 2:* Pada Gambar 4.49, perintah penerbitan tagihan bulanan (`tagihan:generate-bulanan`) dijadwalkan setiap tanggal 1 pukul 00:05 WIB, sedangkan perintah pemeriksaan keterlambatan (`tagihan:proses-keterlambatan`) dijalankan setiap hari pukul 01:00 WIB untuk menandai masa tenggang lewat tanggal 10 dan menerapkan denda *flat* 5% satu kali lintas bulan dengan perlindungan metode `withoutOverlapping()` agar eksekusi tidak tumpang-tindih.
-* **Poin 2: Implementasi Integrasi Layanan Pesan *WhatsApp Gateway* Fonnte (Gambar 4.50, 2 Paragraf):**
+  * *Paragraf 2:* Pada Gambar 4.49 (`routes/console.php`), perintah penerbitan tagihan bulanan (`tagihan:generate-bulanan`) dijadwalkan setiap tanggal 1 pukul 00:05 WIB, sedangkan perintah pemeriksaan keterlambatan (`tagihan:proses-keterlambatan`) dijalankan setiap hari pukul 01:00 WIB untuk menandai masa tenggang lewat tanggal 10 dan menerapkan denda *flat* 5% satu kali lintas bulan dengan perlindungan metode `withoutOverlapping()` agar eksekusi tidak tumpang-tindih.
+* **Poin 2: Implementasi Integrasi Layanan Pesan *WhatsApp Gateway* Fonnte (`FonnteService.php`, Gambar 4.50, 2 Paragraf):**
   * *Paragraf 1:* Pengiriman pengingat tagihan bulanan dan konfirmasi reservasi ke nomor ponsel penyewa dijalankan melalui API Fonnte setelah nomor tujuan distandarkan ke format panggilan internasional.
-  * *Paragraf 2:* Kode pada Gambar 4.50 mengubah awalan nomor telepon pengguna ke kode negara Indonesia, mengirimkan permintaan *HTTP POST* berotorisasi token rahasia menuju *server* Fonnte, lalu memeriksa kode status HTTP beserta respons JSON untuk memastikan pesan terkirim.
-* **Poin 3: Implementasi Integrasi Pengiriman Dokumen Tagihan via *Email Gateway* SMTP (Gambar 4.51, 2 Paragraf):**
+  * *Paragraf 2:* Kode pada Gambar 4.50 (`FonnteService.php`) mengubah awalan nomor telepon pengguna ke kode negara Indonesia, mengirimkan permintaan *HTTP POST* berotorisasi token rahasia menuju *server* Fonnte, lalu memeriksa kode status HTTP beserta respons JSON untuk memastikan pesan terkirim.
+* **Poin 3: Implementasi Integrasi Pengiriman Dokumen Tagihan via *Email Gateway* SMTP (`TagihanBulanMail.php`, Gambar 4.51, 2 Paragraf):**
   * *Paragraf 1:* Surat tagihan resmi dan kuitansi sewa dikirimkan otomatis melalui protokol SMTP berenkripsi TLS dengan memanfaatkan antrean pesan (*message queue*) di latar belakang agar antarmuka web tetap responsif.
-  * *Paragraf 2:* Sebagaimana tampak pada Gambar 4.51, kelas pengirim menerapkan antarmuka `ShouldQueue` untuk eksekusi asinkron, mengatur subjek surat bermuatan nomor tagihan pada metode `envelope()`, serta merakit rincian sewa pokok, denda, dan tautan portal ke dalam templat surel melalui metode `content()`.
+  * *Paragraf 2:* Sebagaimana tampak pada Gambar 4.51 (`TagihanBulanMail.php`), kelas pengirim menerapkan antarmuka `ShouldQueue` untuk eksekusi asinkron, mengatur subjek surat bermuatan nomor tagihan pada metode `envelope()`, serta merakit rincian sewa pokok, denda, dan tautan portal ke dalam templat surel melalui metode `content()`.
 
 ---
 
 ### 4.4 Pengujian Sistem (1 Paragraf Pengantar, Tabel 4.1 [60 Skenario], dan 1 Paragraf Penutup)
 * **Paragraf Pengantar (Metode *Black Box Testing*):** Pengujian fungsionalitas sistem dilaksanakan menggunakan metode kotak hitam (*black box testing*) untuk memeriksa kesesuaian antara masukan data dan respons antarmuka aplikasi pada 6 domain operasional utama.
 * **Tabel 4.1: Hasil Pengujian Fungsionalitas Sistem (*Black Box Testing*, 60 Skenario Uji):**
-  1. **Domain I: Autentikasi, Hak Akses & Profil Pengguna (Skenario 1 sampai 12):**
+  1. **Domain I: Autentikasi Hak Akses & Profil Pengguna (Skenario 1 sampai 12):**
      - Menguji *login* Administrator (kredensial valid, sandi salah, *email* tidak terdaftar, dan kewajiban ganti sandi saat *login* pertama), *login* Penyewa Aktif (valid dan sandi salah), lupa kata sandi (*email* terdaftar, tidak terdaftar, dan pembaruan token valid), pendaftaran akun Calon Penyewa baru, serta pelengkapan profil (nomor WhatsApp valid format Indonesia dibanding masukan huruf/simbol). Seluruh 12 skenario **Berhasil**.
   2. **Domain II: Portal Publik, Katalog & *Guest Chat* (Skenario 13 sampai 22):**
      - Menguji akses beranda publik 32 kamar, penyaringan katalog berdasarkan lantai (Lantai 1) dan tipe (VIP), akses detail kamar berstatus "Tersedia" dibanding "Terisi", tombol pintasan WhatsApp pengelola, pembukaan dan pengiriman pesan *widget Guest Chat* tanpa *login*, ketahanan riwayat obrolan saat halaman dimuat ulang (*refresh*), serta tampilan galeri foto dan panel lipat FAQ. Seluruh 10 skenario **Berhasil**.
@@ -468,7 +554,8 @@ Bagian saran menyajikan lima poin usulan konkret dan singkat *to the point* untu
 ---
 
 ## DAFTAR PUSTAKA (`[1]` sampai `[30]`)
-Naskah ditutup dengan 30 referensi ilmiah berformat IEEE yang menopang seluruh argumen pada Bab 1 hingga Bab 3:
-* **Referensi `[1]` sampai `[5]`:** Mendukung pemetaan masalah dan solusi pada latar belakang Bab 1, meliputi sistem pemesanan kost berbasis web Laravel, *e-kost*, pemantauan rumah kos dan pembayarannya, integrasi *payment gateway* Midtrans, serta aplikasi kas berbasis web dan WhatsApp Gateway.
-* **Referensi `[6]` sampai `[28]`:** Menopang 12 sub-bab tinjauan pustaka pada Bab 2, mencakup konsep SIM `[6, 7]`, *E-Commerce* B2C dan *Property Management System* `[8, 9]`, *Web Application* `[10, 11]`, UI/UX dan *Design System* `[12, 13]`, arsitektur MVC Laravel `[14, 15]`, RDBMS dan normalisasi basis data `[16, 17]`, MySQL dan pengindeksan `[18, 19]`, Midtrans *Payment Gateway* `[20, 21]`, WhatsApp Gateway Fonnte `[22, 23]`, SMTP *Mail Gateway* dan notifikasi surel `[24, 25]`, *Cron Job* dan penjadwalan notifikasi otomatis `[26, 27]`, serta metode pengembangan sistem *Waterfall* `[28]`.
-* **Referensi `[29]` sampai `[30]`:** Melandasi metode penelitian pada Bab 3, yaitu metode *Research and Development* (R&D) `[29]` serta metode penelitian kualitatif dan R&D menurut Sugiyono `[30]`.
+Naskah ditutup dengan **30 referensi ilmiah berformat IEEE** (`1.021 kata`, Word Hal. 101–103 / nomor cetak `87`–`89`) dengan rentang halaman ber-en-dash (`–`), singkatan jurnal standar IEEE, dan DOI teks polos yang memetakan seluruh argumen Bab 1 hingga Bab 3 (rincian lengkap per nomor sitasi tersedia pada tabel **Peta Sebaran Sitasi** di bagian awal dokumen ini):
+* **Referensi `[1]` sampai `[5]` (Bab 1 — 5 sitasi):** Mendukung pemetaan masalah dan solusi pada `1.1 Latar Belakang` Paragraf 1–5, meliputi sistem pemesanan kost berbasis web Laravel `[1]`, *e-kost* `[2]`, pemantauan rumah kos dan pembayarannya `[3]`, integrasi *payment gateway* Midtrans `[4]`, serta aplikasi kas berbasis web dan WhatsApp Gateway `[5]`.
+* **Referensi `[6]` sampai `[28]` (Bab 2 — 23 sitasi):** Menopang 12 subbab tinjauan pustaka pada Bab 2, mencakup konsep SIM `[6]`–`[7]`, *E-Commerce* B2C dan *Property Management System* `[8]`–`[9]`, *Web Application* `[10]`–`[11]`, UI/UX dan *Design System* `[12]`–`[13]`, arsitektur MVC Laravel & *Service Layer* `[14]`–`[15]`, RDBMS dan normalisasi basis data 3NF `[16]`–`[17]`, MySQL dan InnoDB/*indexing* `[18]`–`[19]`, Midtrans *Payment Gateway* & SHA-512 `[20]`–`[21]`, WhatsApp Gateway Fonnte `[22]`–`[23]`, SMTP *Mail Gateway* dan notifikasi surel `[24]`–`[25]`, *Cron Job* dan penjadwalan notifikasi otomatis `[26]`–`[27]`, serta metode pengembangan sistem *Waterfall* `[28]`.
+* **Referensi `[29]` sampai `[30]` (Bab 3 — 2 sitasi):** Melandasi metode penelitian pada Bab 3, yaitu metode *Research and Development* (R&D) `[29]` pada `3.2 Jenis Penelitian` serta metode penelitian kualitatif dan wawancara mendalam menurut Sugiyono `[30]` pada `3.4 Teknik Pengumpulan Data`.
+* **Bab 4 & Bab 5 (0 sitasi):** Bebas sitasi sepenuhnya.
