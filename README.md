@@ -1,7 +1,7 @@
 # Asri Boarding House - Sistem Informasi Manajemen Kost Terintegrasi
 
 <p align="center">
-  <a href="https://asriboardinghouse.weatso.id/" target="_blank">
+  <a href="https://asriboardinghouse.evory.id/" target="_blank">
     <img src="public/images/logo/logo-asri.png" alt="Asri Boarding House Logo" width="160" onerror="this.src='https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg'; this.width=260;">
   </a>
 </p>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://asriboardinghouse.weatso.id/"><img src="https://img.shields.io/badge/Production_Live-asriboardinghouse.weatso.id-0070f3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Production Website"></a>
+  <a href="https://asriboardinghouse.evory.id/"><img src="https://img.shields.io/badge/Production_Live-asriboardinghouse.evory.id-0070f3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Production Website"></a>
   <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 12"></a>
   <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-%5E8.2-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.2+"></a>
   <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-8.x-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL 8.x"></a>
@@ -26,9 +26,9 @@
 
 ## 📌 Tautan Penting Aplikasi (Live Links)
 
-* 🌐 **Website Utama (Produksi)**: [https://asriboardinghouse.weatso.id/](https://asriboardinghouse.weatso.id/)
-* 🔐 **Portal Masuk (Login)**: [https://asriboardinghouse.weatso.id/login](https://asriboardinghouse.weatso.id/login)
-* 🛏️ **Katalog & Booking Kamar**: [https://asriboardinghouse.weatso.id/#kamar](https://asriboardinghouse.weatso.id/#kamar)
+* 🌐 **Website Utama (Produksi)**: [https://asriboardinghouse.evory.id/](https://asriboardinghouse.evory.id/)
+* 🔐 **Portal Masuk (Login)**: [https://asriboardinghouse.evory.id/login](https://asriboardinghouse.evory.id/login)
+* 🛏️ **Katalog & Booking Kamar**: [https://asriboardinghouse.evory.id/#kamar](https://asriboardinghouse.evory.id/#kamar)
 * 📖 **Spesifikasi Lengkap Produk (PRD)**: [Blueprint/product_requirement_document_kost.md](Blueprint/product_requirement_document_kost.md)
 * 📐 **Master Blueprint & Kebijakan Bisnis Final**: [Blueprint/Blueprint_Projek_Web_Asri_Boarding_House.md](Blueprint/Blueprint_Projek_Web_Asri_Boarding_House.md)
 
