@@ -100,7 +100,7 @@
                         @elseif(in_array($reservasi->status, ['dp', 'lunas']))
                             📢 <span class="font-black text-blue-600 dark:text-blue-400">Langkah Saat Ini (Langkah 4):</span> Pembayaran awal Anda berhasil diverifikasi secara otomatis! Harap tunggu admin memvalidasi data dan mengaktifkan sewa kamar Anda secara resmi.
                         @elseif($reservasi->status === 'dikonfirmasi')
-                            📢 <span class="font-black text-green-600 dark:text-green-400">Langkah Saat Ini (Langkah 5):</span> Reservasi selesai! Kamar Anda sudah aktif. Silakan salin Kode Akses Kamar digital Anda di bawah dan masuk ke Dashboard utama Anda.
+                            📢 <span class="font-black text-green-600 dark:text-green-400">Langkah Saat Ini (Langkah 5):</span> Reservasi selesai! Kamar Anda sudah aktif. Silakan masuk ke Dashboard utama untuk melihat detail kamar, riwayat tagihan, dan nota pembayaran Anda.
                         @endif
                     </div>
                 </div>

@@ -91,7 +91,30 @@ class Penyewa extends Model
         return $this->reservasi()
             ->where('is_dp', false)
             ->whereIn('status', ['lunas', 'dikonfirmasi'])
-            ->where('tanggal_selesai', '>=', $checkDate)
+            ->whereDate('tanggal_selesai', '>', $checkDate)
+            ->exists();
+    }
+
+    /**
+     * Cek apakah tanggal tagihan masih tercakup oleh kontrak reservasi aktif
+     * (Full Payment maupun kontrak DP multi-bulan yang sisa 70%-nya sudah ditagihkan di awal).
+     */
+    public function hasActiveCoveredContract(?string $targetDate = null): bool
+    {
+        $checkDate = $targetDate
+            ? \Illuminate\Support\Carbon::parse($targetDate)->toDateString()
+            : \Illuminate\Support\Carbon::today()->toDateString();
+
+        return $this->reservasi()
+            ->whereIn('status', ['lunas', 'dikonfirmasi'])
+            ->whereDate('tanggal_selesai', '>', $checkDate)
+            ->where(function ($query) {
+                $query->where('is_dp', false)
+                    ->orWhere(function ($q) {
+                        $q->where('is_dp', true)
+                            ->where('durasi', '>', 1);
+                    });
+            })
             ->exists();
     }
 

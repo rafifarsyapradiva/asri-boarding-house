@@ -34,11 +34,38 @@ class Tagihan extends Model
     ];
 
     /**
-     * Accessor untuk nominal deposit
+     * Cek apakah tagihan merupakan tagihan pelunasan penuh dari reservasi online.
+     */
+    public function getIsFullPaymentInvoiceAttribute(): bool
+    {
+        return str_contains($this->keterangan ?? '', 'Full Payment');
+    }
+
+    /**
+     * Accessor untuk nominal deposit.
+     * Tagihan Full Payment reservasi online tidak menagihkan deposit ke tagihan;
+     * selisih nominal_total - nominal_pokok pada data lama adalah biaya sewa multi-bulan.
      */
     public function getNominalDepositAttribute(): int
     {
-        return max(0, $this->nominal_total - $this->nominal_pokok - $this->nominal_denda);
+        if ($this->is_full_payment_invoice) {
+            return 0;
+        }
+
+        return max(0, (int) ($this->nominal_total - $this->nominal_pokok - $this->nominal_denda));
+    }
+
+    /**
+     * Accessor untuk menampilkan harga pokok sewa secara akurat di detail tagihan
+     * (termasuk data historis Full Payment multi-bulan sebelum perbaikan nominal_pokok).
+     */
+    public function getNominalPokokDisplayAttribute(): float
+    {
+        if ($this->is_full_payment_invoice && $this->nominal_total > $this->nominal_pokok) {
+            return max(0, (float) $this->nominal_total - (float) $this->nominal_denda);
+        }
+
+        return (float) $this->nominal_pokok;
     }
 
     /**

@@ -415,4 +415,161 @@ class TenantLifecycleFixesTest extends TestCase
 
         \Illuminate\Support\Carbon::setTestNow();
     }
+
+    /**
+     * Test 8: Full payment contract ending exactly on day 1 (e.g. 2026-09-01 to 2026-10-01)
+     * must be billed on 2026-10-01 for the renewal month (no off-by-one free month).
+     */
+    public function test_full_payment_ending_on_billing_date_is_billed_for_renewal(): void
+    {
+        $tenant = Penyewa::create([
+            'user_id' => $this->user->id,
+            'kamar_id' => $this->kamar->id,
+            'nik' => '3374115212030009',
+            'tanggal_masuk' => '2026-09-01',
+            'tanggal_keluar_seharusnya' => '2026-10-01',
+            'nama_wali' => 'Wali Test',
+            'no_wali' => '081122334455',
+            'deposit' => 0,
+            'status' => 'aktif',
+            'tanggal_billing' => 1,
+            'tipe_sewa' => 'bulanan',
+            'durasi' => 1,
+            'harga_sewa' => 1000000,
+        ]);
+
+        Reservasi::create([
+            'user_id' => $this->user->id,
+            'kamar_id' => $this->kamar->id,
+            'penyewa_id' => $tenant->id,
+            'tipe_sewa' => 'bulanan',
+            'tanggal_mulai' => '2026-09-01',
+            'tanggal_selesai' => '2026-10-01',
+            'durasi' => 1,
+            'total_harga' => 1000000,
+            'status' => 'dikonfirmasi',
+            'metode_pembayaran' => 'midtrans',
+            'is_dp' => false,
+            'nominal_dp' => 0,
+            'nominal_sisa' => 0,
+            'order_id' => 'RSV-BOUNDARY-1',
+        ]);
+
+        \Illuminate\Support\Carbon::setTestNow('2026-10-01 00:05:00');
+        $this->assertFalse($tenant->hasActiveFullPayment('2026-10-01'));
+        $this->assertFalse($tenant->hasActiveCoveredContract('2026-10-01'));
+
+        app(BillingService::class)->generateTagihanBulanan();
+
+        $tagihan = Tagihan::where('penyewa_id', $tenant->id)
+            ->where('periode_bulan', 10)
+            ->where('periode_tahun', 2026)
+            ->first();
+        $this->assertNotNull($tagihan, 'Tenant whose 1-month lease ended on 2026-10-01 must be billed for October.');
+        \Illuminate\Support\Carbon::setTestNow();
+    }
+
+    /**
+     * Test 9: Multi-month DP 30% contract (e.g. 12 months) is not double-billed on top of injectSisaDp
+     * while the contracted period is active.
+     */
+    public function test_multi_month_dp_tenant_is_not_double_billed_during_active_contract(): void
+    {
+        $tenant = Penyewa::create([
+            'user_id' => $this->user->id,
+            'kamar_id' => $this->kamar->id,
+            'nik' => '3374115212030010',
+            'tanggal_masuk' => '2026-09-26',
+            'tanggal_keluar_seharusnya' => '2027-09-26',
+            'nama_wali' => 'Wali DP',
+            'no_wali' => '081122334477',
+            'deposit' => 0,
+            'status' => 'aktif',
+            'tanggal_billing' => 1,
+            'tipe_sewa' => 'bulanan',
+            'durasi' => 12,
+            'harga_sewa' => 1283380,
+        ]);
+
+        Reservasi::create([
+            'user_id' => $this->user->id,
+            'kamar_id' => $this->kamar->id,
+            'penyewa_id' => $tenant->id,
+            'tipe_sewa' => 'bulanan',
+            'tanggal_mulai' => '2026-09-26',
+            'tanggal_selesai' => '2027-09-26',
+            'durasi' => 12,
+            'total_harga' => 15400560,
+            'status' => 'dikonfirmasi',
+            'metode_pembayaran' => 'midtrans',
+            'is_dp' => true,
+            'nominal_dp' => 4620168,
+            'nominal_sisa' => 10780392,
+            'order_id' => 'RSV-DP-12M-1',
+        ]);
+
+        \Illuminate\Support\Carbon::setTestNow('2026-10-01 00:05:00');
+        $this->assertFalse($tenant->hasActiveFullPayment('2026-10-01'));
+        $this->assertTrue($tenant->hasActiveCoveredContract('2026-10-01'));
+
+        app(BillingService::class)->generateTagihanBulanan();
+
+        $tagihanOct = Tagihan::where('penyewa_id', $tenant->id)
+            ->where('periode_bulan', 10)
+            ->where('periode_tahun', 2026)
+            ->first();
+        $this->assertNull($tagihanOct, 'Multi-month DP tenant must not be double-billed during covered lease period.');
+        \Illuminate\Support\Carbon::setTestNow();
+    }
+
+    /**
+     * Test 10: injectLunasPenuh for multi-month reservation records full nominal_pokok and zero deposit.
+     */
+    public function test_inject_lunas_penuh_multi_month_sets_accurate_pokok_and_zero_deposit(): void
+    {
+        \Illuminate\Support\Facades\Event::fake([\App\Events\PembayaranBerhasil::class]);
+
+        $tenant = Penyewa::create([
+            'user_id' => $this->user->id,
+            'kamar_id' => $this->kamar->id,
+            'nik' => '3374115212030011',
+            'tanggal_masuk' => '2026-12-10',
+            'tanggal_keluar_seharusnya' => '2027-03-10',
+            'nama_wali' => 'Wali 3Bln',
+            'no_wali' => '081122334488',
+            'deposit' => 0,
+            'status' => 'aktif',
+            'tanggal_billing' => 1,
+            'tipe_sewa' => 'bulanan',
+            'durasi' => 3,
+            'harga_sewa' => 712500,
+        ]);
+
+        $reservasi = Reservasi::create([
+            'user_id' => $this->user->id,
+            'kamar_id' => $this->kamar->id,
+            'penyewa_id' => $tenant->id,
+            'tipe_sewa' => 'bulanan',
+            'tanggal_mulai' => '2026-12-10',
+            'tanggal_selesai' => '2027-03-10',
+            'durasi' => 3,
+            'total_harga' => 2137500,
+            'status' => 'lunas',
+            'metode_pembayaran' => 'midtrans',
+            'is_dp' => false,
+            'nominal_dp' => 0,
+            'nominal_sisa' => 0,
+            'order_id' => 'RSV-3M-TEST-1',
+        ]);
+
+        app(BillingService::class)->injectLunasPenuh($tenant, $reservasi, $this->admin->id);
+
+        $tagihan = Tagihan::where('penyewa_id', $tenant->id)->first();
+        $this->assertNotNull($tagihan);
+        $this->assertEquals(2137500, (int) $tagihan->nominal_pokok);
+        $this->assertEquals(2137500, (int) $tagihan->nominal_total);
+        $this->assertEquals(0, $tagihan->nominal_deposit);
+        $this->assertStringContainsString('3 bulan', $tagihan->keterangan);
+        $this->assertStringContainsString('Full Payment', $tagihan->keterangan);
+    }
 }

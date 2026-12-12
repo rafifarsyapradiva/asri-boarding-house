@@ -67,6 +67,26 @@ class LandingViewsTest extends TestCase
     }
 
     #[Test]
+    public function occupied_kamar_detail_hides_booking_form_and_shows_occupied_notice()
+    {
+        $kamar = Kamar::create([
+            'nomor_kamar' => 'B203',
+            'tipe' => 'vip',
+            'status' => 'terisi',
+            'harga_bulan' => 1400000,
+            'lantai' => 1,
+            'luas_m2' => 24,
+        ]);
+
+        $response = $this->get(route('landing.show', $kamar->id));
+
+        $response->assertStatus(200);
+        $response->assertSee('Kamar Sedang Terisi');
+        $response->assertDontSee('id="form-booking-real"', false);
+        $response->assertDontSee('id="form-simulasi"', false);
+    }
+
+    #[Test]
     public function faq_page_renders_successfully()
     {
         Faq::create([

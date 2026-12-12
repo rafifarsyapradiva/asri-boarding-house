@@ -65,7 +65,7 @@
                             <h4 class="font-black text-xs uppercase tracking-wider text-black dark:text-slate-200 mb-2">Rincian Pembayaran</h4>
                             <div class="flex justify-between text-xs font-bold uppercase tracking-wide">
                                 <span>Harga Pokok Sewa</span>
-                                <span>Rp {{ number_format($tagihan->nominal_pokok, 0, ',', '.') }}</span>
+                                <span>Rp {{ number_format($tagihan->nominal_pokok_display, 0, ',', '.') }}</span>
                             </div>
                             @if($tagihan->nominal_deposit > 0)
                                 <div class="flex justify-between text-xs font-bold uppercase tracking-wide">

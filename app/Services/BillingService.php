@@ -40,17 +40,16 @@ class BillingService
             // Optimasi pemrosesan data massal menggunakan chunking
             Penyewa::where('status', 'aktif')
                 ->where('tipe_sewa', 'bulanan')
-                ->whereNotIn('tipe_sewa', ['harian', 'mingguan'])
                 ->where('tanggal_masuk', '<=', $tanggalTagihan)
                 ->with(['kamar'])
                 ->chunkById(100, function ($penyewaList) use ($now, $periodeBulan, $periodeTahun, $tanggalTagihan, $tanggalJatuhTempo) {
                     foreach ($penyewaList as $penyewa) {
                         try {
-                            // Proteksi Skema Pelunasan Penuh (Full Payment Upfront):
-                            // Lewati penyewa jika memiliki reservasi Full Payment yang masih aktif
-                            // dan tanggal tagihan bulan ini masih berada di dalam rentang kontrak sewa.
-                            if ($penyewa->hasActiveFullPayment($tanggalTagihan)) {
-                                Log::info("Penyewa ID {$penyewa->id} dilewati dari penagihan bulanan karena terikat kontrak Full Payment aktif.");
+                            // Proteksi Kontrak Aktif (Full Payment Upfront & DP Multi-Bulan):
+                            // Lewati penyewa jika tanggal tagihan bulan ini masih tercakup
+                            // oleh rentang kontrak reservasi yang sudah dibayar / ditagihkan di muka.
+                            if ($penyewa->hasActiveCoveredContract($tanggalTagihan)) {
+                                Log::info("Penyewa ID {$penyewa->id} dilewati dari penagihan bulanan karena masih dalam masa kontrak reservasi aktif.");
                                 continue;
                             }
 
@@ -296,6 +295,16 @@ class BillingService
         $tahunMulai = $tanggalMasuk->year;
 
         DB::transaction(function () use ($penyewa, $reservasi, $bulanMulai, $tahunMulai, $adminId) {
+            $durasi = (int) ($reservasi->durasi ?? 1);
+            $satuan = match ($reservasi->tipe_sewa) {
+                'harian' => 'hari',
+                'mingguan' => 'minggu',
+                default => 'bulan',
+            };
+            $keteranganFullPayment = $durasi > 1
+                ? "Tagihan sewa {$durasi} {$satuan} lunas via Reservasi Online (Full Payment)."
+                : 'Tagihan bulan pertama lunas via Reservasi Online (Full Payment).';
+
             // Cek jika tagihan sudah terlanjur dibuat oleh scheduler
             $tagihan = Tagihan::where([
                 'penyewa_id' => $penyewa->id,
@@ -305,12 +314,12 @@ class BillingService
 
             if ($tagihan) {
                 $tagihan->update([
-                    'nominal_pokok' => $penyewa->harga_sewa ?? ($penyewa->kamar ? $penyewa->kamar->harga_bulan : 0),
+                    'nominal_pokok' => $reservasi->total_harga,
                     'nominal_denda' => 0,
                     'nominal_total' => $reservasi->total_harga,
                     'status' => 'lunas',
                     'metode_pembayaran' => $reservasi->metode_pembayaran,
-                    'keterangan' => 'Tagihan bulan pertama lunas via Reservasi Online (Full Payment).',
+                    'keterangan' => $keteranganFullPayment,
                 ]);
             } else {
                 // [1] Buat Tagihan dengan status langsung 'lunas'
@@ -321,13 +330,13 @@ class BillingService
                     'periode_tahun'       => $tahunMulai,
                     'tanggal_tagihan'     => Carbon::create($tahunMulai, $bulanMulai, 1),
                     'tanggal_jatuh_tempo' => Carbon::create($tahunMulai, $bulanMulai, 10),
-                    'nominal_pokok'       => $penyewa->harga_sewa ?? ($penyewa->kamar ? $penyewa->kamar->harga_bulan : 0),
+                    'nominal_pokok'       => $reservasi->total_harga,
                     'nominal_denda'       => 0,
                     'nominal_total'       => $reservasi->total_harga,
                     'bulan_keterlambatan' => 0,
                     'status'              => 'lunas',
                     'metode_pembayaran'   => $reservasi->metode_pembayaran,
-                    'keterangan'          => 'Tagihan bulan pertama lunas via Reservasi Online (Full Payment).',
+                    'keterangan'          => $keteranganFullPayment,
                 ]);
             }
 

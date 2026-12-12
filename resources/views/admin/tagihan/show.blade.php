@@ -97,7 +97,7 @@
                         <div class="mt-8 border-t-2 border-black dark:border-white pt-6 space-y-3 bg-slate-50 dark:bg-slate-900 border-2 border-black dark:border-white p-5 rounded-none shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,1)]">
                             <div class="flex justify-between items-center text-sm">
                                 <span class="text-slate-500 dark:text-slate-400 font-extrabold uppercase text-xs">Harga Pokok Kamar:</span>
-                                <span class="font-black text-slate-800 dark:text-slate-100">Rp {{ number_format($tagihan->nominal_pokok, 0, ',', '.') }}</span>
+                                <span class="font-black text-slate-800 dark:text-slate-100">Rp {{ number_format($tagihan->nominal_pokok_display, 0, ',', '.') }}</span>
                             </div>
                             @if($tagihan->nominal_deposit > 0)
                                 <div class="flex justify-between items-center text-sm">

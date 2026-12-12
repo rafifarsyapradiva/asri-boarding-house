@@ -42,7 +42,7 @@
                             </div>
                             <div>
                                 <span class="text-xs text-slate-400 font-medium uppercase">Tipe Sewa & Durasi</span>
-                                <p class="text-sm font-bold text-slate-800 dark:text-slate-100 capitalize mt-0.5">{{ $reservasi->tipe_sewa }} ({{ $reservasi->durasi }} Bulan)</p>
+                                <p class="text-sm font-bold text-slate-800 dark:text-slate-100 capitalize mt-0.5">{{ $reservasi->tipe_sewa }} ({{ $reservasi->durasi }} {{ $reservasi->tipe_sewa === 'harian' ? 'Hari' : ($reservasi->tipe_sewa === 'mingguan' ? 'Minggu' : 'Bulan') }})</p>
                             </div>
                             <div>
                                 <span class="text-xs text-slate-400 font-medium uppercase">Rentang Sewa</span>

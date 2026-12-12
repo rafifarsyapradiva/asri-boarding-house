@@ -173,7 +173,8 @@
         .dark .bg-slate-900 {
             background-color: #030712 !important;
         }
-        .dark .bg-slate-50 {
+        .dark .bg-slate-50,
+        .dark .bg-gray-50 {
             background-color: #0b0f19 !important;
         }
         .dark .bg-white {
@@ -190,6 +191,74 @@
         }
         .dark .text-slate-800, .dark .text-gray-800 {
             color: #f1f5f9 !important; /* slate-100 */
+        }
+        /* Ensure dark-converted white surfaces get legible light text, while preserving black text on yellow/green accents */
+        .dark .bg-white.text-black,
+        .dark .bg-white .text-black,
+        .dark .bg-white input,
+        .dark .bg-white select,
+        .dark .bg-white textarea {
+            color: #f9fafb !important;
+        }
+        .dark .bg-white input:focus,
+        .dark .bg-white select:focus,
+        .dark .bg-white textarea:focus {
+            background-color: #1f2937 !important;
+            color: #f9fafb !important;
+        }
+        .dark .bg-white select option {
+            background-color: #111827;
+            color: #f9fafb;
+        }
+        .dark .bg-yellow-400,
+        .dark .bg-yellow-400.text-black,
+        .dark .bg-yellow-400 .text-black,
+        .dark .bg-yellow-300,
+        .dark .bg-yellow-300.text-black,
+        .dark .bg-yellow-300 .text-black,
+        .dark .bg-yellow-100,
+        .dark .bg-yellow-100.text-black,
+        .dark .bg-yellow-100 .text-black,
+        .dark .bg-yellow-50,
+        .dark .bg-yellow-50.text-black,
+        .dark .bg-yellow-50 .text-black,
+        .dark .bg-\[\#25D366\],
+        .dark .bg-\[\#25D366\].text-black,
+        .dark .bg-\[\#25D366\] .text-black {
+            color: #000000 !important;
+        }
+        .dark .bg-yellow-100 .text-gray-700,
+        .dark .bg-yellow-50.text-slate-800,
+        .dark .bg-yellow-50 .text-slate-800 {
+            color: #1f2937 !important;
+        }
+        /* Dark-converted white cards nested inside yellow sections (#cara-booking, auth panel) keep white text */
+        .dark .bg-yellow-400 .bg-white,
+        .dark .bg-yellow-400 .bg-white.text-black,
+        .dark .bg-yellow-400 .bg-white .text-black,
+        .dark .bg-yellow-100 .bg-white,
+        .dark .bg-yellow-100 .bg-white.text-black,
+        .dark .bg-yellow-100 .bg-white .text-black {
+            color: #f9fafb !important;
+        }
+        /* Restore black text on yellow badges/boxes nested inside dark-converted white cards */
+        .dark .bg-yellow-400 .bg-white .bg-yellow-400,
+        .dark .bg-white .bg-yellow-400,
+        .dark .bg-white .bg-yellow-400 .text-black,
+        .dark .bg-white .bg-yellow-100,
+        .dark .bg-white .bg-yellow-100 .text-black,
+        .dark .bg-white .bg-yellow-50,
+        .dark .bg-white .bg-yellow-50 .text-black {
+            color: #000000 !important;
+        }
+        .dark .hover\:bg-yellow-100:hover,
+        .dark .hover\:bg-yellow-400:hover {
+            color: #000000 !important;
+        }
+        .dark .bg-white .hover\:bg-gray-100:hover,
+        .dark button.bg-white.hover\:bg-gray-100:hover,
+        .dark a.bg-white.hover\:bg-gray-100:hover {
+            background-color: #1f2937 !important;
         }
 
         /* Shimmer placeholder fade transition */
@@ -537,46 +606,60 @@
                 });
             });
 
-            // GLOBAL Animations (All screen sizes)
-            // 1. Hero Text & Image Reveal on load
-            const tl = gsap.timeline();
-            
-            // Set initially hidden elements to visible (anti-FOUC)
-            gsap.set(".gsap-reveal", { visibility: "visible", opacity: 1 });
-            
-            tl.from(".hero-tagline", {
-                y: -30,
-                opacity: 0,
-                duration: 0.6,
-                ease: "back.out(1.5)",
-                delay: 0.2
-            })
-            .from(".hero-title-line", {
-                y: "100%",
-                opacity: 0,
-                duration: 0.8,
-                ease: "power4.out"
-            }, "-=0.3")
-            .from(".hero-description", {
-                y: 20,
-                opacity: 0,
-                duration: 0.6,
-                ease: "power2.out"
-            }, "-=0.4")
-            .from(".hero-cta-btn", {
-                scale: 0.9,
-                opacity: 0,
-                duration: 0.5,
-                stagger: 0.1,
-                ease: "back.out(1.8)"
-            }, "-=0.3")
-            .from(".hero-image-container", {
-                opacity: 0,
-                x: 50,
-                rotate: 3,
-                duration: 0.8,
-                ease: "power3.out"
-            }, "-=0.5");
+            // GLOBAL Animations (All screen sizes) - Guarded per target to avoid GSAP missing-target console warnings
+            const gsapReveals = document.querySelectorAll(".gsap-reveal");
+            if (gsapReveals.length > 0) {
+                gsap.set(gsapReveals, { visibility: "visible", opacity: 1 });
+            }
+
+            const hasHeroElements = document.querySelector(".hero-tagline, .hero-title-line, .hero-description, .hero-cta-btn, .hero-image-container");
+            if (hasHeroElements) {
+                const tl = gsap.timeline();
+
+                if (document.querySelector(".hero-tagline")) {
+                    tl.from(".hero-tagline", {
+                        y: -30,
+                        opacity: 0,
+                        duration: 0.6,
+                        ease: "back.out(1.5)",
+                        delay: 0.2
+                    });
+                }
+                if (document.querySelector(".hero-title-line")) {
+                    tl.from(".hero-title-line", {
+                        y: "100%",
+                        opacity: 0,
+                        duration: 0.8,
+                        ease: "power4.out"
+                    }, "-=0.3");
+                }
+                if (document.querySelector(".hero-description")) {
+                    tl.from(".hero-description", {
+                        y: 20,
+                        opacity: 0,
+                        duration: 0.6,
+                        ease: "power2.out"
+                    }, "-=0.4");
+                }
+                if (document.querySelector(".hero-cta-btn")) {
+                    tl.from(".hero-cta-btn", {
+                        scale: 0.9,
+                        opacity: 0,
+                        duration: 0.5,
+                        stagger: 0.1,
+                        ease: "back.out(1.8)"
+                    }, "-=0.3");
+                }
+                if (document.querySelector(".hero-image-container")) {
+                    tl.from(".hero-image-container", {
+                        opacity: 0,
+                        x: 50,
+                        rotate: 3,
+                        duration: 0.8,
+                        ease: "power3.out"
+                    }, "-=0.5");
+                }
+            }
         });
     </script>
 

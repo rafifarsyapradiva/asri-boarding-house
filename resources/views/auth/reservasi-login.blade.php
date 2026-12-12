@@ -40,12 +40,12 @@
         </div>
 
         <!-- Right panel: Form -->
-        <div class="col-span-12 lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center bg-white">
+        <div class="col-span-12 lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center bg-white dark:bg-slate-900">
             <div class="w-full max-w-md mx-auto">
                 <!-- Form Header -->
                 <div class="mb-8 text-center lg:text-left">
-                    <h2 class="text-3xl font-black text-black uppercase tracking-tight">Selamat Datang</h2>
-                    <p class="text-xs text-gray-600 mt-1.5 font-bold uppercase tracking-wide">Masuk untuk memesan kamar kost impian Anda secara instan.</p>
+                    <h2 class="text-3xl font-black text-black dark:text-white uppercase tracking-tight">Selamat Datang</h2>
+                    <p class="text-xs text-gray-600 dark:text-slate-300 mt-1.5 font-bold uppercase tracking-wide">Masuk untuk memesan kamar kost impian Anda secara instan.</p>
                 </div>
 
                 <!-- Global Validation Block Alert -->
@@ -77,8 +77,8 @@
 
                 <!-- Divider -->
                 <div class="relative flex items-center justify-center my-6">
-                    <span class="absolute inset-x-0 h-1 bg-black"></span>
-                    <span class="relative bg-white px-3 text-[10px] text-black font-black uppercase tracking-wider">ATAU MASUK SECARA MANUAL</span>
+                    <span class="absolute inset-x-0 h-1 bg-black dark:bg-white"></span>
+                    <span class="relative bg-white dark:bg-slate-900 px-3 text-[10px] text-black dark:text-white font-black uppercase tracking-wider">ATAU MASUK SECARA MANUAL</span>
                 </div>
 
                 <!-- Manual Login Form -->
@@ -87,13 +87,13 @@
 
                     <!-- Email Address -->
                     <div>
-                        <label for="email" class="block text-[11px] font-black uppercase tracking-wider text-black mb-2">Alamat Email</label>
+                        <label for="email" class="block text-[11px] font-black uppercase tracking-wider text-black dark:text-white mb-2">Alamat Email</label>
                         <div class="relative">
-                            <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-black">
+                            <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-black dark:text-white">
                                 ✉️
                             </span>
                             <input id="email" type="email" name="email" value="{{ old('email') }}" required autofocus autocomplete="username" placeholder="name@example.com"
-                                class="w-full border-4 border-black bg-white focus:bg-yellow-50 pl-10 pr-4 py-3.5 text-xs font-bold text-black outline-none transition duration-150 focus:ring-4 focus:ring-yellow-400 placeholder-gray-500"
+                                class="w-full border-4 border-black dark:border-white bg-white dark:bg-slate-900 focus:bg-yellow-50 dark:focus:bg-slate-800 pl-10 pr-4 py-3.5 text-xs font-bold text-black dark:text-white outline-none transition duration-150 focus:ring-4 focus:ring-yellow-400 placeholder-gray-500 shadow-[4px_4px_0px_0px_#000000] dark:shadow-[4px_4px_0px_0px_#ffffff]"
                                 data-testid="input-reservasi-email">
                         </div>
                     </div>
@@ -101,9 +101,9 @@
                     <!-- Password Component (Neobrutalism Theme) -->
                     <div>
                         <div class="flex justify-between items-center mb-2">
-                            <span class="block text-[11px] font-black uppercase tracking-wider text-black">Kata Sandi</span>
+                            <span class="block text-[11px] font-black uppercase tracking-wider text-black dark:text-white">Kata Sandi</span>
                             @if (Route::has('password.request'))
-                                <a class="text-[10px] font-black uppercase tracking-wider text-black hover:underline" href="{{ route('password.request') }}">
+                                <a class="text-[10px] font-black uppercase tracking-wider text-black dark:text-white hover:underline" href="{{ route('password.request') }}">
                                     Lupa sandi?
                                 </a>
                             @endif
@@ -121,11 +121,11 @@
                     <!-- Remember Me & Link -->
                     <div class="flex items-center justify-between pt-1">
                         <label for="remember_me" class="inline-flex items-center cursor-pointer group">
-                            <input id="remember_me" type="checkbox" name="remember" class="w-4 h-4 border-2 border-black text-black focus:ring-yellow-400 focus:ring-2 shadow-sm transition cursor-pointer" data-testid="input-remember">
-                            <span class="ms-2 text-xs text-black font-black uppercase tracking-wider group-hover:text-yellow-600 transition">Ingat Saya</span>
+                            <input id="remember_me" type="checkbox" name="remember" class="w-4 h-4 border-2 border-black dark:border-white text-black focus:ring-yellow-400 focus:ring-2 shadow-sm transition cursor-pointer" data-testid="input-remember">
+                            <span class="ms-2 text-xs text-black dark:text-white font-black uppercase tracking-wider group-hover:text-yellow-600 dark:group-hover:text-yellow-400 transition">Ingat Saya</span>
                         </label>
                         
-                        <a class="text-xs font-black uppercase tracking-wider text-black hover:underline" href="{{ route('reservasi.register') }}">
+                        <a class="text-xs font-black uppercase tracking-wider text-black dark:text-white hover:underline" href="{{ route('reservasi.register') }}">
                             Daftar Akun Baru
                         </a>
                     </div>

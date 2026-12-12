@@ -32,6 +32,31 @@ class TagihanTest extends TestCase
         $this->assertEquals(0, $tagihan->nominal_deposit);
     }
 
+    public function test_full_payment_multi_month_invoice_never_reports_deposit()
+    {
+        // Legacy production data shape: 3-month full payment with 1-month nominal_pokok
+        $legacyTagihan = new Tagihan([
+            'nominal_pokok' => 712500,
+            'nominal_denda' => 0,
+            'nominal_total' => 2137500,
+            'keterangan' => 'Tagihan bulan pertama lunas via Reservasi Online (Full Payment).',
+        ]);
+
+        $this->assertEquals(0, $legacyTagihan->nominal_deposit);
+        $this->assertEquals(2137500.0, $legacyTagihan->nominal_pokok_display);
+
+        // New data shape: nominal_pokok equals total_harga
+        $newTagihan = new Tagihan([
+            'nominal_pokok' => 2137500,
+            'nominal_denda' => 0,
+            'nominal_total' => 2137500,
+            'keterangan' => 'Tagihan sewa 3 bulan lunas via Reservasi Online (Full Payment).',
+        ]);
+
+        $this->assertEquals(0, $newTagihan->nominal_deposit);
+        $this->assertEquals(2137500.0, $newTagihan->nominal_pokok_display);
+    }
+
     public function test_status_badge_class_accessor_returns_correct_css_class()
     {
         $tagihanLunas = new Tagihan(['status' => 'lunas']);
