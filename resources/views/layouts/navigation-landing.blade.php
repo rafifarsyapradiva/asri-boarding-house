@@ -84,7 +84,7 @@
                     </a>
                     <form method="POST" action="{{ route('logout') }}" class="inline">
                         @csrf
-                        <button type="submit" class="px-4 py-3 min-h-[44px] inline-flex items-center justify-center bg-white hover:bg-gray-100 text-black text-xs font-black border-2 border-black dark:border-white uppercase tracking-wider neo-btn-shadow neo-btn-interactive">
+                        <button type="submit" class="px-4 py-3 min-h-[44px] inline-flex items-center justify-center bg-white hover:bg-gray-100 text-black dark:text-white text-xs font-black border-2 border-black dark:border-white uppercase tracking-wider neo-btn-shadow neo-btn-interactive">
                             Keluar
                         </button>
                     </form>
@@ -92,7 +92,7 @@
                     <a href="{{ route('reservasi.login') }}" class="px-4 py-3 min-h-[44px] inline-flex items-center justify-center bg-yellow-400 hover:bg-yellow-300 text-black text-xs font-black border-2 border-black dark:border-white uppercase tracking-wider neo-btn-shadow neo-btn-interactive">
                         Masuk
                     </a>
-                    <a href="{{ route('reservasi.register') }}" class="px-4 py-3 min-h-[44px] inline-flex items-center justify-center bg-white hover:bg-gray-100 text-black text-xs font-black border-2 border-black dark:border-white uppercase tracking-wider neo-btn-shadow neo-btn-interactive">
+                    <a href="{{ route('reservasi.register') }}" class="px-4 py-3 min-h-[44px] inline-flex items-center justify-center bg-white hover:bg-gray-100 text-black dark:text-white text-xs font-black border-2 border-black dark:border-white uppercase tracking-wider neo-btn-shadow neo-btn-interactive">
                         Daftar
                     </a>
                 @endauth
