@@ -13,7 +13,8 @@
 | **Lokasi Properti** | Jl. Maera Sari No.1/no.12, Tembalang, Kec. Tembalang, Kota Semarang, Jawa Tengah 50275 |
 | **Gaya Desain Utama** | *Neo-Brutalism UI* dengan Adaptabilitas *Light Mode* & *High-Contrast OLED Dark Mode* (`#030712`) |
 | **Berkas Konfigurasi Acuan** | `tailwind.config.js`, `resources/css/app.css`, `resources/views/layouts/app.blade.php`, dan `resources/views/layouts/landing.blade.php` |
-| **Dokumen Referensi Terkait** | [PRD-Asri-Boarding-House.md](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/PRD-Asri-Boarding-House.md), [TRD-Asri-Boarding-House.md](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/TRD-Asri-Boarding-House.md), & [AFD-Asri-Boarding-House.md](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/AFD-Asri-Boarding-House.md) |
+| **Berkas Desain Figma Resmi** | [Figma — Asri Boarding House (91 Layar + Design System)](https://www.figma.com/design/UPNfZdqHg4XOu2YGxaPSGt/asri-boarding-house?node-id=0-1) |
+| **Dokumen Referensi Terkait** | [PRD-Asri-Boarding-House.md](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/PRD-Asri-Boarding-House.md), [TRD-Asri-Boarding-House.md](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/TRD-Asri-Boarding-House.md), [AFD-Asri-Boarding-House.md](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/AFD-Asri-Boarding-House.md), & [FIGMA-DESIGN-INDEX.md](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/Figma/FIGMA-DESIGN-INDEX.md) |
 
 ---
 
@@ -311,6 +312,10 @@ Meskipun mengusung gaya visual yang berani, antarmuka mematuhi kaidah aksesibili
 ## 8. Panduan Penggunaan Praktis & Referensi AI (Developer Hand-off)
 
 Bagian ini disusun sebagai acuan cepat bagi pengembang maupun asisten AI ketika menambahkan halaman baru, membangun komponen tambahan, atau memelihara tampilan di dalam repositori **Asri Boarding House**.
+
+- **Berkas Figma Produksi**: https://www.figma.com/design/UPNfZdqHg4XOu2YGxaPSGt/asri-boarding-house?node-id=0-1
+- **Indeks Lengkap 91 Layar & Node ID**: [FIGMA-DESIGN-INDEX.md](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/Figma/FIGMA-DESIGN-INDEX.md)
+- **Token Desain W3C JSON (157 Variables)**: [figma-design-tokens.json](file:///c:/xampp/htdocs/asri-boarding-house/Documentation/Figma/figma-design-tokens.json)
 
 ### 8.1. Ringkasan Kelas Komponen Siap Pakai (`resources/css/app.css`)
 Saat membuat halaman baru di portal penyewa maupun administrator, selalu utamakan penggunaan kelas komponen terpusat berikut daripada menulis ulang rangkaian kelas utilitas panjang:

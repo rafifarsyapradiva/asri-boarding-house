@@ -1,0 +1,113 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "project": "Asri Boarding House",
+    "architectureVersion": "v248.0",
+    "figmaFileKey": "UPNfZdqHg4XOu2YGxaPSGt",
+    "figmaUrl": "https://www.figma.com/design/UPNfZdqHg4XOu2YGxaPSGt/asri-boarding-house?node-id=0-1",
+    "collections": {
+      "primitives": "VariableCollectionId:11:2",
+      "semanticLight": "VariableCollectionId:11:3",
+      "semanticDarkOled": "VariableCollectionId:11:4",
+      "spacingBorders": "VariableCollectionId:11:5"
+    }
+  },
+  "color": {
+    "brand": {
+      "primary": { "$value": "#FACC15", "$type": "color", "$description": "Brutalist Yellow (bg-yellow-400) — Contrast 13.6:1 with black" },
+      "hover": { "$value": "#EAB308", "$type": "color", "$description": "Brutalist Yellow Hover (bg-yellow-500) & Dark Table Header" },
+      "tableHeaderLight": { "$value": "#FDE047", "$type": "color", "$description": "Table Header Light (bg-yellow-300)" },
+      "yellowTint": { "$value": "#FEFCE8", "$type": "color", "$description": "Input focus & row hover tint (bg-yellow-50)" },
+      "whatsapp": { "$value": "#25D366", "$type": "color", "$description": "Official WhatsApp CTA & FAB" }
+    },
+    "light": {
+      "bgCanvas": { "$value": "#FFFFFF", "$type": "color", "$description": "Public canvas background" },
+      "bgPortal": { "$value": "#F8FAFC", "$type": "color", "$description": "Portal canvas background (bg-slate-50)" },
+      "bgSubtle": { "$value": "#F1F5F9", "$type": "color", "$description": "Secondary/disabled background (bg-slate-100)" },
+      "surfaceCard": { "$value": "#FFFFFF", "$type": "color", "$description": "Card & modal surface" },
+      "surfaceInput": { "$value": "#FFFFFF", "$type": "color", "$description": "Form input surface" },
+      "textPrimary": { "$value": "#000000", "$type": "color", "$description": "Primary text — Contrast 21:1 on #FFFFFF" },
+      "textSecondary": { "$value": "#334155", "$type": "color", "$description": "Secondary body text (slate-700)" },
+      "textMuted": { "$value": "#64748B", "$type": "color", "$description": "Muted metadata & placeholders (slate-500)" },
+      "borderMain": { "$value": "#000000", "$type": "color", "$description": "CSS var(--neo-border-color)" },
+      "focusRing": { "$value": "#2563EB", "$type": "color", "$description": "CSS var(--neo-focus-ring-color) WCAG AA" }
+    },
+    "darkOled": {
+      "bgCanvas": { "$value": "#030712", "$type": "color", "$description": "True OLED Black (.dark body)" },
+      "bgPortal": { "$value": "#0B0F19", "$type": "color", "$description": "Dark portal wrapper (.dark .bg-slate-50)" },
+      "surfaceCard": { "$value": "#111827", "$type": "color", "$description": "Dark card surface (.dark .bg-white)" },
+      "surfaceCardAlt": { "$value": "#1E293B", "$type": "color", "$description": "Dark slate-800 card surface" },
+      "surfaceInput": { "$value": "#0F172A", "$type": "color", "$description": "Dark form input surface (slate-900)" },
+      "textPrimary": { "$value": "#F9FAFB", "$type": "color", "$description": "Primary OLED text — Contrast 19.8:1 on #030712" },
+      "textSecondary": { "$value": "#E2E8F0", "$type": "color", "$description": "Secondary dark text (slate-200)" },
+      "textMuted": { "$value": "#94A3B8", "$type": "color", "$description": "Muted dark text (slate-400)" },
+      "borderMain": { "$value": "#FFFFFF", "$type": "color", "$description": ".dark var(--neo-border-color)" },
+      "focusRing": { "$value": "#60A5FA", "$type": "color", "$description": ".dark var(--neo-focus-ring-color)" }
+    },
+    "status": {
+      "success": { "$value": "#10B981", "$type": "color" },
+      "successBadge": { "$value": "#34D399", "$type": "color" },
+      "info": { "$value": "#22D3EE", "$type": "color" },
+      "warning": { "$value": "#FBBF24", "$type": "color" },
+      "danger": { "$value": "#EF4444", "$type": "color" },
+      "dangerBadge": { "$value": "#F87171", "$type": "color" },
+      "dangerSoft": { "$value": "#FEE2E2", "$type": "color" },
+      "neutral": { "$value": "#E2E8F0", "$type": "color" }
+    },
+    "kpi": {
+      "cyan": { "$value": "#67E8F9", "$type": "color" },
+      "emerald": { "$value": "#6EE7B7", "$type": "color" },
+      "yellow": { "$value": "#FDE047", "$type": "color" },
+      "rose": { "$value": "#FDA4AF", "$type": "color" },
+      "violet": { "$value": "#C4B5FD", "$type": "color" },
+      "orange": { "$value": "#FDBA74", "$type": "color" },
+      "teal": { "$value": "#5EEAD4", "$type": "color" },
+      "indigo": { "$value": "#A5B4FC", "$type": "color" },
+      "blue": { "$value": "#93C5FD", "$type": "color" },
+      "purple": { "$value": "#D8B4FE", "$type": "color" },
+      "amber": { "$value": "#FCD34D", "$type": "color" }
+    }
+  },
+  "typography": {
+    "fontFamilies": {
+      "heading": { "$value": "Space Grotesk", "$type": "fontFamily" },
+      "body": { "$value": "Plus Jakarta Sans", "$type": "fontFamily" },
+      "mono": { "$value": "JetBrains Mono", "$type": "fontFamily" }
+    },
+    "styles": {
+      "displayHero": { "family": "Space Grotesk", "weight": "Bold", "size": "60px", "lineHeight": "100%", "letterSpacing": "-2%", "figmaStyleId": "S:1790a0c17425a526d5782957b152bf08de15ae2f," },
+      "headingH1Public": { "family": "Space Grotesk", "weight": "Bold", "size": "48px", "lineHeight": "110%", "letterSpacing": "-1%", "figmaStyleId": "S:d36b6862c70a2cf6e32e58af76f4912144dfa385," },
+      "headingH2Portal": { "family": "Space Grotesk", "weight": "Bold", "size": "24px", "lineHeight": "120%", "figmaStyleId": "S:02bd06ce401878d33930a8d6337aa1c7e02e8ed4," },
+      "headingH3Card": { "family": "Space Grotesk", "weight": "Bold", "size": "20px", "lineHeight": "125%", "figmaStyleId": "S:6ea011a94c43222a5e621c36263ce63ef463cca4," },
+      "sectionTitle": { "family": "Plus Jakarta Sans", "weight": "ExtraBold", "size": "14px", "lineHeight": "130%", "letterSpacing": "5%", "figmaStyleId": "S:75a93b504a29341ed6e51e4d692dd4996ceb4120," },
+      "bodyBaseBold": { "family": "Plus Jakarta Sans", "weight": "Bold", "size": "16px", "lineHeight": "160%", "figmaStyleId": "S:8b30b0327769c4b1376f1cd6781c303f7ec3aee6," },
+      "bodySmall": { "family": "Plus Jakarta Sans", "weight": "SemiBold", "size": "14px", "lineHeight": "150%", "figmaStyleId": "S:c7a01e6091b6721775bb012c65059596b2ff72df," },
+      "uiLabelTableHead": { "family": "Plus Jakarta Sans", "weight": "ExtraBold", "size": "12px", "lineHeight": "130%", "letterSpacing": "5%", "figmaStyleId": "S:2d8d775d877118c5aee0a8c19dd5d50b65fa2376," },
+      "uiBadgeMeta": { "family": "Plus Jakarta Sans", "weight": "ExtraBold", "size": "11px", "lineHeight": "120%", "letterSpacing": "5%", "figmaStyleId": "S:508687f7e921121175e1d83a63469053f79bd89b," },
+      "uiMobileNavMicro": { "family": "Plus Jakarta Sans", "weight": "ExtraBold", "size": "9px", "lineHeight": "120%", "letterSpacing": "6%", "figmaStyleId": "S:e43f817ac36ff9dd6726a4e38cc8fd8b5e0e46c5," },
+      "codeMonoReference": { "family": "JetBrains Mono", "weight": "Bold", "size": "12px", "lineHeight": "140%", "figmaStyleId": "S:a746ca5dca7d8a8c9e6dffecf4ba9e1c11cbc4e7," }
+    }
+  },
+  "borderWidth": {
+    "sm": { "$value": "2px", "$type": "dimension", "$description": "var(--neo-border-width-sm)" },
+    "main": { "$value": "4px", "$type": "dimension", "$description": "var(--neo-border-width-main)" },
+    "heavy": { "$value": "8px", "$type": "dimension", "$description": "Footer & Cover heavy frame" }
+  },
+  "borderRadius": {
+    "none": { "$value": "0px", "$type": "dimension", "$description": "Global Neo-Brutalism sharp corners (rounded-none)" },
+    "full": { "$value": "999px", "$type": "dimension", "$description": "Avatar & Stepper circles only" }
+  },
+  "shadow": {
+    "neo1": { "$value": "1px 1px 0px 0px #000000", "$type": "shadow", "figmaStyleId": "S:f69d58e45293cbbc5728602ee80bc890c56ecdce," },
+    "neo2": { "$value": "2px 2px 0px 0px #000000", "$type": "shadow", "figmaStyleId": "S:db58fc28f2edebc4e9c4b673ce012ab262ca2618," },
+    "neo3": { "$value": "3px 3px 0px 0px #000000", "$type": "shadow", "figmaStyleId": "S:b600db67f9df817b2fdcb461a45121e7aadf3c89," },
+    "neo4": { "$value": "4px 4px 0px 0px #000000", "$type": "shadow", "figmaStyleId": "S:a12fcafd8a862921bc4d0d68d3d8f7cc5912d0cf," },
+    "neo6": { "$value": "6px 6px 0px 0px #000000", "$type": "shadow", "figmaStyleId": "S:e915d94a47ecc03ca79b651b05b5340678312ee2," },
+    "neo8": { "$value": "8px 8px 0px 0px #000000", "$type": "shadow", "figmaStyleId": "S:8c209b50191ffcdaab04559e541b10b369f17c49," },
+    "neoYellow8": { "$value": "8px 8px 0px 0px #FACC15", "$type": "shadow", "figmaStyleId": "S:a4d602d48a656d8ad72e605c237dd481d5c04767," },
+    "neoDark2": { "$value": "2px 2px 0px 0px #FFFFFF", "$type": "shadow", "figmaStyleId": "S:5840788516618b6e23f23a181560cfc9b3f73848," },
+    "neoDark4": { "$value": "4px 4px 0px 0px #FFFFFF", "$type": "shadow", "figmaStyleId": "S:a07109fa6157d5c9cc38a3b1953d5452e77a5d1d," },
+    "neoDark6": { "$value": "6px 6px 0px 0px #FFFFFF", "$type": "shadow", "figmaStyleId": "S:d393d7117eccde9e9d3068c51d4256052eb57fec," },
+    "neoDark8": { "$value": "8px 8px 0px 0px #FFFFFF", "$type": "shadow", "figmaStyleId": "S:cbb08adb114d514e9c55583be539bb08962991f3," }
+  }
+}
