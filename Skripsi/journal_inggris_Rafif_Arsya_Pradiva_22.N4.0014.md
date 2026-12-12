@@ -12,7 +12,7 @@
 </p>
 
 <p>
-  <sup>1</sup>rafif.arsya.pradiva@gmail.com, <sup>2</sup>andre.kurniawan@unika.ac.id, <sup>3</sup>erdhi@unika.ac.id
+  <sup>1</sup>22n40014@student.unika.ac.id, <sup>2</sup>andre.kurniawan@unika.ac.id, <sup>3</sup>erdhi@unika.ac.id
 </p>
 
 </div>
@@ -22,175 +22,139 @@
 </p>
 
 <p align="justify">
-  This study developed a web-based boarding house management system for Asri Boarding House in Tembalang, Semarang. The objective is to replace handwritten room books and manual chat notes with one website for 32 rental rooms. The website uses Laravel, a structured MySQL database, the Midtrans Snap payment gateway, and the Waterfall development model, which covers requirements analysis, system design, implementation, testing, and maintenance. Prospective tenants can browse an online room catalog and reserve a room on a booking page where a database locking feature stops double bookings. The payment gateway handles automatic payment verification through Virtual Account and QRIS. Scheduled monthly billing tasks create rent bills on the first day of each month due on the 10th and send WhatsApp and email alerts. Only unpaid bills that carry into the next month get a single 5% late fee. System evaluation covered 60 black-box test scenarios across six modules and interviews with the caretaker and five active student tenants. Every main and supporting feature worked according to its specifications without error. Monthly cash closing took just seconds with no calculation mistakes instead of three or four days, so the caretaker gave the website a 9.5/10 score. Five student residents gave a mean score of 8.0/10 and found online booking, Virtual Account payment, and paid PDF receipts easy to use. The results indicate that the website helps both the caretaker and residents manage room bookings and monthly rent more easily.
+  Managing 32 boarding house rooms using only handwritten notebooks and text messages often proved troublesome at Asri Boarding House in Tembalang. Because there was no centralized record-keeping system, room booking schedules frequently overlapped, monthly invoices were sometimes forgotten, and verifying transfer receipts could take days. In this research, we made a web-based boarding house management system. We implemented the Waterfall process using Laravel and MySQL. Users are able to make room reservations which are then locked to prevent other users from making duplicate reservations. Payments are processed using Midtrans and users are notified via WhatsApp and email to make the payment. After testing 60 functional test scenarios, all features operated smoothly, and the monthly closing process which previously took 3–4 days now takes only a few seconds. The boarding house manager rated the system 9.5 out of 10, while five student residents gave an average rating of 8.0, noting that booking rooms from out of town and paying via Virtual Account had become much easier.
 </p>
 
 <p align="justify">
-  <strong>Keywords:</strong> Asri Boarding House, Boarding House Management System, Laravel, Midtrans Payment Gateway, Online Room Booking.
+  <strong><em>Keywords:</em></strong> Asri Boarding House, boarding house management system, Laravel, Midtrans, Waterfall.
 </p>
 
 ### **I. INTRODUCTION**
 
 <p align="justify">
-  Conventional boarding house management that relies on handwritten books and personal chat apps often slows down room booking and rent tracking. Every new academic year, students from other cities search for rooms in Tembalang, Semarang, yet manual promotion still forces them to visit in person to find empty units [1]. Handwritten room notes in student boarding houses also cause double bookings if two people ask for the same unit together [2]. Asri Boarding House on Maera Sari Street No. 1 faces this problem daily. The caretaker writes leases for 32 VIP, Deluxe, and Standard rooms in a paper book and answers chats by hand. Every 10th due date, the caretaker messages each unpaid resident one by one. If those manual reminders get missed, unpaid rent builds up across months even though rent left unpaid into the next month carries a 5% late fee [3]. At the end of each month, the caretaker spends three to four days matching cash notes, transfer screenshots, and paper expense slips by hand and often makes calculation errors.
+  Every new academic year, the Tembalang area in Semarang is always bustling with out-of-town students looking for boarding houses. The problem is that the old way of promoting boarding houses still requires prospective residents to come directly to the location just to ask about available rooms and prices, even though a booking website could help bridge that distance from the very beginning [1]. The same issue occurs at Asri Boarding House, which has 32 rooms in VIP, Deluxe, and Standard categories but still maintains its records in a handwritten ledger. If two people want to book same room at almost same time, slow manual record that is late to be updated often makes booking become double [2]. Collecting rent on the 10th of each month creates a lot of work for the keeper. They have to send messages to each tenant individually to let them know when to pay, and sometimes tenants get missed [3]. Automatic scheduling of rent payments would greatly reduce the keeper’s workload and ensure tenants pay on time.
 </p>
 
 <p align="justify">
-  A web-based system can help solve these daily problems. Studies show that linking a rental website to a payment gateway removes manual receipt checks because digital payments record themselves right after transfer [4]. Owners use a Management Information System (MIS) to group rooms, leases, and cash logs [5], while a Business-to-Consumer (B2C) portal lets them offer empty units directly to students without outside brokers [6]. Bold Neo-Brutalism borders and status labels keep booking forms easy to read [7]. The Laravel framework separates display pages from business rules [8], and a structured MySQL database saves each contract rate on its own row so later price changes never alter active leases [9].
+  At the end of the month there is a lot of money to count. On top of that it makes the keeper dizzy to look at all the photos of transfer receipts they have to collect and enter one by one for 3 to 4 days! Using a payment gateway to accept non-cash payments would eliminate the need to do this time consuming recap completely [4]. With all the information about the boarding house, tenants and money transactions in one place management would be able to easily analyze and make decisions [5]. Tenants could also be given the opportunity to view and book available rooms on the boarding house website, similar to B2C e-commerce sites [6].
 </p>
 
 <p align="justify">
-  Many existing boarding house websites still depend on manual transfer checks. Residents have to send bank receipt photos after filling out an online room form and wait for staff approval. The Midtrans payment gateway solves this delay through automatic payment verification that clears Virtual Account and QRIS transfers without manual checking [10]. For active residents, an automated monthly billing schedule issues rent bills on the first day of each month with a due date on the 10th [11]. Tenants receive reminders without a fine during that same month. If rent stays unpaid into the next month, the system adds a single 5% late fee, and every bill or payment sends Fonnte WhatsApp alerts [12] and SMTP email receipts [13].
+  Having many features doesn’t automatically mean a website is easy to use. That’s why the layout of this page uses big, bold text and different colors to draw users’ attention to the buttons and room availability [7]. From there users can make a reservation, we used Laravel framework so that display matters, system flow, and data do not get mixed up while already having basic security [8]. In normalization process, up to the third stage, data is cleaned to remove duplicate records and transactions [9].
 </p>
 
 <p align="justify">
-  This study applies these concepts to Asri Boarding House. Prospective tenants can view all 32 rooms from home, chat live with the caretaker, and submit bookings protected by a room lock that stops double bookings. Active residents pay monthly bills online, download PDF payment receipts marked PAID, and submit room repair reports, while the caretaker tracks rooms, daily expenses, and monthly cash reports from one admin portal. Therefore, this study aims to build a web-based boarding house management system using Laravel, MySQL, and Midtrans for Asri Boarding House and evaluate its functionality and user response.
+  Connecting the app to Midtrans allows users to pay via Virtual Account, eliminating the need for boarding house kids to take pictures of bank transfer receipts and send to the keeper [10]. The keeper no longer has to keep track of when each boarder’s payment is due, because a program on the backend of the app automatically creates and sends overdue notices [11]. Since students are more likely to see and read messages on WhatsApp, that’s the method used to send payment reminders [12]. A copy of each bill is emailed to the boarder to provide additional proof [13].
+</p>
+
+<p align="justify">
+  Many articles have been written on boarding house apps and online payments. Few, if any, have incorporated features like automatic room locking, fair fine rules and two way communication all together in a single case study. Therefore the objective of this study is to develop, create and implement a boarding house management system with payment gateway at Asri Boarding House to replace the existing system. With this new system the keeper and residents of the boarding house will no longer have to keep records of 32 rooms and close the cash book.
 </p>
 
 ### **II. METHOD**
 
 <p align="justify">
-  This study used a Research and Development (R&amp;D) approach to build a web-based management system for Asri Boarding House in Tembalang, Semarang [14]. The website replaces handwritten room books and manual chat logs across all 32 VIP, Deluxe, and Standard rooms. It handles online room catalogs, safe room booking, automatic digital payment verification, scheduled monthly rent billing, and daily income and expense tracking in one place. The website serves prospective tenants, active tenants, and the caretaker.
+  This study employs a Research and Development of R&amp;D products on location at Asri Boarding House, Jalan Maera Sari Number 1, Tembalang, Semarang [14]. To identify the actual problems on-site, main data was searched through face-to-face interview chats that were recorded together with senior keeper and five students who live there [15]. Additional data was taken from handwritten cash books, price list of 32 rooms, boarding house shopping receipts, and technical guides from Laravel, Midtrans, and Fonnte.
 </p>
 
 <p align="justify">
-  Field work began by identifying the daily operational needs of Asri Boarding House through a qualitative approach [15]. The caretaker already applied fixed room rates, clear booking rules, a due date on the 10th of each month, and a 5% late fee if rent stayed unpaid into the next month. None of those house rules changed during development. For this reason, this study used the Waterfall model to organize development step by step from planning through maintenance [16], and each stage passed review before moving forward (Figure 1).
+  The application development process followed the Waterfall methodology from start to finish, since the rental rules including the 10th as the due date and the penalty policy had been fixed from the beginning [16]. As can be seen in Figure 1, work started from collecting needs, continued to design, making program code, integration test, suitability check, until usage and maintenance stage. One step is completed before moving on to the next to ensure nothing is omitted.
 </p>
 
 <div align="center">
-  <img src="images/metode_sdlc_waterfall.png" alt="Waterfall System Development Model" width="95%">
+  <img src="images/metode_sdlc_waterfall.png" alt="WATERFALL SYSTEM DEVELOPMENT MODEL" width="95%">
   <br>
-  <sub><strong>Figure 1.</strong> Waterfall System Development Model</sub>
+  <sub><strong>Figure 1. WATERFALL SYSTEM DEVELOPMENT MODEL</strong></sub>
 </div>
 
 <p align="justify">
-  The first stage, requirements gathering and analysis, found details on all 32 rooms, tenant registration steps, monthly billing rules, and financial report formats. Next, the design stage set up access permissions for prospective tenants, active tenants, and the caretaker with Unified Modeling Language (UML) diagrams and structured the MySQL database in an Entity Relationship Diagram (ERD) [17]. During implementation, the design became a working website in Laravel and MySQL. A database locking feature blocks double bookings on the same room [18], and Midtrans Snap handles 24-hour Virtual Account and QRIS checkout with automatic verification, monthly rent schedules, Fonnte WhatsApp alerts, and SMTP email receipts [19]. Integration and testing checked every page to confirm that all house rules worked properly before release. At the end, maintenance fixed minor bugs found during live use.
+  We use a relational database to safely and securely store all of the data associated with our application [17]. Of the available options MySQL best met our needs [18]. Using MySQL allows us to lock individual records in a table while they are being edited. This means that two users can’t edit the same record at the same time. Prior to using MySQL in production we tested the Midtrans payment gateway in ‘sandbox’ mode to ensure successful payment processing [19]. All schedules for generating monthly invoices, sending Fonnte WhatsApp reminders, and sending emails are set to run automatically via the server’s task scheduler.
 </p>
 
 <p align="justify">
-  We collected qualitative data through direct observation, face-to-face semi-structured interviews, and internal boarding house records. At Asri Boarding House, we observed how the caretaker answered room chats, handled arrival check-ins, and wrote monthly rent notes. We also interviewed the caretaker and five active student tenants before design began and again after live release, and we recorded and transcribed every session. That way, all user comments stayed clear and accurate. The caretaker also shared handwritten cash books, bank transfer receipts, operational expense slips, and room price lists to cross-check those transcripts, and we consulted API guides and prior studies.
-</p>
-
-<p align="justify">
-  We verified the finished website through black-box testing and user interviews. Black-box testing checks software inputs and outputs directly without inspecting internal program code [20]. We ran 60 test scenarios across six modules before release: user login, the public room catalog, the five booking steps, the active tenant portal, administrator tools, and the monthly billing schedule. Once the website went into daily use, the caretaker and five active student tenants rated it during recorded 10-point interviews. They discussed online booking, Virtual Account checkout, PDF receipts, and monthly report exports.
+  Before actual deployment at the boarding house, all menus were tested from the user’s perspective through 60 black-box testing scenarios divided into six groups, ranging from the login page to automated features [20]. After all technical tests were completed, the app was tested directly by the boarding house manager and five residents under supervision, followed by informal interviews. From there, the researchers asked for their opinions on the interface, the ease of payment via Virtual Account, the usefulness of PDF receipts, and requested a satisfaction rating on a scale of 1 to 10.
 </p>
 
 ### **III. RESULTS AND DISCUSSION**
 
-#### **A. Result**
+#### **A. RESULT**
 
 <p align="justify">
-  The web-based boarding house management system built with Laravel and MySQL was completed with 36 responsive pages. The website serves three user roles: prospective tenants, active tenants, and the caretaker. Prospective tenants browse rooms, chat live with the caretaker, and submit online bookings, while active tenants pay monthly bills, save paid PDF receipts, and send repair reports with photos. The caretaker logs in as administrator to update rooms, record daily expenses, and export monthly cash reports. Separate menus keep daily tasks easy to understand for each role.
-</p>
-
-<p align="justify">
-  <strong>1. Core Database Structure</strong>
+  The main database structure shown in Figure 2 contains various tables relating to accounts, 32 rooms, tenant contracts, orders, invoices and payments. The resident contract table saves the initial rent price of each room. Should the rent price for a room increase, the old resident’s rent price would not be increased to reflect the change. Work flow is in Figure 3, starting from prospective tenants checking empty rooms, filling in 16-digit NIK and parent’s number, paying down payment, until checking physical files when coming to boarding house. If two people attempt to book the same room together the data lock and schedule check-in system will not allow the second person to book that room.
 </p>
 
 <div align="center">
-  <img src="images/gambar_4_2_a_erd_modul_inti_en.png" alt="Core Residency and Financial Entity Relationship Diagram" width="95%">
+  <img src="images/gambar_4_2_a_erd_modul_inti_en.png" alt="CORE RESIDENCY AND FINANCIAL ENTITY RELATIONSHIP DIAGRAM" width="95%">
   <br>
-  <sub><strong>Figure 2.</strong> Core Residency and Financial Entity Relationship Diagram</sub>
+  <sub><strong>Figure 2. CORE RESIDENCY AND FINANCIAL ENTITY RELATIONSHIP DIAGRAM</strong></sub>
+</div>
+
+<div align="center">
+  <img src="images/gambar_4_6_flowchart_sistem_en.png" alt="ROOM RESERVATION AND TRANSACTION PLACEMENT FLOWCHART" width="95%">
+  <br>
+  <sub><strong>Figure 3. ROOM RESERVATION AND TRANSACTION PLACEMENT FLOWCHART</strong></sub>
 </div>
 
 <p align="justify">
-  Figure 2 shows the core MySQL database structure. Six normalized tables store all primary residency and payment records: users, rooms, tenant contracts, reservations, bills, and payments. The tenant contract table links users, rooms, bookings, bills, and payments while saving each resident's agreed monthly rent, check-in date, lease end date, and emergency guardian phone number. That way, raising room prices later never changes active tenant contracts.
-</p>
-
-<p align="justify">
-  Eight supporting tables keep daily non-contract records separate from lease transactions. Four tables store guest chat threads, chat messages, room maintenance complaints with photos, and tenant reviews, while the other four tables hold operational expenses, notification logs, house rules, and FAQs. This table split prevents daily chat or complaint records from cluttering financial data. During functional testing, saving contracts, updating room rates, and linking bills to payments worked as planned without error.
-</p>
-
-<p align="justify">
-  <strong>2. Room Reservation and Room Placement Flow</strong>
+  The home page uses large, bold text to display the cost to rent each of the 32 rooms on the property. Potential tenants can use the website to calculate the total cost of renting and to communicate with the owner via the guest chat function. Using Figure 4 as an example, potential tenants complete 5 steps to make a reservation and pay a 30% down payment or the full amount using Midtrans Virtual Account. Upon receipt of the payment the system automatically locks the room, posts the reservation to WhatsApp and emails an A5 sized receipt to the tenant.
 </p>
 
 <div align="center">
-  <img src="images/gambar_4_6_flowchart_sistem_en.png" alt="Room Reservation and Transaction Placement Flowchart" width="95%">
+  <img src="images/gambar_4_21_pembayaran_5_tahap_reservasi_en.png" alt="FIVE STEP RESERVATION" width="95%">
   <br>
-  <sub><strong>Figure 3.</strong> Room Reservation and Transaction Placement Flowchart</sub>
+  <img src="images/gambar_4_22_payment_gateway_midtrans.png" alt="MIDTRANS VIRTUAL ACCOUNT" width="75%">
+  <br>
+  <sub><strong>Figure 4. BOOKING WORKFLOW: (a) FIVE STEP RESERVATION (b) MIDTRANS VIRTUAL ACCOUNT</strong></sub>
 </div>
 
 <p align="justify">
-  Figure 3 illustrates the two stages for room reservation and resident placement. In Stage 1, a prospective tenant checks room availability on the website, completes the booking form, uploads a 16-digit national ID card, and selects a rental duration. A database locking feature immediately holds that room row and checks lease dates so two applicants cannot book the same unit together. Stage 2 then moves to online payment. After Midtrans sends automatic payment verification, the system marks the booking paid, locks the room, and sends WhatsApp and email receipts. The caretaker activates the resident account only on arrival day after inspecting the physical ID card and giving the key.
-</p>
-
-<p align="justify">
-  Ongoing leases run on scheduled monthly billing tasks. On the first day of each month, the system creates a rent bill due on the 10th and sends free reminders if a resident pays late that month. If rent remains unpaid into the next month, the billing task applies a single 5% late fee with a record lock so the charge never duplicates. After checkout, the system places the empty room on a cleaning hold until the caretaker cleans and inspects it in person. Black-box testing showed that the booking locks, payment verification, monthly bills, and cleaning holds worked according to the system design.
-</p>
-
-<p align="justify">
-  <strong>3. Online Booking and Midtrans Payment Interface</strong>
+  For keeper’s daily work, Figure 5 shows admin page with dark theme that immediately displays number of filled rooms, routine shopping records, until net profit report that can be downloaded to PDF or Excel. Behind screen, cron job automatically makes bills every 1st at 00:05 WIB, gives leeway past 10th, and only gives fixed 5% fine once if not paid until month changes. Out of 60 black-box testing scenarios, all passed 100% with no transaction errors. When tested directly with users, the dorm manager gave a satisfaction rating of 9.5 out of 10, and five student residents gave an average rating of 8.0 out of 10.
 </p>
 
 <div align="center">
-  <img src="images/gambar_4_21_pembayaran_5_tahap_reservasi_en.png" alt="Five-Step Reservation Workspace" width="95%">
+  <img src="images/gambar_4_26_dashboard_admin_en.png" alt="LIVE EXECUTIVE DASHBOARD" width="95%">
   <br>
-  <img src="images/gambar_4_22_payment_gateway_midtrans.png" alt="Midtrans Snap Virtual Account Modal" width="75%">
+  <img src="images/gambar_4_33_manajemen_laporan_pemasukan_en.png" alt="FINANCIAL RECONCILIATION AND EXPORT MODULE" width="95%">
   <br>
-  <sub><strong>Figure 4.</strong> Online Booking Workflow: (a) Five-Step Reservation Workspace; (b) Midtrans Snap Virtual Account Modal</sub>
+  <sub><strong>Figure 5. ADMINISTRATOR PORTAL: (a) LIVE EXECUTIVE DASHBOARD; (b) FINANCIAL RECONCILIATION AND EXPORT MODULE</strong></sub>
 </div>
 
+#### **B. DISCUSSION**
+
 <p align="justify">
-  Figure 4 displays the online booking and payment workspace for prospective tenants. Across 36 pages built with a Neo-Brutalism design, bold borders and clear status badges help visitors browse all 32 VIP, Deluxe, and Standard rooms without traveling to Tembalang first. Search filters on the catalog page narrow down open rooms by floor level, price, room category, or included facilities. Inside the reservation workspace (Figure 4a), the applicant enters identity details, uploads a 16-digit national ID card, and uses live chat to confirm room readiness with the caretaker. Next, the applicant selects a 30% down payment or 100% full payment. The Midtrans Snap modal (Figure 4b) then opens on screen with a Virtual Account number or QRIS code valid for 24 hours.
+  The most noticeable change at Asri Boarding House is clearly in the speed of preparing end-of-month reports. The boarding house manager, who had been using a notebook for 20 years, said it usually took three to four days to collect receipts from the drawer and calculate them with a calculator, but now it’s just a matter of clicking, and the report is generated instantly in a matter of seconds with no cash discrepancies. The room locking system and the quarantine rules for rooms after a resident moves out have also been very helpful in practice. Rooms that have just become vacant are kept locked with a red lock until they’re fully cleaned, so potential tenants won’t show up and be surprised to find the room still dirty.
 </p>
 
 <p align="justify">
-  Students from outside Semarang can register for a room online and pay digitally instead of chatting manually and sending transfer photos. The payment gateway verifies each transfer right away. The website marks the booking paid and sends WhatsApp and email receipts, though the caretaker activates the resident account only on arrival day after inspecting the original ID card and giving the key. Functional testing showed that the room filters, 16-digit ID checks, live chat, and online payment window worked well as expected.
+  From user side, big letters and dark mode on admin page make senior keeper’s eyes not get tired quickly when looking at laptop for long time, that is why he immediately got score of 9.5. Of the five student residents, the best liked change was no longer having to take a picture of their money transfer receipt to show proof of payment. One resident shared a story of being accused of not paying rent at his previous boarding house. According to him, the boarding house owner just forgot to write it down in the book, so the resident got a bad reputation. Now everything gets entered into the system and an A5 sized receipt gets emailed to the resident to give to their parents to show them the money transfer.
 </p>
 
 <p align="justify">
-  <strong>4. Admin Dashboard and Financial Report Interface</strong>
-</p>
-
-<div align="center">
-  <img src="images/gambar_4_26_dashboard_admin_en.png" alt="Live Executive Dashboard" width="95%">
-  <br>
-  <img src="images/gambar_4_33_manajemen_laporan_pemasukan_en.png" alt="Financial Reconciliation and Export Module" width="95%">
-  <br>
-  <sub><strong>Figure 5.</strong> Administrator Portal: (a) Live Executive Dashboard; (b) Financial Reconciliation and Export Module</sub>
-</div>
-
-<p align="justify">
-  Figure 5 shows the administrator portal used by the caretaker to monitor rooms and monthly finances. The live dashboard (Figure 5a) groups occupied units, vacant rooms, and incoming bookings beside four financial cards for monthly revenue, operational expenses, net profit, and unpaid bills. Two visual charts sit below those cards to show 12-month revenue and expense trends beside current room status. In the financial report screen (Figure 5b), the caretaker selects a month to export a ready PDF or Excel ledger that subtracts logged utility and repair costs from collected digital and cash rent. Besides that, active residents can check their payment history in the tenant portal. Each paid bill gives a downloadable PDF receipt marked PAID with its verified transaction code.
+  Not all scores were the same. They ranged from 7.0 to 9.0 with an average of 8.0. The highest scores were given by residents who previously had to travel to other locations to use an ATM to send photos of themselves to send money to family members. The lowest score was given by a resident who wanted more payment options. Tenants were also found to appreciate a room rate book that used bold, large font to post room rates. With this tenants did not have to ask the keeper to explain rates one by one.
 </p>
 
 <p align="justify">
-  All 60 black-box test scenarios passed without error. The tests covered six system modules, namely user authentication, the public room catalog, the five booking steps, the active tenant portal, administrator tools, and scheduled monthly billing tasks. Tested items included room filters, 16-digit ID checks, booking locks, cleaning holds after checkout, paid PDF receipts, and PDF or Excel exports. User interviews with a 10-point score also took place after release. The caretaker gave the website a 9.5/10 score, while the five active student tenants gave scores between 7.0 and 9.0 with a mean of 8.0/10.
-</p>
-
-#### **B. Discussion**
-
-<p align="justify">
-  Field interviews showed that replacing handwritten room books with automatic payment verification and room locks cut the caretaker's monthly work sharply. Previously, the caretaker spent three to four days matching chat screenshots against paper slips. With the website, the caretaker finished monthly closing in seconds through a PDF or Excel export with no calculation mistakes, which led to the 9.5/10 score. Residents also benefited if parents sent monthly pocket money a few days past the 10th due date. Nobody paid a fine within that same month, and the billing task added one flat 5% late fee without daily compounding only if rent stayed unpaid into the next month. After checkout, empty rooms stayed on a cleaning hold until cleaned in person.
-</p>
-
-<p align="justify">
-  The five active student tenants, who scored the website from 7.0 to 9.0 with a mean of 8.0/10, valued how easy rent payment became on their phones. Nobody had to visit ATM machines late at night anymore. Instead, residents paid monthly bills by Virtual Account on Android and iPhone browsers and sent the downloadable PDF payment receipts marked PAID straight to their parents instead of keeping paper slips. Students from outside Semarang also had a positive view of the clear Neo-Brutalism catalog. They could compare room facilities and book a unit from home without traveling to Semarang first.
-</p>
-
-<p align="justify">
-  Prior web systems for student housing often stopped at showing room lists or basic forms, so residents still sent transfer photos and two applicants could accidentally reserve the same open unit. Standard online store checkouts also handle only a single purchase rather than recurring monthly leases. By contrast, a boarding house caretaker manages rooms every month. Across all 32 units, this website connects booking locks and room cleaning holds after checkout with automatic payment verification, monthly billing schedules, and WhatsApp or email alerts.
-</p>
-
-<p align="justify">
-  This evaluation covered only one 32-room boarding house with one caretaker and five active student tenants, so the findings reflect early live use rather than several semesters of operation. Respondents still shared five clear ideas for future releases. New users wanted a short visual guide and digital lease contracts, while several residents also asked for a dedicated mobile application. Interviewees further suggested sending a WhatsApp reminder with a direct payment link three days before the 10th due date and adding server capacity for heavy first-day billing traffic.
+  Although the main aspects of the system work well, there are some suggestions from boarding house residents to make it even better. Two residents in particular requested additional methods of payment other than BCA Virtual Accounts. Since not all students have BCA accounts they hope QRIS or other digital wallets will be added. Other suggestions include adding a WhatsApp reminder H-3 prior to the 10th to notify residents to make their payment, as well as including a link to the payment site within the WhatsApp message. Finally, one resident suggested including a very simple how to guide to assist users the first time they log on to the system.
 </p>
 
 ### **IV. CONCLUSION**
 
 <p align="justify">
-  In this study, we created a web-based boarding house management system for Asri Boarding House using Laravel, MySQL, and Midtrans. It replaces paper room books across all 32 VIP, Deluxe, and Standard rooms. The database uses six main tables and eight supporting tables to keep records tidy. Across three user roles, the system handles room catalogs, room locks against double bookings, automatic Virtual Account and QRIS verification, and monthly bills due on the 10th with WhatsApp and email alerts. Rent left unpaid into the next month receives a single 5% late fee. Black-box testing across all 60 scenarios in the six system modules confirmed that every feature worked as intended.
+  A management information system for boarding houses with payment gateway has been completed and is currently in use to manage 32 rooms at Asri Boarding House Tembalang. Prior to this system residents’ details were manually entered into a large ledger. With this new system using Laravel and MySQL database, users can lock and unlock rooms, make payments via Midtrans and have bills generated and emailed to residents using a cron job. Users are also notified via WhatsApp and email of new events.
 </p>
 
 <p align="justify">
-  Interviews after the website went live showed that the caretaker gave a 9.5/10 score because PDF and Excel exports cut monthly cash checking from three or four days to seconds with no calculation mistakes. Student scores ranged from 7.0 to 9.0 with an 8.0/10 mean, as residents found online booking, Virtual Account payment, and paid PDF receipts easy to use. These results show that the website helps manage room bookings and monthly rent neatly. More study is needed with more residents over several semesters, including a mobile app, digital lease contracts, and early WhatsApp payment links.
+  In the 60 black box tests 100% of the expected functionality was achieved and implemented. In the real world users took just a few seconds to complete the end of month process as compared to the several days it took previously. The keeper of the boarding house gave a 9.5 out of 10 satisfaction rating for the system. On average the 5 residents gave a 8 out of 10 satisfaction rating.
+</p>
+
+<p align="justify">
+  Some suggested improvements to the system include integrating QRIS and other digital wallets to enable users to make payments, and adding a WhatsApp H-3 reminder to make a payment with a link to the payment site. Initially when the user first installs the app on their phone there should be a short tutorial to explain how to use the app to book a room. Long term the app should be expanded to include other features to automate the boarding house process even further.
 </p>
 
 ### **ACKNOWLEDGMENT**
 
 <p align="justify">
-  We sincerely thank the Department of Information Systems, Faculty of Computer Science, Soegijapranata Catholic University, Semarang, for guiding and supporting this study. We are also grateful to the owner and the caretaker of Asri Boarding House in Tembalang for sharing daily operational records and testing the website. Special thanks go to the five active student tenants for their honest feedback.
+  I would like to thank the Information Systems Study Program, Faculty of Computer Science, Soegijapranata Catholic University for providing the means to conduct this research. Thank you also to my supervisors for all their assistance from creating the initial design to conducting the final tests. Last but not least, thank you to the management, keepers and students of Asri Boarding House Tembalang for giving your time to be interviewed and for testing the app.
 </p>
 
 ### **REFERENCES**
